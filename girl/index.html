@@ -240,6 +240,11 @@ function renderWidget(w, opts){
           <small>${esc(w.date)} · ${unit}</small></div></div>`;
   }
 
+  if(w.type === 'reminders')
+    body = (w.items||[]).map(it => `<div class="row">
+        <span class="tt">${esc(it.text)}</span>
+        ${it.value?`<span class="val">${esc(it.value)}</span>`:''}</div>`).join('');
+
   if(w.type === 'note') body = `<div class="note">${esc(w.text)}</div>`;
 
   if(w.type === 'links')
@@ -263,6 +268,7 @@ function render(){
 
 /* ---------- конструктор ---------- */
 const TYPES = [
+  {t:'reminder',  name:'Напоминание', desc:'придёт в чат вовремя', icon:'<path d="M18 15V10a6 6 0 10-12 0v5l-2 3h16z"/><path d="M10 21h4"/>'},
   {t:'checklist', name:'Чек-лист', desc:'дела с галочками', icon:'<rect x="4" y="4" width="16" height="16" rx="3"/><path d="M8 12l2.5 2.5L16 9"/>'},
   {t:'list',      name:'Список', desc:'строки с подписями', icon:'<path d="M5 7h14M5 12h14M5 17h9"/>'},
   {t:'countdown', name:'Счётчик', desc:'сколько дней осталось', icon:'<circle cx="12" cy="12" r="8"/><path d="M12 8v4l3 2"/>'},
@@ -301,6 +307,7 @@ function stepType(){
         <svg viewBox="0 0 24 24">${x.icon}</svg><b>${x.name}</b><small>${x.desc}</small>
       </button>`).join('') + `</div>`, '');
   document.querySelectorAll('[data-type]').forEach(b => b.onclick = () => {
+    if(b.dataset.type === 'reminder'){ stepReminder(); return; }
     draft = newDraft(b.dataset.type); stepForm();
   });
 }
@@ -386,7 +393,61 @@ function stepForm(){
   el('publish').onclick = () => { readForm(); stepConfirm(); };
 }
 
+function stepReminder(){
+  draft = null;
+  const today = new Date();
+  const iso = today.toISOString().slice(0,10);
+  openSheet('Напоминание',
+    `<div class="label first">О чём напомнить</div>
+     <div class="field"><input id="r-text" placeholder="Например: сдать отчёт"></div>
+     <div class="label">Когда</div>
+     <div class="field"><select id="r-repeat" style="width:100%;padding:10px 11px;background:var(--bg2);
+        border:1px solid var(--line);border-radius:9px;color:var(--text)">
+        <option value="once">один раз</option>
+        <option value="daily">каждый день</option>
+        <option value="weekdays">по будням</option>
+      </select></div>
+     <div class="field" id="r-when-box"><input id="r-time" type="time" value="18:00"></div>
+     <div class="field" id="r-date-box" style="display:none"><input id="r-date" type="date" value="${iso}"></div>
+     <div class="label">Так будет выглядеть</div>
+     <div class="prevbox" id="r-preview"></div>`,
+    `<button class="btn ghost" id="r-back">Назад</button><button class="btn" id="r-send">Скопировать и в чат</button>`);
+
+  const rep = el('r-repeat');
+  function paint(){
+    const type = rep.value;
+    el('r-date-box').style.display = type === 'once' ? 'block' : 'none';
+    const text = (el('r-text').value || '').trim() || 'Без текста';
+    const when = type === 'once'
+      ? (el('r-date').value || '') + ' в ' + (el('r-time').value || '')
+      : (type === 'daily' ? 'каждый день в ' : 'по будням в ') + (el('r-time').value || '');
+    el('r-preview').innerHTML = renderWidget({type:'reminders', title:'Напоминание',
+      items:[{text, value: when}]}, {});
+  }
+  ['r-text','r-time','r-date'].forEach(id => { const n = el(id); if(n) n.oninput = paint; });
+  rep.onchange = paint;
+  paint();
+
+  el('r-back').onclick = stepType;
+  el('r-send').onclick = async () => {
+    const text = (el('r-text').value || '').trim();
+    if(!text){ toast('Напиши, о чём напомнить'); return; }
+    const type = rep.value, time = el('r-time').value || '', date = el('r-date').value || '';
+    const words = type === 'once' ? `Напомни ${date} в ${time}: ${text}`
+                : type === 'daily' ? `Напоминай каждый день в ${time}: ${text}`
+                : `Напоминай по будням в ${time}: ${text}`;
+    let copied = false;
+    try{ await navigator.clipboard.writeText(words); copied = true; }catch(e){}
+    closeSheet();
+    if(TG && TG.openTelegramLink){
+      TG.openTelegramLink('https://t.me/' + BOT);
+      toast(copied ? 'Скопировано — вставь в чат боту' : 'Вставь просьбу в чат бота');
+    } else { toast(copied ? 'Скопировано в буфер' : 'Скопируй текст'); }
+  };
+}
+
 function cleanForBot(w){
+  if(w == null) return {};
   const out = {id: w.id, type: w.type, title: (w.title || '').trim() || 'Без названия', order: 100};
   if(w.subtitle) out.subtitle = w.subtitle;
   if(w.type === 'countdown'){
