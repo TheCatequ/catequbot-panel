@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>catequbot — панель</title>
+<script src="https://telegram.org/js/telegram-web-app.js"></script>
+<style>
+  :root{
+    --bg:#17212b; --bg2:#1d2733; --card:#202b36; --line:#2a3644;
+    --text:#f2f6fa; --muted:#7d8f9e; --dim:#55697a;
+    --accent:#4ea8f5; --accent-ink:#0d1b26;
+    --ok:#4dd08a; --warn:#f0b354; --bad:#ef6b6b;
+    --radius:12px; --pad:14px;
+  }
+  @media (prefers-color-scheme:light){
+    :root{ --bg:#fdfdfd; --bg2:#f4f6f8; --card:#ffffff; --line:#e6ebf0;
+           --text:#10191f; --muted:#67757f; --dim:#93a1ab; --accent:#2d8bd6; }
+  }
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+  html,body{margin:0;padding:0;height:100%}
+  body{
+    background:var(--bg); color:var(--text);
+    font:15px/1.45 -apple-system,"Segoe UI",Roboto,system-ui,sans-serif;
+    display:flex;flex-direction:column;
+    padding-top:var(--tg-safe-top,0);
+    padding-bottom:calc(64px + var(--tg-safe-bottom,0));
+    overflow-x:hidden;
+  }
+  button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer}
+
+  /* top bar */
+  .bar{display:flex;align-items:center;gap:10px;padding:10px var(--pad);
+       background:var(--bg);position:sticky;top:0;z-index:5;border-bottom:1px solid var(--line)}
+  .bar .icon{width:22px;height:22px;display:grid;place-items:center;color:var(--muted)}
+  .bar .icon svg{width:20px;height:20px;stroke:currentColor;fill:none;stroke-width:1.9}
+  .bar .ttl{font-size:15.5px;font-weight:600;letter-spacing:.01em}
+  .bar .ttl small{display:block;font-size:11.5px;font-weight:400;color:var(--muted);letter-spacing:0}
+  .bar .state{margin-left:auto;display:flex;align-items:center;gap:6px;font-size:12px;color:var(--muted)}
+  .dot{width:8px;height:8px;border-radius:50%;background:var(--ok)}
+  .dot.bad{background:var(--bad)}
+  .dot.warn{background:var(--warn)}
+
+  main{flex:1;padding:var(--pad);display:flex;flex-direction:column;gap:12px}
+  .screen{display:none;flex-direction:column;gap:12px}
+  .screen.on{display:flex}
+
+  .card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius)}
+  .status{padding:13px 14px;display:flex;align-items:center;gap:12px}
+  .status .big{font-size:15px;font-weight:650;line-height:1.25}
+  .status .sub{font-size:12px;color:var(--muted);margin-top:2px}
+  .status .up{margin-left:auto;text-align:right}
+  .status .up b{font-size:15px;font-variant-numeric:tabular-nums;font-weight:600}
+  .status .up small{display:block;font-size:10px;letter-spacing:.08em;color:var(--dim);text-transform:uppercase}
+
+  .metrics{display:grid;grid-template-columns:1fr 1fr;gap:9px}
+  .metric{background:var(--bg2);border:1px solid var(--line);border-radius:10px;padding:10px 12px}
+  .metric small{display:block;font-size:10.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin-bottom:3px}
+  .metric b{font-size:16px;font-variant-numeric:tabular-nums;font-weight:650}
+  .metric b em{font-style:normal;font-weight:400;font-size:11.5px;color:var(--muted)}
+
+  .label{font-size:10.5px;letter-spacing:.09em;text-transform:uppercase;color:var(--dim);font-weight:650;margin:4px 0 -4px 2px}
+
+  .rows{overflow:hidden}
+  .row{display:flex;align-items:center;gap:11px;padding:12px 14px;min-height:48px;
+       border-bottom:1px solid var(--line);width:100%;text-align:left}
+  .row:last-child{border-bottom:0}
+  .row:active{background:var(--bg2)}
+  .row .ic{width:24px;flex:0 0 24px;display:grid;place-items:center;color:var(--accent)}
+  .row .ic svg{width:17px;height:17px;stroke:currentColor;fill:none;stroke-width:1.7}
+  .row .tt{font-size:14px}
+  .row .tt small{display:block;font-size:11.5px;color:var(--muted);margin-top:1px}
+  .row .val{margin-left:auto;font-size:12px;color:var(--muted);font-variant-numeric:tabular-nums}
+  .row .chev{margin-left:auto;color:var(--dim);font-size:16px;line-height:1}
+  .row.danger .ic{color:var(--warn)}
+
+  .chips{display:flex;gap:7px;flex-wrap:wrap}
+  .chip{font-family:ui-monospace,Consolas,monospace;font-size:12px;padding:6px 9px;border-radius:8px;
+        background:var(--bg2);border:1px solid var(--line);color:var(--text)}
+  .chip:active{border-color:var(--accent)}
+
+  .checks .row{min-height:42px;padding:9px 14px;font-size:13.5px;border-bottom:1px solid var(--line)}
+  .checks .mk{width:16px;flex:0 0 16px;text-align:center;font-size:11px}
+  .mk.ok{color:var(--ok)} .mk.bad{color:var(--bad)}
+
+  .log{background:var(--bg2);border:1px solid var(--line);border-radius:11px;padding:11px 12px;
+       font-family:ui-monospace,Consolas,monospace;font-size:11px;line-height:1.75;overflow:hidden}
+  .log .ln{display:flex;gap:8px}
+  .log .t{color:var(--dim);flex:0 0 auto}
+  .log .m{color:var(--muted);min-width:0;overflow-wrap:anywhere}
+  .log .ok .m{color:#7fc99f} .log .warn .m{color:#d8b072} .log .bad .m{color:#e08b8b}
+
+  .btn{display:block;width:100%;text-align:center;padding:13px;border-radius:10px;font-weight:600;font-size:14px;
+       background:var(--accent);color:var(--accent-ink);border:1px solid transparent}
+  .btn.ghost{background:transparent;color:var(--text);border-color:var(--line);font-weight:500}
+
+  nav{position:fixed;left:0;right:0;bottom:0;display:flex;background:var(--bg);
+      border-top:1px solid var(--line);padding:6px 8px calc(6px + var(--tg-safe-bottom,0));z-index:6}
+  nav button{flex:1;display:flex;flex-direction:column;align-items:center;gap:3px;padding:6px 0;
+             font-size:11px;color:var(--muted)}
+  nav button svg{width:21px;height:21px;stroke:currentColor;fill:none;stroke-width:1.7}
+  nav button.on{color:var(--accent)}
+
+  /* bottom sheet */
+  .sheet{position:fixed;inset:0;background:rgba(0,0,0,.45);display:none;z-index:20;align-items:flex-end}
+  .sheet.open{display:flex}
+  .sheet .inner{background:var(--card);width:100%;border-radius:16px 16px 0 0;padding:16px 16px calc(16px + var(--tg-safe-bottom,0));
+                border-top:1px solid var(--line);animation:up .18s ease-out}
+  @keyframes up{from{transform:translateY(14px);opacity:.6}to{transform:none;opacity:1}}
+  .sheet h3{margin:0 0 4px;font-size:15.5px}
+  .sheet p{margin:0 0 12px;font-size:12.5px;color:var(--muted)}
+  .cmd{font-family:ui-monospace,Consolas,monospace;font-size:12.5px;background:var(--bg2);border:1px solid var(--line);
+       border-radius:9px;padding:11px;margin-bottom:12px;overflow-wrap:anywhere}
+  .sheet .actions{display:flex;gap:8px}
+  .toast{position:fixed;left:50%;bottom:calc(78px + var(--tg-safe-bottom,0));transform:translateX(-50%);
+         background:var(--text);color:var(--bg);font-size:12.5px;padding:8px 14px;border-radius:20px;opacity:0;
+         transition:opacity .2s;pointer-events:none;z-index:30}
+  .toast.on{opacity:.95}
+  .stale{font-size:11px;color:var(--dim);text-align:center}
+</style>
+</head>
+<body>
+
+<div class="bar">
+  <button class="icon" id="close" aria-label="Закрыть">
+    <svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg>
+  </button>
+  <div class="ttl">catequbot<small id="sub">панель бота</small></div>
+  <div class="state" id="state"><span class="dot" id="stateDot"></span><span id="stateText">…</span></div>
+  <button class="icon" id="reload" aria-label="Обновить">
+    <svg viewBox="0 0 24 24"><path d="M20 11a8 8 0 10-2.3 5.7"/><path d="M20 5v6h-6"/></svg>
+  </button>
+</div>
+
+<main>
+  <!-- ======= панель ======= -->
+  <section class="screen on" id="scr-panel">
+    <div class="card status">
+      <span class="dot" id="bigDot"></span>
+      <div>
+        <div class="big" id="statusTitle">Проверяю…</div>
+        <div class="sub" id="statusSub">—</div>
+      </div>
+      <div class="up"><b id="uptime">—</b><small>uptime</small></div>
+    </div>
+
+    <div class="metrics">
+      <div class="metric"><small>входящих сегодня</small><b id="mIn">—</b></div>
+      <div class="metric"><small>ответов</small><b id="mOut">—</b></div>
+      <div class="metric"><small>последний ответ</small><b id="mLast">—</b></div>
+      <div class="metric"><small>диск C:</small><b id="mDisk">—</b></div>
+    </div>
+
+    <div class="label">Действия</div>
+    <div class="card rows" id="actions"></div>
+
+    <div class="label">Быстрые команды</div>
+    <div class="chips" id="chips"></div>
+    <div class="stale" id="stale"></div>
+  </section>
+
+  <!-- ======= диагностика ======= -->
+  <section class="screen" id="scr-diag">
+    <div class="card rows checks" id="checks"></div>
+    <div class="label">Журнал шлюза</div>
+    <div class="log" id="log"></div>
+    <button class="btn ghost" id="copyLog">Скачать лог за сутки — путь</button>
+  </section>
+</main>
+
+<nav>
+  <button class="on" data-tab="panel">
+    <svg viewBox="0 0 24 24"><path d="M4 13h6V4H4zM14 20h6v-9h-6zM4 20h6v-3H4zM14 7h6V4h-6z"/></svg>
+    Панель
+  </button>
+  <button data-tab="diag">
+    <svg viewBox="0 0 24 24"><path d="M4 17V7M4 17h16"/><path d="M8 14l3-4 3 2.5L20 6"/></svg>
+    Диагностика
+  </button>
+</nav>
+
+<div class="sheet" id="sheet">
+  <div class="inner">
+    <h3 id="sheetTitle">—</h3>
+    <p id="sheetHint">—</p>
+    <div class="cmd" id="sheetCmd">—</div>
+    <div class="actions">
+      <button class="btn" id="sheetCopy">Скопировать</button>
+      <button class="btn ghost" id="sheetClose">Закрыть</button>
+    </div>
+  </div>
+</div>
+<div class="toast" id="toast"></div>
+
+<script src="data.js"></script>
+<script>
+const TG = window.Telegram && window.Telegram.WebApp ? window.Telegram.WebApp : null;
+
+/* ---------- тема: берём у Telegram, иначе системная ---------- */
+function applyTheme(){
+  if(!TG) return;
+  try{
+    TG.ready(); TG.expand();
+    document.documentElement.style.setProperty('--tg-safe-top', (TG.contentSafeAreaInset?.top||0)+'px');
+    document.documentElement.style.setProperty('--tg-safe-bottom', (TG.contentSafeAreaInset?.bottom||0)+'px');
+    const p = TG.themeParams || {};
+    const dark = TG.colorScheme !== 'light';
+    const s = document.documentElement.style;
+    if(p.bg_color) s.setProperty('--bg', p.bg_color);
+    if(p.secondary_bg_color) s.setProperty('--bg2', p.secondary_bg_color);
+    if(p.section_bg_color) s.setProperty('--card', p.section_bg_color);
+    if(p.text_color) s.setProperty('--text', p.text_color);
+    if(p.hint_color) s.setProperty('--muted', p.hint_color);
+    if(p.link_color) s.setProperty('--accent', p.link_color);
+    if(p.section_separator_color) s.setProperty('--line', p.section_separator_color);
+    if(p.button_color && !dark){ s.setProperty('--accent', p.button_color); }
+    if(p.header_bg_color) s.setProperty('--card', p.header_bg_color);
+  }catch(e){}
+}
+applyTheme();
+
+/* ---------- данные ---------- */
+let DATA = window.__DATA__ || null;
+
+async function loadData(){
+  try{
+    const r = await fetch('./data.json', {cache:'no-store'});
+    if(r.ok){ DATA = await r.json(); }
+  }catch(e){ /* file:// или офлайн — остаёмся на встроенном снимке */ }
+  render();
+}
+
+const el = id => document.getElementById(id);
+/* русская плюрализация: 1 ответ, 2 ответа, 5 ответов */
+function plural(n, one, few, many){
+  n = Math.abs(Number(n) || 0);
+  if(n % 10 === 1 && n % 100 !== 11) return one;
+  if(n % 10 >= 2 && n % 10 <= 4 && (n % 100 < 10 || n % 100 >= 20)) return few;
+  return many;
+}
+const esc = s => String(s).replace(/[&<>]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
+
+const ICONS = {
+  token:'<path d="M12 3v3M12 18v3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M3 12h3M18 12h3M4.9 19.1L7 17M17 7l2.1-2.1"/><circle cx="12" cy="12" r="3.2"/>',
+  access:'<circle cx="9" cy="8" r="3.2"/><path d="M3.5 19c0-3 2.5-4.6 5.5-4.6S14.5 16 14.5 19"/><path d="M16.5 8.5h4M18.5 6.5v4"/>',
+  backup:'<path d="M4 7v10a2 2 0 002 2h12a2 2 0 002-2V9a2 2 0 00-2-2H6a2 2 0 01-2-2z"/><path d="M8 13h8"/>',
+  logs:'<path d="M4 17V7M4 17h16"/><path d="M8 14l3-4 3 2.5L20 6"/>'
+};
+
+const COMMANDS = {
+  token:  '/token — пришли новый токен бота, я проверю и переподключу',
+  access: '/access — покажи, кто имеет доступ к боту',
+  backup: '/backup — сделай бэкап .env и config.yaml',
+  logs:   '/logs — покажи последние ошибки шлюза'
+};
+
+function render(){
+  if(!DATA) return;
+  const st = DATA.status || {}, m = DATA.metrics || {};
+
+  const running = !!st.running;
+  el('stateDot').className = 'dot ' + (running ? '' : 'bad');
+  el('stateText').textContent = running ? 'онлайн' : 'нет связи';
+  el('bigDot').className = 'dot ' + (running ? '' : 'bad');
+  el('statusTitle').textContent = running ? 'Работает' : 'Нет связи с Telegram';
+  el('statusSub').textContent = running
+    ? ['поллинг активен', st.since ? 'подключение ' + st.since : null, '@' + DATA.bot.username]
+        .filter(Boolean).join(' · ')
+    : 'токен, поллинг или процесс шлюза — открой «Диагностику»';
+  el('uptime').textContent = st.uptime || '—';
+
+  el('mIn').innerHTML  = `${m.inbound_today ?? '—'} <em>${plural(m.inbound_today, 'входящее','входящих','входящих')}</em>`;
+  el('mOut').innerHTML = `${m.outbound_today ?? '—'} <em>${plural(m.outbound_today, 'ответ','ответа','ответов')}</em>`;
+  el('mLast').innerHTML = m.last_reply_at
+      ? `${m.last_reply_at} <em>${m.last_reply_chars ? m.last_reply_chars + ' симв.' : ''}</em>` : '—';
+  el('mDisk').innerHTML = `${m.disk_free_gb ?? '—'} <em>ГБ свободно</em>`;
+
+  el('actions').innerHTML = (DATA.actions||[]).map(a => `
+    <button class="row ${a.kind==='danger'?'danger':''}" data-act="${a.id}">
+      <span class="ic"><svg viewBox="0 0 24 24">${ICONS[a.id]||ICONS.logs}</svg></span>
+      <span class="tt">${esc(a.title)}<small>${esc(a.hint||'')}</small></span>
+      <span class="chev">›</span>
+    </button>`).join('');
+
+  el('chips').innerHTML = ['/status','/backup','/logs','/help']
+      .map(c => `<button class="chip" data-cmd="${c}">${c}</button>`).join('');
+
+  el('stale').textContent = DATA.generated_at ? `снимок данных: ${DATA.generated_at}` : '';
+
+  el('checks').innerHTML = (DATA.checks||[]).map(c => `
+    <div class="row">
+      <span class="mk ${c.ok?'ok':'bad'}">${c.ok?'●':'▲'}</span>
+      <span class="tt">${esc(c.name)}</span>
+      <span class="val">${esc(c.value||'')}</span>
+    </div>`).join('');
+
+  el('log').innerHTML = (DATA.log||[]).map(l => `
+    <div class="ln ${l.level}"><span class="t">${esc(l.t)}</span><span class="m">${esc(l.text)}</span></div>`
+  ).join('') || '<div class="ln"><span class="m">пусто</span></div>';
+}
+
+/* ---------- взаимодействие ---------- */
+document.querySelectorAll('nav button').forEach(b => b.onclick = () => {
+  document.querySelectorAll('nav button').forEach(x => x.classList.toggle('on', x===b));
+  document.querySelectorAll('.screen').forEach(s => s.classList.toggle('on', s.id === 'scr-'+b.dataset.tab));
+  if(TG) TG.HapticFeedback?.impactOccurred('light');
+});
+
+function toast(t){
+  const n = el('toast'); n.textContent = t; n.classList.add('on');
+  setTimeout(()=>n.classList.remove('on'), 1600);
+}
+
+async function copy(text){
+  try{ await navigator.clipboard.writeText(text); toast('Скопировано'); }
+  catch(e){ toast('Скопируй вручную: ' + text.slice(0,24) + '…'); }
+}
+
+function openSheet(title, hint, cmd){
+  el('sheetTitle').textContent = title;
+  el('sheetHint').textContent = hint;
+  el('sheetCmd').textContent = cmd;
+  el('sheet').classList.add('open');
+  el('sheetCopy').onclick = () => { copy(cmd); el('sheet').classList.remove('open'); };
+}
+el('sheetClose').onclick = () => el('sheet').classList.remove('open');
+el('sheet').onclick = e => { if(e.target.id === 'sheet') el('sheet').classList.remove('open'); };
+
+document.addEventListener('click', e => {
+  const act = e.target.closest('[data-act]');
+  if(act){
+    const id = act.dataset.act;
+    openSheet(
+      (DATA.actions.find(a=>a.id===id)||{}).title || id,
+      'Команда уйдёт боту в чат — здесь только копирование, менять настройки из веба нельзя.',
+      COMMANDS[id] || '/help');
+    return;
+  }
+  const chip = e.target.closest('[data-cmd]');
+  if(chip){ copy(chip.dataset.cmd); }
+});
+
+el('close').onclick = () => { if(TG) TG.close(); else history.length>1 ? history.back() : toast('Это предпросмотр'); };
+el('reload').onclick = () => { loadData(); toast('Обновлено'); };
+el('copyLog').onclick = () => copy('%LOCALAPPDATA%\\hermes\\logs\\gateway.log');
+
+render();
+loadData();
+setInterval(loadData, 60000);
+</script>
+</body>
+</html>
