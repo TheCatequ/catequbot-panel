@@ -19,7 +19,7 @@
   *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
   html,body{margin:0;padding:0}
   body{background:var(--bg);color:var(--text);font:15px/1.45 -apple-system,"Segoe UI",Roboto,system-ui,sans-serif;
-       padding:var(--tg-safe-top,0) var(--pad) calc(120px + var(--tg-safe-bottom,0));}
+       padding:var(--tg-safe-top,0) var(--pad) calc(150px + var(--tg-safe-bottom,0));}
   button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer}
   input,textarea{font:inherit;color:var(--text);background:var(--bg2);border:1px solid var(--line);
        border-radius:9px;padding:10px 11px;width:100%;outline:none}
@@ -80,6 +80,7 @@
   .fab{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(18px + var(--tg-safe-bottom,0));
        display:flex;align-items:center;gap:7px;background:var(--accent);color:var(--accent-ink);
        font-weight:650;font-size:14px;padding:13px 20px;border-radius:24px;box-shadow:0 10px 26px -10px #000;z-index:8}
+  .fab{bottom:calc(74px + var(--tg-safe-bottom,0))}
   .fab svg{width:17px;height:17px;stroke:currentColor;fill:none;stroke-width:2.2}
 
   .sheet{position:fixed;inset:0;background:rgba(0,0,0,.5);display:none;z-index:20;align-items:flex-end}
@@ -115,6 +116,30 @@
   .prevbox{background:var(--bg2);border:1px dashed var(--line);border-radius:11px;padding:10px}
   .prevbox .w{background:var(--card)}
   .hintline{font-size:12.5px;color:var(--muted);line-height:1.6;margin:0 0 10px}
+.screen{display:none}
+  .screen.on{display:block}
+  nav.tabs{position:fixed;left:0;right:0;bottom:0;display:flex;background:var(--bg);
+       border-top:1px solid var(--line);padding:6px 8px calc(6px + var(--tg-safe-bottom,0));z-index:9}
+  nav.tabs button{flex:1;display:flex;flex-direction:column;align-items:center;gap:3px;
+       font-size:10.5px;color:var(--muted);padding:5px 0}
+  nav.tabs button svg{width:19px;height:19px;stroke:currentColor;fill:none;stroke-width:1.7}
+  nav.tabs button.on{color:var(--accent)}
+  .botstat{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 13px;
+       display:flex;align-items:center;gap:10px;margin-top:4px}
+  .botstat .dot2{width:9px;height:9px;border-radius:50%;flex:0 0 9px}
+  .botstat b{font-size:14px;font-weight:650}
+  .botstat small{display:block;font-size:11px;color:var(--muted);margin-top:1px}
+  .checks{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;margin-top:10px}
+  .check{display:flex;align-items:center;gap:9px;padding:10px 13px;font-size:12.5px;border-bottom:1px solid var(--line)}
+  .check:last-child{border-bottom:0}
+  .check .mk{width:14px;flex:0 0 14px;text-align:center;font-size:10px}
+  .mk.ok{color:var(--ok)} .mk.bad{color:var(--bad)}
+  .check .v{margin-left:auto;color:var(--muted);font-size:11px;font-variant-numeric:tabular-nums}
+  .logbox{background:var(--bg2);border:1px solid var(--line);border-radius:11px;padding:10px 11px;margin-top:10px;
+       font-family:ui-monospace,Consolas,monospace;font-size:10.5px;line-height:1.7;color:var(--muted)}
+  .logbox .ln{display:flex;gap:7px}
+  .logbox .t{color:var(--dim);flex:0 0 auto}
+  .logbox .ok{color:#7fc99f} .logbox .warn{color:#d8b072} .logbox .bad{color:#e08b8b}
   .toast{position:fixed;left:50%;bottom:calc(92px + var(--tg-safe-bottom,0));transform:translateX(-50%);
        background:var(--text);color:var(--bg);font-size:12.5px;padding:9px 15px;border-radius:20px;opacity:0;
        transition:opacity .2s;pointer-events:none;z-index:30;max-width:88%;text-align:center}
@@ -130,12 +155,32 @@
   </button>
 </header>
 
+<section class="screen on" id="scr-widgets">
 <div class="widgets" id="widgets"></div>
 <div id="emptyBox" style="display:none" class="empty">
   <b>Пока пусто</b>
   <p>Нажми «Добавить виджет» внизу — дедлайны по учёбе, счётчик до сессии, чек-лист на день. Кнопка «Панель» в чате остаётся для диагностики.</p>
 </div>
 <div class="stale" id="stale"></div>
+</section>
+
+<section class="screen" id="scr-bot">
+  <div class="botstat" id="botStat"></div>
+  <div class="checks" id="botChecks"></div>
+  <div class="logbox" id="botLog"></div>
+  <div class="stale" id="botStale"></div>
+</section>
+
+<nav class="tabs">
+  <button class="on" data-tab="widgets">
+    <svg viewBox="0 0 24 24"><path d="M4 5h7v7H4zM13 5h7v4h-7zM13 11h7v8h-7zM4 14h7v5H4z"/></svg>
+    Виджеты
+  </button>
+  <button data-tab="bot">
+    <svg viewBox="0 0 24 24"><rect x="4" y="7" width="16" height="12" rx="3"/><path d="M12 3v4M9 13h.01M15 13h.01"/></svg>
+    Бот
+  </button>
+</nav>
 
 <button class="fab" id="fab">
   <svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg>
@@ -273,6 +318,7 @@ function render(){
     ? `${n} ${plural(n,'виджет','виджета','виджетов')}${dn?` · ${dn} черновик`:''} · обновлено ${DATA.generated_at}`
     : (dn ? `${dn} ${plural(dn,'черновик','черновика','черновиков')}` : 'статус и виджеты');
   el('stale').textContent = DATA && DATA.generated_at ? `снимок данных: ${DATA.generated_at}` : '';
+  if(typeof renderBot === 'function') renderBot();
 }
 
 /* ---------- конструктор ---------- */
@@ -552,7 +598,31 @@ document.addEventListener('click', e => {
   if(a && TG && TG.openLink){ e.preventDefault(); TG.openLink(a.getAttribute('href')); }
 });
 
+function renderBot(){
+  const b = (DATA && DATA.bot) || null;
+  const stat = el('botStat'), checks = el('botChecks'), log = el('botLog'), stale = el('botStale');
+  if(!b){ stat.innerHTML = '<b>Нет данных</b>'; checks.innerHTML = ''; log.innerHTML = ''; return; }
+  const color = b.ok ? 'var(--ok)' : 'var(--bad)';
+  stat.innerHTML = `<span class="dot2" style="background:${color};box-shadow:0 0 0 4px ${b.ok?'rgba(77,208,138,.13)':'rgba(226,116,111,.13)'}"></span>
+    <div><b>${b.ok ? 'Работает' : 'Есть проблемы'}</b>
+    <small>${(b.status||[]).filter(s=>s.text==='Шлюз').map(s=>s.sub).join('') || 'Hermes'}</small></div>`;
+  checks.innerHTML = (b.checks||[]).map(c => `<div class="check">
+      <span class="mk ${c.ok?'ok':'bad'}">${c.ok?'●':'▲'}</span>${esc(c.name)}
+      <span class="v">${esc(c.value)}</span></div>`).join('');
+  log.innerHTML = (b.log||[]).map(l => `<div class="ln"><span class="t">${esc(l.t)}</span>
+      <span class="${esc(l.level)}">${esc(l.text)}</span></div>`).join('') || '<div class="ln">пусто</div>';
+  stale.textContent = DATA.generated_at ? `снимок: ${DATA.generated_at}` : '';
+}
+
+document.querySelectorAll('nav.tabs button').forEach(btn => btn.onclick = () => {
+  document.querySelectorAll('nav.tabs button').forEach(x => x.classList.toggle('on', x === btn));
+  document.querySelectorAll('.screen').forEach(s => s.classList.toggle('on', s.id === 'scr-' + btn.dataset.tab));
+  el('fab').style.display = btn.dataset.tab === 'widgets' ? 'flex' : 'none';
+  if(TG) TG.HapticFeedback?.impactOccurred('light');
+});
+
 render();
+renderBot();
 loadData();
 setInterval(loadData, 60000);
 </script>
