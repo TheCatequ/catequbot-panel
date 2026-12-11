@@ -251,12 +251,12 @@ function renderWidget(w, opts){
     body = (w.items||[]).map(it => `<a class="link" href="${esc(it.url||'#')}" target="_blank" rel="noopener">
         ${esc(it.label||it.text||it.url)}<span class="arr">↗</span></a>`).join('');
 
-  return `<div class="w ${opts.draft?'draft':''}">${head}<div class="bd">${body || '<div class="row"><span class="tt">пусто</span></div>'}</div></div>`;
+  return `<div class="w ${opts.draft?'draft':''}" ${opts.openable?`data-edit="${esc(w.id)}"`:''}>${head}<div class="bd">${body || '<div class="row"><span class="tt">пусто</span></div>'}</div></div>`;
 }
 
 function render(){
   const ws = (DATA && DATA.widgets) || [];
-  el('widgets').innerHTML = ws.map(w => renderWidget(w, {deletable:true})).join('')
+  el('widgets').innerHTML = ws.map(w => renderWidget(w, {deletable:true, openable:true})).join('')
                          + drafts.map(w => renderWidget(w, {draft:true, deletable:true})).join('');
   el('emptyBox').style.display = (ws.length + drafts.length) ? 'none' : 'block';
   const n = ws.length, dn = drafts.length;
@@ -312,7 +312,22 @@ function stepType(){
   });
 }
 
-function stepForm(){
+let editing = null;
+
+function openEditor(w){
+  if(w.type === 'reminders'){ toast('Этот список собирается из напоминаний — меняй их словами в чате'); return; }
+  editing = JSON.parse(JSON.stringify(w));
+  draft = {
+    id: w.id, type: w.type, title: w.title || '', subtitle: w.subtitle || '', order: w.order || 100,
+    items: (w.items && w.items.length) ? JSON.parse(JSON.stringify(w.items)) : (w.type==='note'||w.type==='countdown' ? [] : [{}]),
+    label: w.label || '', date: w.date || '', sub: w.sub || '', text: w.text || ''
+  };
+  if(draft.type === 'countdown' && draft.date && draft.date.includes('T'))
+    draft.date = draft.date.split('T')[0];
+  stepForm(true);
+}
+
+function stepForm(isEdit){
   const t = draft.type;
   const typeName = (TYPES.find(x=>x.t===t)||{}).name || 'Виджет';
   let html = `
@@ -337,7 +352,7 @@ function stepForm(){
 
   html += `<div class="label">Так это будет выглядеть</div><div class="prevbox" id="preview"></div>`;
 
-  openSheet(typeName, html,
+  openSheet(isEdit ? 'Изменить виджет' : typeName, html,
     `<button class="btn ghost" id="back">Назад</button><button class="btn" id="publish">Готово</button>`);
 
   const itemsBox = el('items');
@@ -389,7 +404,7 @@ function stepForm(){
   });
   updatePreview();
 
-  el('back').onclick = stepType;
+  el('back').onclick = isEdit ? closeSheet : stepType;
   el('publish').onclick = () => { readForm(); stepConfirm(); };
 }
 
@@ -472,12 +487,14 @@ function cleanForBot(w){
 
 function stepConfirm(){
   const payload = cleanForBot(draft);
-  const cmd = 'Добавь виджет:\n```json\n' + JSON.stringify(payload, null, 1) + '\n```';
-  openSheet('Проверь и отправь',
+  const isEdit = !!(editing && editing.id === payload.id);
+  const cmd = 'Сохрани виджет:\n```json\n' + JSON.stringify(payload, null, 1) + '\n```';
+  openSheet(isEdit ? 'Проверь и сохрани изменение' : 'Проверь и отправь',
     `<div class="prevbox">${renderWidget(payload, {})}</div>
      <div class="label">Что дальше</div>
-     <p class="hintline">Скопируй команду и вставь её боту в чат — он сохранит виджет, и страница обновится
-     через минуту. Если просто закрыть — останется черновиком на этом устройстве.</p>`,
+     <p class="hintline">${isEdit
+        ? 'Скопируй команду и вставь её боту — он найдёт виджет с тем же id и перезапишет его. Страница обновится через минуту.'
+        : 'Скопируй команду и вставь её боту в чат — он сохранит виджет, и страница обновится через минуту. Если просто закрыть — останется черновиком на этом устройстве.'}</p>`,
     `<button class="btn ghost" id="draftOnly">Черновиком</button>
      <button class="btn" id="sendBot">Скопировать и в чат</button>`);
 
@@ -501,6 +518,13 @@ el('fab').onclick = () => { if(TG) TG.HapticFeedback?.impactOccurred('light'); s
 el('reload').onclick = () => { loadData(); toast('Обновлено'); };
 
 document.addEventListener('click', e => {
+  const edit = e.target.closest('[data-edit]');
+  if(edit && !e.target.closest('[data-del]')){
+    const id = edit.dataset.edit;
+    const src = (DATA && (DATA.widgets||[]).find(w => w.id === id)) || drafts.find(w => w.id === id);
+    if(src) openEditor(src);
+    return;
+  }
   const del = e.target.closest('[data-del]');
   if(del){
     const id = del.dataset.del;
