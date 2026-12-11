@@ -1,7 +1,17 @@
 {
-  "generated_at": "11.12 10:51",
+  "generated_at": "11.12 10:58",
   "owner": "Лиза",
   "widgets": [
+    {
+      "id": "session",
+      "type": "countdown",
+      "title": "До сессии",
+      "order": 5.0,
+      "subtitle": "зимняя сессия",
+      "label": "До сессии",
+      "date": "2027-02-10",
+      "sub": "зимняя сессия"
+    },
     {
       "id": "deadlines",
       "type": "list",
