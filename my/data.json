@@ -1,5 +1,5 @@
 {
-  "generated_at": "11.12 13:54",
+  "generated_at": "11.12 13:56",
   "owner": "Я",
   "widgets": [
     {
@@ -92,11 +92,11 @@
       {
         "text": "Диск C:",
         "sub": "свободно",
-        "value": "344 ГБ"
+        "value": "342 ГБ"
       },
       {
         "text": "Сторож",
-        "sub": "последняя проверка 13:45",
+        "sub": "последняя проверка 13:55",
         "value": "всё ок"
       }
     ],
@@ -119,12 +119,12 @@
       {
         "name": "Сторож",
         "ok": true,
-        "value": "13:45"
+        "value": "13:55"
       },
       {
         "name": "Диск C:",
         "ok": true,
-        "value": "344 ГБ"
+        "value": "342 ГБ"
       }
     ],
     "log": [
@@ -132,12 +132,6 @@
         "t": "13:42:07",
         "level": "info",
         "src": "telegram_network",
-        "text": "Sticky Telegram path 149.154.166.110 failed; re-walking IPv4 literals before the hostname"
-      },
-      {
-        "t": "13:42:07",
-        "level": "info",
-        "src": "telegram_network",
         "text": "IPv4 Telegram API IP 149.154.166.110 failed: ConnectError('')"
       },
       {
@@ -247,6 +241,12 @@
         "level": "info",
         "src": "telegram_network",
         "text": "Using sticky IPv4 Telegram API path 149.154.166.110 (dual-stack hostname tried last — #87015)"
+      },
+      {
+        "t": "13:55:34",
+        "level": "info",
+        "src": "run",
+        "text": "Agent cache idle-TTL evict: session=… (idle=3798s)"
       }
     ],
     "ok": true
