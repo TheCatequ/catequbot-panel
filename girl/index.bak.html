@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Мои виджеты</title>
+<script src="https://telegram.org/js/telegram-web-app.js"></script>
+<style>
+  :root{
+    --bg:#17212b; --bg2:#1d2733; --card:#202b36; --line:#2a3644;
+    --text:#f2f6fa; --muted:#7d8f9e; --dim:#55697a;
+    --accent:#8b8cf0; --warn:#f0b354; --ok:#4dd08a;
+    --radius:12px; --pad:14px;
+  }
+  @media (prefers-color-scheme:light){
+    :root{ --bg:#fbfafd; --bg2:#f4f3fa; --card:#ffffff; --line:#e8e6f2;
+           --text:#141220; --muted:#6a6880; --dim:#9a98ad; --accent:#5b5ce0; }
+  }
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+  html,body{margin:0;padding:0}
+  body{background:var(--bg);color:var(--text);font:15px/1.45 -apple-system,"Segoe UI",Roboto,system-ui,sans-serif;
+       padding:var(--tg-safe-top,0) var(--pad) calc(24px + var(--tg-safe-bottom,0));}
+  button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer}
+
+  header{display:flex;align-items:center;gap:10px;padding:12px 0 6px}
+  header .ttl{font-size:17px;font-weight:650}
+  header .ttl small{display:block;font-size:11.5px;color:var(--muted);font-weight:400;margin-top:1px}
+  header .reload{margin-left:auto;width:32px;height:32px;display:grid;place-items:center;color:var(--muted)}
+  header .reload svg{width:18px;height:18px;stroke:currentColor;fill:none;stroke-width:1.9}
+
+  .widgets{display:flex;flex-direction:column;gap:11px;margin-top:6px}
+  .w{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+  .w .hd{padding:11px 13px 9px;border-bottom:1px solid var(--line)}
+  .w .hd b{font-size:13.5px;font-weight:650}
+  .w .hd small{display:block;font-size:11px;color:var(--muted);margin-top:1px}
+  .w .bd{padding:4px 0}
+
+  .row{display:flex;align-items:center;gap:10px;padding:10px 13px;min-height:42px;
+       border-bottom:1px solid var(--line)}
+  .row:last-child{border-bottom:0}
+  .row .tt{font-size:13.5px;min-width:0}
+  .row .tt small{display:block;font-size:11px;color:var(--muted);margin-top:1px}
+  .row .val{margin-left:auto;font-size:11.5px;color:var(--muted);font-variant-numeric:tabular-nums;white-space:nowrap}
+  .row.done .tt{color:var(--dim);text-decoration:line-through}
+  .box{width:17px;height:17px;flex:0 0 17px;border-radius:5px;border:1.6px solid var(--line);
+       display:grid;place-items:center;font-size:10px;color:#12101f}
+  .box.on{background:var(--accent);border-color:var(--accent)}
+  .bar{height:4px;border-radius:3px;background:#28323e;margin-top:7px;overflow:hidden}
+  .bar i{display:block;height:100%;background:var(--accent);border-radius:3px}
+  .prog{padding:11px 13px;border-bottom:1px solid var(--line)}
+  .prog:last-child{border-bottom:0}
+  .prog .top{display:flex;align-items:baseline;gap:8px}
+  .prog .top b{font-size:13.5px;font-weight:600}
+  .prog .top span{margin-left:auto;font-size:11px;color:var(--muted);font-variant-numeric:tabular-nums}
+  .prog .hint{font-size:11px;color:var(--dim);margin-top:6px}
+
+  .cd{padding:13px;display:flex;align-items:center;gap:12px}
+  .cd .n{text-align:center;min-width:52px}
+  .cd .n b{display:block;font-size:24px;font-weight:700;color:var(--warn);font-variant-numeric:tabular-nums;line-height:1}
+  .cd .n small{font-size:10px;letter-spacing:.06em;text-transform:uppercase;color:var(--dim)}
+  .cd .l{font-size:13.5px;font-weight:600;min-width:0}
+  .cd .l small{display:block;font-size:11.5px;color:var(--muted);font-weight:400;margin-top:2px}
+  .cd.past .n b{color:var(--dim)}
+
+  .note{padding:12px 13px;font-size:13px;color:var(--text);line-height:1.55;white-space:pre-wrap}
+  a.link{display:flex;align-items:center;gap:8px;padding:11px 13px;border-bottom:1px solid var(--line);
+         font-size:13.5px;color:var(--text);text-decoration:none}
+  a.link:last-child{border-bottom:0}
+  a.link .arr{margin-left:auto;color:var(--dim)}
+
+  .empty{background:var(--card);border:1px dashed var(--line);border-radius:var(--radius);
+         padding:22px 16px;text-align:center;margin-top:10px}
+  .empty b{display:block;font-size:14.5px;margin-bottom:6px}
+  .empty p{font-size:12.5px;color:var(--muted);line-height:1.6;margin:0 0 12px}
+  .empty code{font-family:ui-monospace,Consolas,monospace;font-size:11.5px;background:var(--bg2);
+              border:1px solid var(--line);border-radius:6px;padding:3px 7px;display:inline-block;margin:2px 3px}
+  .stale{text-align:center;font-size:11px;color:var(--dim);margin-top:14px}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="ttl">Мои виджеты<small id="sub">собираются ботом</small></div>
+  <button class="reload" id="reload" aria-label="Обновить">
+    <svg viewBox="0 0 24 24"><path d="M20 11a8 8 0 10-2.3 5.7"/><path d="M20 5v6h-6"/></svg>
+  </button>
+</header>
+
+<div class="widgets" id="widgets"></div>
+<div id="emptyBox" style="display:none" class="empty">
+  <b>Пока ни одного виджета</b>
+  <p>Напиши боту в чат, какой виджет нужен — например:</p>
+  <code>сделай виджет «Дедлайны» со списком</code>
+  <code>добавь счётчик до 14.12</code>
+  <code>виджет прогресса по предметам</code>
+</div>
+<div class="stale" id="stale"></div>
+
+<script src="data.js"></script>
+<script>
+const TG = window.Telegram && window.Telegram.WebApp ? window.Telegram.WebApp : null;
+
+function applyTheme(){
+  if(!TG) return;
+  try{
+    TG.ready(); TG.expand();
+    document.documentElement.style.setProperty('--tg-safe-top', (TG.contentSafeAreaInset?.top||0)+'px');
+    document.documentElement.style.setProperty('--tg-safe-bottom', (TG.contentSafeAreaInset?.bottom||0)+'px');
+    const p = TG.themeParams || {}, s = document.documentElement.style;
+    if(p.bg_color) s.setProperty('--bg', p.bg_color);
+    if(p.secondary_bg_color) s.setProperty('--bg2', p.secondary_bg_color);
+    if(p.text_color) s.setProperty('--text', p.text_color);
+    if(p.hint_color) s.setProperty('--muted', p.hint_color);
+    if(p.link_color) s.setProperty('--accent', p.link_color);
+    if(p.section_separator_color) s.setProperty('--line', p.section_separator_color);
+    if(p.section_bg_color) s.setProperty('--card', p.section_bg_color);
+  }catch(e){}
+}
+applyTheme();
+
+let DATA = window.__DATA__ || null;
+const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+
+async function loadData(){
+  try{
+    const r = await fetch('./data.json', {cache:'no-store'});
+    if(r.ok) DATA = await r.json();
+  }catch(e){}
+  render();
+}
+
+function daysLeft(dateStr){
+  const d = new Date(String(dateStr) + 'T00:00:00');
+  if(isNaN(d)) return null;
+  const today = new Date();
+  today.setHours(0,0,0,0);
+  return Math.round((d - today) / 86400000);
+}
+
+function plural(n, one, few, many){
+  n = Math.abs(n);
+  if(n % 10 === 1 && n % 100 !== 11) return one;
+  if(n % 10 >= 2 && n % 10 <= 4 && (n % 100 < 10 || n % 100 >= 20)) return few;
+  return many;
+}
+
+function renderWidget(w){
+  const head = `<div class="hd"><b>${esc(w.title)}</b>${w.subtitle?`<small>${esc(w.subtitle)}</small>`:''}</div>`;
+  let body = '';
+
+  if(w.type === 'list'){
+    body = (w.items||[]).map(it => `<div class="row">
+        <span class="tt">${esc(it.text)}${it.sub?`<small>${esc(it.sub)}</small>`:''}</span>
+        ${it.value?`<span class="val">${esc(it.value)}</span>`:''}
+      </div>`).join('');
+  }
+
+  if(w.type === 'checklist'){
+    body = (w.items||[]).map(it => `<div class="row ${it.done?'done':''}">
+        <span class="box ${it.done?'on':''}">${it.done?'✓':''}</span>
+        <span class="tt">${esc(it.text)}${it.sub?`<small>${esc(it.sub)}</small>`:''}</span>
+      </div>`).join('');
+  }
+
+  if(w.type === 'progress'){
+    body = (w.items||[]).map(it => `<div class="prog">
+        <div class="top"><b>${esc(it.name||it.text)}</b><span>${it.percent ?? 0}%</span></div>
+        <div class="bar"><i style="width:${it.percent ?? 0}%"></i></div>
+        ${it.hint?`<div class="hint">${esc(it.hint)}</div>`:''}
+      </div>`).join('');
+  }
+
+  if(w.type === 'countdown'){
+    const d = daysLeft(w.date);
+    const past = d !== null && d < 0;
+    const num = d === null ? '—' : Math.abs(d);
+    const unit = d === null ? '' : (past ? plural(num,'день назад','дня назад','дней назад')
+                                        : plural(num,'день','дня','дней'));
+    body = `<div class="cd ${past?'past':''}">
+        <div class="n"><b>${num}</b><small>${past?'прошло':'осталось'}</small></div>
+        <div class="l">${esc(w.label || w.title)}${w.sub?`<small>${esc(w.sub)}</small>`:''}
+          <small>${esc(w.date)} · ${unit}</small></div>
+      </div>`;
+  }
+
+  if(w.type === 'note'){
+    body = `<div class="note">${esc(w.text)}</div>`;
+  }
+
+  if(w.type === 'links'){
+    body = (w.items||[]).map(it => {
+      const label = esc(it.label || it.text || it.url);
+      const href = esc(it.url || '#');
+      return `<a class="link" href="${href}" target="_blank" rel="noopener">${label}<span class="arr">↗</span></a>`;
+    }).join('');
+  }
+
+  return `<div class="w">${head}<div class="bd">${body || '<div class="row"><span class="tt">пусто</span></div>'}</div></div>`;
+}
+
+function render(){
+  const box = document.getElementById('widgets');
+  const empty = document.getElementById('emptyBox');
+  if(!DATA){ box.innerHTML = ''; empty.style.display = 'block'; return; }
+  const ws = DATA.widgets || [];
+  box.innerHTML = ws.map(renderWidget).join('');
+  empty.style.display = ws.length ? 'none' : 'block';
+  document.getElementById('sub').textContent = ws.length
+    ? `${ws.length} ${plural(ws.length,'виджет','виджета','виджетов')} · обновлено ${DATA.generated_at}`
+    : 'собираются ботом';
+  document.getElementById('stale').textContent = DATA.generated_at ? `снимок данных: ${DATA.generated_at}` : '';
+}
+
+document.getElementById('reload').onclick = () => { loadData(); if(TG) TG.HapticFeedback?.impactOccurred('light'); };
+
+document.addEventListener('click', e => {
+  const a = e.target.closest('a.link');
+  if(a && TG && TG.openLink){ e.preventDefault(); TG.openLink(a.getAttribute('href')); }
+});
+
+render();
+loadData();
+setInterval(loadData, 60000);
+</script>
+</body>
+</html>
