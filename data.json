@@ -1,5 +1,5 @@
 {
-  "generated_at": "11.12 23:41",
+  "generated_at": "12.12 00:11",
   "bot": {
     "username": "catequbot",
     "name": "CatequBot"
@@ -8,14 +8,14 @@
     "running": false,
     "polling": false,
     "pid": 6176,
-    "uptime": "14ч 35м",
+    "uptime": "15ч 5м",
     "since": null
   },
   "metrics": {
-    "inbound_today": 66,
-    "outbound_today": 70,
-    "last_reply_at": "18:36",
-    "last_reply_chars": 47,
+    "inbound_today": 0,
+    "outbound_today": 0,
+    "last_reply_at": null,
+    "last_reply_chars": null,
     "disk_free_gb": 350
   },
   "checks": [
