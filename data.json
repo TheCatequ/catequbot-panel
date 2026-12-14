@@ -1,5 +1,5 @@
 {
-  "generated_at": "14.12 08:41",
+  "generated_at": "14.12 09:11",
   "bot": {
     "username": "catequbot",
     "name": "CatequBot"
@@ -8,7 +8,7 @@
     "running": true,
     "polling": true,
     "pid": 19948,
-    "uptime": "0ч 26м",
+    "uptime": "0ч 56м",
     "since": "08:20:43"
   },
   "metrics": {
@@ -66,90 +66,6 @@
   ],
   "log": [
     {
-      "t": "08:22:57",
-      "d": "12-14",
-      "level": "info",
-      "src": "run",
-      "text": "Exec approval card delivered (message_id=149, request_id=6c96442dce9a4cc783244e8f460f74d2, sessi"
-    },
-    {
-      "t": "08:23:23",
-      "d": "12-14",
-      "level": "info",
-      "src": "adapter",
-      "text": "Telegram button resolved 1 approval(s) for session agent:telegram:dm:882…284 (choice=once, user="
-    },
-    {
-      "t": "08:23:28",
-      "d": "12-14",
-      "level": "info",
-      "src": "run",
-      "text": "Exec approval card delivered (message_id=150, request_id=413e9cacf47647609aca97f30de36887, sessi"
-    },
-    {
-      "t": "08:23:30",
-      "d": "12-14",
-      "level": "info",
-      "src": "adapter",
-      "text": "Telegram button resolved 1 approval(s) for session agent:telegram:dm:882…284 (choice=once, user="
-    },
-    {
-      "t": "08:25:06",
-      "d": "12-14",
-      "level": "info",
-      "src": "adapter",
-      "text": "Cached user photo at C:\\Users\\Catequ\\AppData\\Local\\hermes\\cache\\images\\img_c7e2f02fe6dc.jpg"
-    },
-    {
-      "t": "08:25:07",
-      "d": "12-14",
-      "level": "info",
-      "src": "adapter",
-      "text": "Flushing photo batch agent:telegram:dm:882…284:from:882391284:photo-burst with 1 image(s)"
-    },
-    {
-      "t": "08:25:07",
-      "d": "12-14",
-      "level": "info",
-      "src": "run",
-      "text": "response ready: platform=telegram chat=882…284 session=… time=208.6s api_calls=15 response=0 cha"
-    },
-    {
-      "t": "08:25:08",
-      "d": "12-14",
-      "level": "info",
-      "src": "run",
-      "text": "inbound message: platform=telegram user=h:… chat=h:06f7a8f81e msg_len=9 reply_to_id=None"
-    },
-    {
-      "t": "08:30:40",
-      "d": "12-14",
-      "level": "info",
-      "src": "run",
-      "text": "response ready: platform=telegram chat=882…284 session=… time=332.6s api_calls=31 response=675 c"
-    },
-    {
-      "t": "08:30:41",
-      "d": "12-14",
-      "level": "info",
-      "src": "base",
-      "text": "Sending response (675 chars) to 882391284"
-    },
-    {
-      "t": "08:31:01",
-      "d": "12-14",
-      "level": "info",
-      "src": "run",
-      "text": "inbound message: platform=telegram user=h:… chat=h:06f7a8f81e msg_len=18 reply_to_id=None"
-    },
-    {
-      "t": "08:32:11",
-      "d": "12-14",
-      "level": "info",
-      "src": "run",
-      "text": "response ready: platform=telegram chat=882…284 session=… time=69.6s api_calls=4 response=139 cha"
-    },
-    {
       "t": "08:32:11",
       "d": "12-14",
       "level": "info",
@@ -176,6 +92,90 @@
       "level": "info",
       "src": "base",
       "text": "Sending response (109 chars) to 882391284"
+    },
+    {
+      "t": "08:43:22",
+      "d": "12-14",
+      "level": "info",
+      "src": "telegram_network",
+      "text": "Sticky Telegram path 149.154.166.110 failed; re-walking IPv4 literals before the hostname"
+    },
+    {
+      "t": "08:43:22",
+      "d": "12-14",
+      "level": "info",
+      "src": "telegram_network",
+      "text": "IPv4 Telegram API IP 149.154.166.110 failed: ConnectTimeout('')"
+    },
+    {
+      "t": "08:43:33",
+      "d": "12-14",
+      "level": "info",
+      "src": "telegram_network",
+      "text": "Telegram API transport recovered via 149.154.167.220 after 149.154.166.110 failed: ConnectTimeou"
+    },
+    {
+      "t": "08:43:33",
+      "d": "12-14",
+      "level": "info",
+      "src": "telegram_network",
+      "text": "Using sticky IPv4 Telegram API path 149.154.167.220 (dual-stack hostname tried last — #87015)"
+    },
+    {
+      "t": "08:47:51",
+      "d": "12-14",
+      "level": "info",
+      "src": "telegram_network",
+      "text": "Sticky Telegram path 149.154.166.110 failed; re-walking IPv4 literals before the hostname"
+    },
+    {
+      "t": "08:47:51",
+      "d": "12-14",
+      "level": "info",
+      "src": "telegram_network",
+      "text": "IPv4 Telegram API IP 149.154.166.110 failed: ConnectError('')"
+    },
+    {
+      "t": "08:47:52",
+      "d": "12-14",
+      "level": "info",
+      "src": "telegram_network",
+      "text": "Telegram API transport recovered via 149.154.167.220 after 149.154.166.110 failed: ConnectError("
+    },
+    {
+      "t": "08:47:52",
+      "d": "12-14",
+      "level": "info",
+      "src": "telegram_network",
+      "text": "Using sticky IPv4 Telegram API path 149.154.167.220 (dual-stack hostname tried last — #87015)"
+    },
+    {
+      "t": "09:10:36",
+      "d": "12-14",
+      "level": "info",
+      "src": "telegram_network",
+      "text": "Sticky Telegram path 149.154.167.220 failed; re-walking IPv4 literals before the hostname"
+    },
+    {
+      "t": "09:10:36",
+      "d": "12-14",
+      "level": "info",
+      "src": "telegram_network",
+      "text": "IPv4 Telegram API IP 149.154.167.220 failed: ConnectTimeout('')"
+    },
+    {
+      "t": "09:10:46",
+      "d": "12-14",
+      "level": "info",
+      "src": "telegram_network",
+      "text": "Telegram API transport recovered via 149.154.166.110 after 149.154.167.220 failed: ConnectTimeou"
+    },
+    {
+      "t": "09:10:46",
+      "d": "12-14",
+      "level": "info",
+      "src": "telegram_network",
+      "text": "Using sticky IPv4 Telegram API path 149.154.166.110 (dual-stack hostname tried last — #87015)"
     }
   ]
 }
