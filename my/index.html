@@ -140,6 +140,35 @@
   .logbox .ln{display:flex;gap:7px}
   .logbox .t{color:var(--dim);flex:0 0 auto}
   .logbox .ok{color:#7fc99f} .logbox .warn{color:#d8b072} .logbox .bad{color:#e08b8b}
+/* карточки для зубрёжки */
+  .cardsum{padding:11px 13px;display:flex;align-items:center;gap:10px}
+  .cardsum .info{font-size:12.5px;color:var(--muted);line-height:1.4}
+  .cardsum .info b{color:var(--text);font-size:13px}
+  .cardsum .go{margin-left:auto;background:var(--accent);color:var(--accent-ink);font-weight:650;
+       font-size:12.5px;padding:9px 15px;border-radius:20px;white-space:nowrap}
+  .deck{position:fixed;inset:0;background:var(--bg);z-index:40;display:none;flex-direction:column;
+       padding:calc(10px + var(--tg-safe-top,0)) 14px calc(14px + var(--tg-safe-bottom,0))}
+  .deck.open{display:flex}
+  .deck .top{display:flex;align-items:center;gap:10px;padding-bottom:10px}
+  .deck .top .t{font-size:13px;color:var(--muted)}
+  .deck .top .p{margin-left:auto;font-size:13px;font-weight:650;font-variant-numeric:tabular-nums}
+  .deck .top .x{color:var(--muted);font-size:18px;line-height:1}
+  .deck .bar2{height:3px;background:var(--bg2);border-radius:2px;overflow:hidden}
+  .deck .bar2 i{display:block;height:100%;background:var(--accent);border-radius:2px;transition:width .2s}
+  .deck .card{flex:1;overflow:auto;margin-top:12px;background:var(--card);border:1px solid var(--line);
+       border-radius:14px;padding:16px 15px}
+  .deck .q{font-size:16px;font-weight:650;line-height:1.35}
+  .deck .hint{margin-top:10px;font-size:12px;color:var(--dim)}
+  .deck .a{margin-top:14px;font-size:13.5px;line-height:1.55;white-space:pre-wrap}
+  .deck .ex{margin-top:12px;padding:10px 11px;background:var(--bg2);border:1px solid var(--line);
+       border-radius:9px;font-size:12.5px;line-height:1.5}
+  .deck .ex b{display:block;font-size:10px;letter-spacing:.07em;text-transform:uppercase;
+       color:var(--dim);margin-bottom:3px}
+  .deck .btns{display:flex;gap:8px;margin-top:12px}
+  .deck .btns button{flex:1;padding:13px;border-radius:10px;font-size:13px;font-weight:600;text-align:center}
+  .deck .btns .again{background:var(--bg2);border:1px solid var(--line);color:var(--text);font-weight:500}
+  .deck .btns .know{background:var(--accent);color:var(--accent-ink)}
+  .deck .btns .nav{background:transparent;border:1px solid var(--line);color:var(--muted);flex:0 0 46px}
   .toast{position:fixed;left:50%;bottom:calc(92px + var(--tg-safe-bottom,0));transform:translateX(-50%);
        background:var(--text);color:var(--bg);font-size:12.5px;padding:9px 15px;border-radius:20px;opacity:0;
        transition:opacity .2s;pointer-events:none;z-index:30;max-width:88%;text-align:center}
@@ -170,6 +199,22 @@
   <div class="logbox" id="botLog"></div>
   <div class="stale" id="botStale"></div>
 </section>
+
+<div class="deck" id="deck">
+  <div class="top">
+    <span class="t" id="deckTitle">Карточки</span>
+    <span class="p" id="deckPos">1 / 1</span>
+    <button class="x" id="deckClose">✕</button>
+  </div>
+  <div class="bar2"><i id="deckBar" style="width:0%"></i></div>
+  <div class="card" id="deckCard"></div>
+  <div class="btns">
+    <button class="nav" id="deckPrev">‹</button>
+    <button class="again" id="deckAgain">Повторить</button>
+    <button class="know" id="deckKnow">Знаю</button>
+    <button class="nav" id="deckNext">›</button>
+  </div>
+</div>
 
 <nav class="tabs">
   <button class="on" data-tab="widgets">
@@ -285,6 +330,17 @@ function renderWidget(w, opts){
           <small>${esc(w.date)} · ${unit}</small></div></div>`;
   }
 
+  if(w.type === 'cards'){
+    const n = (w.items||[]).length;
+    const st = deckState(w.id);
+    const know = st.know.length;
+    body = `<div class="cardsum">
+        <div class="info"><b>${n} ${plural(n,'карточка','карточки','карточек')}</b><br>
+          ${know ? `знаю ${know} из ${n}` : 'ещё не открывал'}</div>
+        <button class="go" data-deck="${esc(w.id)}">Открыть</button>
+      </div>`;
+  }
+
   if(w.type === 'status')
     body = (w.items||[]).map(it => {
       const bad = /лежит|проблема|сбои/i.test(String(it.value||''));
@@ -320,6 +376,84 @@ function render(){
   el('stale').textContent = DATA && DATA.generated_at ? `снимок данных: ${DATA.generated_at}` : '';
   if(typeof renderBot === 'function') renderBot();
 }
+
+/* ---------- карточки ---------- */
+function deckState(id){
+  let all = {};
+  try{ all = JSON.parse(localStorage.getItem('my.cards') || '{}'); }catch(e){ all = {}; }
+  const s = all[id] || {};
+  return {know: s.know || [], repeat: s.repeat || [], pos: s.pos || 0};
+}
+function saveDeckState(id, st){
+  let all = {};
+  try{ all = JSON.parse(localStorage.getItem('my.cards') || '{}'); }catch(e){ all = {}; }
+  all[id] = st;
+  try{ localStorage.setItem('my.cards', JSON.stringify(all)); }catch(e){}
+}
+
+let deck = null;   // {widget, items, idx, shown}
+
+function openDeck(id){
+  const w = (DATA && (DATA.widgets||[]).find(x => x.id === id)) || drafts.find(x => x.id === id);
+  if(!w || !(w.items||[]).length){ toast('В карточках пока пусто'); return; }
+  const items = w.items.slice();
+  const st = deckState(id);
+  let idx = Math.min(st.pos || 0, items.length - 1);
+  // «повторить» идут первыми
+  if(st.repeat.length){
+    const rep = st.repeat.filter(i => i < items.length);
+    const know = items.map((_, i) => i).filter(i => !rep.includes(i));
+    deck = {widget: w, order: [...rep, ...know], items, idx: 0, shown: false};
+  } else {
+    deck = {widget: w, order: items.map((_, i) => i), items, idx, shown: false};
+  }
+  el('deck').classList.add('open');
+  paintDeck();
+}
+
+function paintDeck(){
+  if(!deck) return;
+  const i = deck.order[deck.idx];
+  const card = deck.items[i] || {q: '—', a: ''};
+  el('deckTitle').textContent = deck.widget.title;
+  el('deckPos').textContent = `${deck.idx + 1} / ${deck.order.length}`;
+  el('deckBar').style.width = `${((deck.idx + 1) / deck.order.length) * 100}%`;
+  const extras = (card.extra || []).map(e => `<div class="ex"><b>${esc(e.k)}</b>${esc(e.v)}</div>`).join('');
+  el('deckCard').innerHTML = `<div class="q">${esc(card.q)}</div>
+    ${deck.shown ? `<div class="a">${esc(card.a)}</div>${extras}`
+                 : `<div class="hint">Нажми на карточку, чтобы увидеть ответ</div>`}`;
+  if(TG) TG.HapticFeedback?.impactOccurred('light');
+}
+
+function deckMove(step){
+  if(!deck) return;
+  deck.idx = (deck.idx + step + deck.order.length) % deck.order.length;
+  deck.shown = false;
+  const st = deckState(deck.widget.id); st.pos = deck.idx; saveDeckState(deck.widget.id, st);
+  paintDeck();
+}
+
+function deckMark(know){
+  if(!deck) return;
+  const i = deck.order[deck.idx];
+  const st = deckState(deck.widget.id);
+  st.know = st.know.filter(x => x !== i);
+  st.repeat = st.repeat.filter(x => x !== i);
+  (know ? st.know : st.repeat).push(i);
+  st.pos = deck.idx + 1 < deck.order.length ? deck.idx + 1 : 0;
+  saveDeckState(deck.widget.id, st);
+  deck.idx = st.pos;
+  deck.shown = false;
+  paintDeck();
+  render();
+}
+
+el('deckClose').onclick = () => { el('deck').classList.remove('open'); deck = null; render(); };
+el('deckCard').onclick = () => { if(deck && !deck.shown){ deck.shown = true; paintDeck(); } };
+el('deckPrev').onclick = () => deckMove(-1);
+el('deckNext').onclick = () => deckMove(1);
+el('deckAgain').onclick = () => deckMark(false);
+el('deckKnow').onclick = () => deckMark(true);
 
 /* ---------- конструктор ---------- */
 const TYPES = [
@@ -574,6 +708,8 @@ el('fab').onclick = () => { if(TG) TG.HapticFeedback?.impactOccurred('light'); s
 el('reload').onclick = () => { loadData(); toast('Обновлено'); };
 
 document.addEventListener('click', e => {
+  const deckBtn = e.target.closest('[data-deck]');
+  if(deckBtn){ openDeck(deckBtn.dataset.deck); return; }
   const edit = e.target.closest('[data-edit]');
   if(edit && !e.target.closest('[data-del]')){
     const id = edit.dataset.edit;
