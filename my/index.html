@@ -157,7 +157,15 @@
   .deck .bar2 i{display:block;height:100%;background:var(--accent);border-radius:2px;transition:width .2s}
   .deck .card{flex:1;overflow:auto;margin-top:12px;background:var(--card);border:1px solid var(--line);
        border-radius:14px;padding:16px 15px}
-  .deck .q{font-size:16px;font-weight:650;line-height:1.35}
+.deck .card{display:flex;flex-direction:column;justify-content:flex-start}
+  .deck .q{font-size:19px;font-weight:700;line-height:1.3}
+  .deck .a{margin-top:14px;font-size:15px;line-height:1.62;white-space:pre-wrap}
+  .deck .f{margin-top:14px;padding:11px 12px;background:var(--bg2);border:1px solid var(--line);
+       border-left:3px solid var(--accent);border-radius:8px;font-family:ui-monospace,Consolas,monospace;
+       font-size:13px;line-height:1.55;overflow-wrap:anywhere}
+  .deck .more{margin-top:14px;font-size:12.5px;color:var(--accent);text-align:left;padding:4px 0}
+  .deck .extras{margin-top:6px}
+  .deck .hint{margin-top:auto;padding-top:18px;font-size:13px;color:var(--dim)}
   .deck .hint{margin-top:10px;font-size:12px;color:var(--dim)}
   .deck .a{margin-top:14px;font-size:13.5px;line-height:1.55;white-space:pre-wrap}
   .deck .ex{margin-top:12px;padding:10px 11px;background:var(--bg2);border:1px solid var(--line);
@@ -405,7 +413,7 @@ function openDeck(id){
     const know = items.map((_, i) => i).filter(i => !rep.includes(i));
     deck = {widget: w, order: [...rep, ...know], items, idx: 0, shown: false};
   } else {
-    deck = {widget: w, order: items.map((_, i) => i), items, idx, shown: false};
+    deck = {widget: w, order: items.map((_, i) => i), items, idx, shown: false, more: false};
   }
   el('deck').classList.add('open');
   paintDeck();
@@ -419,16 +427,24 @@ function paintDeck(){
   el('deckPos').textContent = `${deck.idx + 1} / ${deck.order.length}`;
   el('deckBar').style.width = `${((deck.idx + 1) / deck.order.length) * 100}%`;
   const extras = (card.extra || []).map(e => `<div class="ex"><b>${esc(e.k)}</b>${esc(e.v)}</div>`).join('');
+  const more = (card.extra || []).length && deck.shown
+    ? `<button class="more" id="deckMore">${deck.more ? 'Скрыть подробности' : 'Подробнее'}</button>
+       <div class="extras" style="display:${deck.more ? 'block' : 'none'}">${extras}</div>`
+    : '';
   el('deckCard').innerHTML = `<div class="q">${esc(card.q)}</div>
-    ${deck.shown ? `<div class="a">${esc(card.a)}</div>${extras}`
-                 : `<div class="hint">Нажми на карточку, чтобы увидеть ответ</div>`}`;
+    ${deck.shown
+      ? `<div class="a">${esc(card.a)}</div>
+         ${card.f ? `<div class="f">${esc(card.f)}</div>` : ''}${more}`
+      : `<div class="hint">Нажми на карточку, чтобы увидеть объяснение</div>`}`;
+  const moreBtn = document.getElementById('deckMore');
+  if(moreBtn) moreBtn.onclick = (e) => { e.stopPropagation(); deck.more = !deck.more; paintDeck(); };
   if(TG) TG.HapticFeedback?.impactOccurred('light');
 }
 
 function deckMove(step){
   if(!deck) return;
   deck.idx = (deck.idx + step + deck.order.length) % deck.order.length;
-  deck.shown = false;
+  deck.shown = false; deck.more = false;
   const st = deckState(deck.widget.id); st.pos = deck.idx; saveDeckState(deck.widget.id, st);
   paintDeck();
 }
@@ -443,7 +459,7 @@ function deckMark(know){
   st.pos = deck.idx + 1 < deck.order.length ? deck.idx + 1 : 0;
   saveDeckState(deck.widget.id, st);
   deck.idx = st.pos;
-  deck.shown = false;
+  deck.shown = false; deck.more = false;
   paintDeck();
   render();
 }
