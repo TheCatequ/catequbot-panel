@@ -3,23 +3,6 @@ window.__DATA__ = {
   "owner": "Я",
   "widgets": [
     {
-      "id": "reminders",
-      "type": "reminders",
-      "title": "Напоминания",
-      "subtitle": "приходят в мой чат",
-      "order": 5,
-      "items": [
-        {
-          "text": "Проверить бэкап и сторожа",
-          "value": "по будням 09:30"
-        },
-        {
-          "text": "Лаба по матанализу: сдать до 15.12",
-          "value": "14.12 в 18:00"
-        }
-      ]
-    },
-    {
       "id": "session",
       "type": "countdown",
       "title": "До сессии",
