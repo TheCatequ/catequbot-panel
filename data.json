@@ -1,5 +1,5 @@
 {
-  "generated_at": "14.12 08:23",
+  "generated_at": "14.12 08:41",
   "bot": {
     "username": "catequbot",
     "name": "CatequBot"
@@ -8,15 +8,15 @@
     "running": true,
     "polling": true,
     "pid": 19948,
-    "uptime": "0ч 9м",
+    "uptime": "0ч 26м",
     "since": "08:20:43"
   },
   "metrics": {
-    "inbound_today": 2,
-    "outbound_today": 1,
-    "last_reply_at": "08:20",
-    "last_reply_chars": 39,
-    "disk_free_gb": 345
+    "inbound_today": 5,
+    "outbound_today": 6,
+    "last_reply_at": "08:35",
+    "last_reply_chars": 109,
+    "disk_free_gb": 344
   },
   "checks": [
     {
@@ -37,7 +37,7 @@
     {
       "name": "Диск C:",
       "ok": true,
-      "value": "345 ГБ свободно"
+      "value": "344 ГБ свободно"
     }
   ],
   "actions": [
@@ -66,90 +66,6 @@
   ],
   "log": [
     {
-      "t": "08:20:43",
-      "d": "12-14",
-      "level": "info",
-      "src": "telegram_network",
-      "text": "Using sticky IPv4 Telegram API path 149.154.166.110 (dual-stack hostname tried last — #87015)"
-    },
-    {
-      "t": "08:20:43",
-      "d": "12-14",
-      "level": "ok",
-      "src": "adapter",
-      "text": "Telegram polling confirmed healthy: getUpdates progressing (generation 1)"
-    },
-    {
-      "t": "08:20:43",
-      "d": "12-14",
-      "level": "ok",
-      "src": "adapter",
-      "text": "set_my_commands OK for scope BotCommandScopeDefault (60 cmds)"
-    },
-    {
-      "t": "08:20:43",
-      "d": "12-14",
-      "level": "ok",
-      "src": "adapter",
-      "text": "set_my_commands OK for scope BotCommandScopeAllPrivateChats (60 cmds)"
-    },
-    {
-      "t": "08:20:43",
-      "d": "12-14",
-      "level": "ok",
-      "src": "adapter",
-      "text": "set_my_commands OK for scope BotCommandScopeAllGroupChats (60 cmds)"
-    },
-    {
-      "t": "08:20:43",
-      "d": "12-14",
-      "level": "warn",
-      "src": "adapter",
-      "text": "Telegram menu: 60 commands registered, 49 hidden (over 60 limit). Use /help <page> for the full "
-    },
-    {
-      "t": "08:20:43",
-      "d": "12-14",
-      "level": "info",
-      "src": "run",
-      "text": "inbound message: platform=telegram user=h:… chat=h:06f7a8f81e msg_len=15 reply_to_id=None"
-    },
-    {
-      "t": "08:20:49",
-      "d": "12-14",
-      "level": "info",
-      "src": "run",
-      "text": "response ready: platform=telegram chat=882…284 session=… time=5.4s api_calls=1 response=39 chars"
-    },
-    {
-      "t": "08:20:49",
-      "d": "12-14",
-      "level": "info",
-      "src": "base",
-      "text": "Sending response (39 chars) to 882391284"
-    },
-    {
-      "t": "08:21:39",
-      "d": "12-14",
-      "level": "info",
-      "src": "run",
-      "text": "inbound message: platform=telegram user=h:… chat=h:06f7a8f81e msg_len=18 reply_to_id=None"
-    },
-    {
-      "t": "08:22:29",
-      "d": "12-14",
-      "level": "info",
-      "src": "run",
-      "text": "Exec approval card delivered (message_id=148, request_id=64279cc3940b4e17baf07e456e0cc761, sessi"
-    },
-    {
-      "t": "08:22:37",
-      "d": "12-14",
-      "level": "info",
-      "src": "adapter",
-      "text": "Telegram button resolved 1 approval(s) for session agent:telegram:dm:882…284 (choice=once, user="
-    },
-    {
       "t": "08:22:57",
       "d": "12-14",
       "level": "info",
@@ -176,6 +92,90 @@
       "level": "info",
       "src": "adapter",
       "text": "Telegram button resolved 1 approval(s) for session agent:telegram:dm:882…284 (choice=once, user="
+    },
+    {
+      "t": "08:25:06",
+      "d": "12-14",
+      "level": "info",
+      "src": "adapter",
+      "text": "Cached user photo at C:\\Users\\Catequ\\AppData\\Local\\hermes\\cache\\images\\img_c7e2f02fe6dc.jpg"
+    },
+    {
+      "t": "08:25:07",
+      "d": "12-14",
+      "level": "info",
+      "src": "adapter",
+      "text": "Flushing photo batch agent:telegram:dm:882…284:from:882391284:photo-burst with 1 image(s)"
+    },
+    {
+      "t": "08:25:07",
+      "d": "12-14",
+      "level": "info",
+      "src": "run",
+      "text": "response ready: platform=telegram chat=882…284 session=… time=208.6s api_calls=15 response=0 cha"
+    },
+    {
+      "t": "08:25:08",
+      "d": "12-14",
+      "level": "info",
+      "src": "run",
+      "text": "inbound message: platform=telegram user=h:… chat=h:06f7a8f81e msg_len=9 reply_to_id=None"
+    },
+    {
+      "t": "08:30:40",
+      "d": "12-14",
+      "level": "info",
+      "src": "run",
+      "text": "response ready: platform=telegram chat=882…284 session=… time=332.6s api_calls=31 response=675 c"
+    },
+    {
+      "t": "08:30:41",
+      "d": "12-14",
+      "level": "info",
+      "src": "base",
+      "text": "Sending response (675 chars) to 882391284"
+    },
+    {
+      "t": "08:31:01",
+      "d": "12-14",
+      "level": "info",
+      "src": "run",
+      "text": "inbound message: platform=telegram user=h:… chat=h:06f7a8f81e msg_len=18 reply_to_id=None"
+    },
+    {
+      "t": "08:32:11",
+      "d": "12-14",
+      "level": "info",
+      "src": "run",
+      "text": "response ready: platform=telegram chat=882…284 session=… time=69.6s api_calls=4 response=139 cha"
+    },
+    {
+      "t": "08:32:11",
+      "d": "12-14",
+      "level": "info",
+      "src": "base",
+      "text": "Sending response (139 chars) to 882391284"
+    },
+    {
+      "t": "08:33:42",
+      "d": "12-14",
+      "level": "info",
+      "src": "run",
+      "text": "inbound message: platform=telegram user=h:… chat=h:06f7a8f81e msg_len=22 reply_to_id=None"
+    },
+    {
+      "t": "08:35:55",
+      "d": "12-14",
+      "level": "info",
+      "src": "run",
+      "text": "response ready: platform=telegram chat=882…284 session=… time=133.1s api_calls=4 response=109 ch"
+    },
+    {
+      "t": "08:35:55",
+      "d": "12-14",
+      "level": "info",
+      "src": "base",
+      "text": "Sending response (109 chars) to 882391284"
     }
   ]
 }
