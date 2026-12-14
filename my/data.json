@@ -1,5 +1,5 @@
 {
-  "generated_at": "14.12 10:44",
+  "generated_at": "14.12 10:54",
   "owner": "Я",
   "widgets": [
     {
@@ -424,7 +424,7 @@
       },
       {
         "text": "Сторож",
-        "sub": "последняя проверка 10:35",
+        "sub": "последняя проверка 10:45",
         "value": "всё ок"
       }
     ],
@@ -447,7 +447,7 @@
       {
         "name": "Сторож",
         "ok": true,
-        "value": "10:35"
+        "value": "10:45"
       },
       {
         "name": "Диск C:",
@@ -456,12 +456,6 @@
       }
     ],
     "log": [
-      {
-        "t": "09:45:03",
-        "level": "info",
-        "src": "adapter",
-        "text": "Flushing text batch h:66c4cbe303 (57 chars)"
-      },
       {
         "t": "09:45:03",
         "level": "info",
@@ -575,6 +569,12 @@
         "level": "info",
         "src": "telegram_network",
         "text": "Using sticky IPv4 Telegram API path 149.154.166.110 (dual-stack hostname tried last — #87015)"
+      },
+      {
+        "t": "10:48:39",
+        "level": "info",
+        "src": "run",
+        "text": "Agent cache idle-TTL evict: session=… (idle=3681s)"
       }
     ],
     "ok": false
