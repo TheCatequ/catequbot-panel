@@ -1,5 +1,5 @@
 window.__DATA__ = {
-  "generated_at": "14.12 08:24",
+  "generated_at": "14.12 08:34",
   "owner": "Я",
   "widgets": [
     {
@@ -38,7 +38,7 @@ window.__DATA__ = {
       },
       {
         "text": "Сторож",
-        "sub": "последняя проверка 08:15",
+        "sub": "последняя проверка 08:25",
         "value": "всё ок"
       }
     ],
@@ -61,7 +61,7 @@ window.__DATA__ = {
       {
         "name": "Сторож",
         "ok": true,
-        "value": "08:15"
+        "value": "08:25"
       },
       {
         "name": "Диск C:",
@@ -70,78 +70,6 @@ window.__DATA__ = {
       }
     ],
     "log": [
-      {
-        "t": "08:20:43",
-        "level": "ok",
-        "src": "run",
-        "text": "⚠ telegram reconnected in degraded mode (receive path not yet confirmed)"
-      },
-      {
-        "t": "08:20:43",
-        "level": "info",
-        "src": "telegram_network",
-        "text": "Using sticky IPv4 Telegram API path 149.154.166.110 (dual-stack hostname tried last — #87015)"
-      },
-      {
-        "t": "08:20:43",
-        "level": "ok",
-        "src": "adapter",
-        "text": "Telegram polling confirmed healthy: getUpdates progressing (generation 1)"
-      },
-      {
-        "t": "08:20:43",
-        "level": "ok",
-        "src": "adapter",
-        "text": "set_my_commands OK for scope BotCommandScopeDefault (60 cmds)"
-      },
-      {
-        "t": "08:20:43",
-        "level": "ok",
-        "src": "adapter",
-        "text": "set_my_commands OK for scope BotCommandScopeAllPrivateChats (60 cmds)"
-      },
-      {
-        "t": "08:20:43",
-        "level": "info",
-        "src": "adapter",
-        "text": "Flushing text batch h:66c4cbe303 (15 chars)"
-      },
-      {
-        "t": "08:20:43",
-        "level": "ok",
-        "src": "adapter",
-        "text": "set_my_commands OK for scope BotCommandScopeAllGroupChats (60 cmds)"
-      },
-      {
-        "t": "08:20:43",
-        "level": "warn",
-        "src": "adapter",
-        "text": "Telegram menu: 60 commands registered, 49 hidden (over 60 limit). Use /help <page> for the full list."
-      },
-      {
-        "t": "08:20:43",
-        "level": "info",
-        "src": "run",
-        "text": "inbound message: platform=telegram user=h:… chat=h:06f7a8f81e msg_len=15 reply_to_id=None"
-      },
-      {
-        "t": "08:20:49",
-        "level": "info",
-        "src": "run",
-        "text": "response ready: platform=telegram chat=…284 session=… time=5.4s api_calls=1 response=39 chars"
-      },
-      {
-        "t": "08:20:49",
-        "level": "info",
-        "src": "base",
-        "text": "Sending response (39 chars) to 882391284"
-      },
-      {
-        "t": "08:21:39",
-        "level": "info",
-        "src": "adapter",
-        "text": "Flushing text batch h:66c4cbe303 (18 chars)"
-      },
       {
         "t": "08:21:39",
         "level": "info",
@@ -189,6 +117,78 @@ window.__DATA__ = {
         "level": "info",
         "src": "adapter",
         "text": "Telegram button resolved 1 approval(s) for session agent:telegram:dm:…284 (choice=once, user=882391284)"
+      },
+      {
+        "t": "08:25:06",
+        "level": "info",
+        "src": "adapter",
+        "text": "Cached user photo at C:\\Users\\Catequ\\AppData\\Local\\hermes\\cache\\images\\img_c7e2f02fe6dc.jpg"
+      },
+      {
+        "t": "08:25:07",
+        "level": "info",
+        "src": "adapter",
+        "text": "Flushing photo batch agent:telegram:dm:…284:from:882391284:photo-burst with 1 image(s)"
+      },
+      {
+        "t": "08:25:07",
+        "level": "info",
+        "src": "run",
+        "text": "response ready: platform=telegram chat=…284 session=… time=208.6s api_calls=15 response=0 chars"
+      },
+      {
+        "t": "08:25:08",
+        "level": "info",
+        "src": "run",
+        "text": "inbound message: platform=telegram user=h:… chat=h:06f7a8f81e msg_len=9 reply_to_id=None"
+      },
+      {
+        "t": "08:30:40",
+        "level": "info",
+        "src": "run",
+        "text": "response ready: platform=telegram chat=…284 session=… time=332.6s api_calls=31 response=675 chars"
+      },
+      {
+        "t": "08:30:41",
+        "level": "info",
+        "src": "base",
+        "text": "Sending response (675 chars) to 882391284"
+      },
+      {
+        "t": "08:31:01",
+        "level": "info",
+        "src": "adapter",
+        "text": "Flushing text batch h:66c4cbe303 (18 chars)"
+      },
+      {
+        "t": "08:31:01",
+        "level": "info",
+        "src": "run",
+        "text": "inbound message: platform=telegram user=h:… chat=h:06f7a8f81e msg_len=18 reply_to_id=None"
+      },
+      {
+        "t": "08:32:11",
+        "level": "info",
+        "src": "run",
+        "text": "response ready: platform=telegram chat=…284 session=… time=69.6s api_calls=4 response=139 chars"
+      },
+      {
+        "t": "08:32:11",
+        "level": "info",
+        "src": "base",
+        "text": "Sending response (139 chars) to 882391284"
+      },
+      {
+        "t": "08:33:41",
+        "level": "info",
+        "src": "adapter",
+        "text": "Flushing text batch h:66c4cbe303 (22 chars)"
+      },
+      {
+        "t": "08:33:42",
+        "level": "info",
+        "src": "run",
+        "text": "inbound message: platform=telegram user=h:… chat=h:06f7a8f81e msg_len=22 reply_to_id=None"
       }
     ],
     "ok": false
