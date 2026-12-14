@@ -1,5 +1,5 @@
 window.__DATA__ = {
-  "generated_at": "14.12 17:04",
+  "generated_at": "14.12 17:07",
   "owner": "Я",
   "widgets": [
     {
@@ -10,9 +10,9 @@ window.__DATA__ = {
       "subtitle": "что проходил с ботом",
       "items": [
         {
-          "q": "Определитель 3×3: первое слагаемое",
-          "a": "Определитель считаем по числам первой строки, по одному слагаемому. Берём первое число 5, вычёркиваем его строку и столбец, из оставшейся таблички 2×2 считаем крест и умножаем на 5. Получается −740, и это слагаемое идёт со знаком плюс.",
-          "f": "5·((14·(−13)) − ((−17)·2)) = 5·(−148) = −740",
+          "q": "Определитель 4×4: обнуление столбца",
+          "a": "Мы считали определитель 4×4 вторым способом: сделали нули в третьем столбце, прибавляя строки к строке. Зацепкой взяли число -2, чтобы множители были целыми, и потом разложили определитель по этому столбцу. Получилось 140 — столько же, сколько в первом способе, значит решили верно.",
+          "f": "Δ = Σ a(ij)·A(ij) по выбранному столбцу, где A(ij) = (-1)^(i+j)·M(ij)",
           "extra": [
             {
               "k": "Когда проходили",
@@ -20,12 +20,42 @@ window.__DATA__ = {
             },
             {
               "k": "Твоя первая фраза",
-              "v": "Ниже — фрагмент моего учебного диалога с тобой. Сделай из него карточку для повторения. Верни СТРОГО такой JSON без пояснений и без markdown: {\"title\":\"краткая "
+              "v": "продолжай дальше что мы делаем в понятном виде"
             }
           ]
         },
         {
-          "q": "Определитель разложением по строке",
+          "q": "Определитель 4×4: сборка таблицы и минор",
+          "a": "Мы собрали новую таблицу 4 на 4 из четырёх столбцов: первая строка — это первые числа всех столбцов, вторая строка — вторые числа и так далее. Затем раскрыли определитель по второй строке, где было только одно число 1, поэтому осталось вычислить табличку 3 на 3. Минор 3 на 3 считали по трём слагаемым: верхнее левое умножить на нижнее правое минус верхнее правое умножить на нижнее левое, потом умножить на верхнее число со знаком плюс-минус-плюс.",
+          "f": "Δ = (+5)·(−148) + (−2)·(−44) + (+6)·132 = −740 + 88 + 792 = 140",
+          "extra": [
+            {
+              "k": "Когда проходили",
+              "v": "14.12"
+            },
+            {
+              "k": "Твоя первая фраза",
+              "v": "не часть б а дальше часть а"
+            }
+          ]
+        },
+        {
+          "q": "Определитель 3×3: первое слагаемое",
+          "a": "Разбирали, как считается определитель таблицы 3×3 по первой строке. Берём первое число, вычёркиваем его строку и столбец, остаток 2×2 считаем крестом и умножаем на это число. Первое слагаемое вышло -740, дальше идём по той же схеме со вторым числом.",
+          "f": "a11·(a22·a33 − a23·a32), знаки слагаемых: +, −, +",
+          "extra": [
+            {
+              "k": "Когда проходили",
+              "v": "14.12"
+            },
+            {
+              "k": "Твоя первая фраза",
+              "v": "нет более подробно по первому числу там и пошли"
+            }
+          ]
+        },
+        {
+          "q": "Определитель 3×3 разложением по строке",
           "a": "Считали определитель матрицы 3×3: брали числа первой строки и умножали каждое на свой минор — маленький определитель 2×2 из оставшихся чисел. Знаки шли по очереди: плюс, минус, плюс. Сложили три куска: -740 + 88 + 792 = 140.",
           "f": "Δ = a11·M11 − a12·M12 + a13·M13, где минор 2×2 = (ad − bc)",
           "extra": [
@@ -35,22 +65,7 @@ window.__DATA__ = {
             },
             {
               "k": "Твоя первая фраза",
-              "v": "Ниже — фрагмент моего учебного диалога с тобой. Сделай из него карточку для повторения. Верни СТРОГО такой JSON без пояснений и без markdown: {\"title\":\"краткая "
-            }
-          ]
-        },
-        {
-          "q": "Матрицы и определитель",
-          "a": "Матрица — это просто таблица с числами: строки идут сверху вниз, столбцы слева направо, как расписание уроков.\nОпределитель det A — это одно число, которое вычисляют из такой таблицы по готовому правилу, и по нему потом проверяют решение системы.",
-          "f": "det A",
-          "extra": [
-            {
-              "k": "Когда проходили",
-              "v": "14.12"
-            },
-            {
-              "k": "Твоя первая фраза",
-              "v": "Верни СТРОГО JSON: {\"title\":\"Матрицы\",\"simple\":\"две строки текста\",\"formula\":\"det A\"}"
+              "v": "давай ответ мне впадлу решать"
             }
           ]
         }
@@ -478,7 +493,7 @@ window.__DATA__ = {
       },
       {
         "text": "Сторож",
-        "sub": "последняя проверка 16:55",
+        "sub": "последняя проверка 17:05",
         "value": "всё ок"
       }
     ],
@@ -501,7 +516,7 @@ window.__DATA__ = {
       {
         "name": "Сторож",
         "ok": true,
-        "value": "16:55"
+        "value": "17:05"
       },
       {
         "name": "Диск C:",
@@ -510,66 +525,6 @@ window.__DATA__ = {
       }
     ],
     "log": [
-      {
-        "t": "16:30:37",
-        "level": "info",
-        "src": "telegram_network",
-        "text": "Telegram API transport recovered via 149.154.167.220 after 149.154.166.110 failed: ConnectError('')"
-      },
-      {
-        "t": "16:30:37",
-        "level": "info",
-        "src": "telegram_network",
-        "text": "Using sticky IPv4 Telegram API path 149.154.167.220 (dual-stack hostname tried last — #87015)"
-      },
-      {
-        "t": "16:31:58",
-        "level": "info",
-        "src": "telegram_network",
-        "text": "Sticky Telegram path 149.154.167.220 failed; re-walking IPv4 literals before the hostname"
-      },
-      {
-        "t": "16:31:58",
-        "level": "info",
-        "src": "telegram_network",
-        "text": "IPv4 Telegram API IP 149.154.167.220 failed: ConnectTimeout('')"
-      },
-      {
-        "t": "16:32:09",
-        "level": "info",
-        "src": "telegram_network",
-        "text": "Telegram API transport recovered via 149.154.166.110 after 149.154.167.220 failed: ConnectTimeout('')"
-      },
-      {
-        "t": "16:32:09",
-        "level": "info",
-        "src": "telegram_network",
-        "text": "Using sticky IPv4 Telegram API path 149.154.166.110 (dual-stack hostname tried last — #87015)"
-      },
-      {
-        "t": "16:52:20",
-        "level": "info",
-        "src": "telegram_network",
-        "text": "Sticky Telegram path 149.154.166.110 failed; re-walking IPv4 literals before the hostname"
-      },
-      {
-        "t": "16:52:20",
-        "level": "info",
-        "src": "telegram_network",
-        "text": "IPv4 Telegram API IP 149.154.166.110 failed: ConnectError('')"
-      },
-      {
-        "t": "16:52:30",
-        "level": "info",
-        "src": "telegram_network",
-        "text": "Telegram API transport recovered via 149.154.167.220 after 149.154.166.110 failed: ConnectError('')"
-      },
-      {
-        "t": "16:52:30",
-        "level": "info",
-        "src": "telegram_network",
-        "text": "Using sticky IPv4 Telegram API path 149.154.167.220 (dual-stack hostname tried last — #87015)"
-      },
       {
         "t": "16:55:23",
         "level": "info",
@@ -629,6 +584,66 @@ window.__DATA__ = {
         "level": "info",
         "src": "telegram_network",
         "text": "IPv4 Telegram API IP 149.154.166.110 failed: ConnectTimeout('')"
+      },
+      {
+        "t": "17:04:44",
+        "level": "info",
+        "src": "telegram_network",
+        "text": "Telegram API transport recovered via 149.154.167.220 after 149.154.166.110 failed: ConnectTimeout('')"
+      },
+      {
+        "t": "17:04:44",
+        "level": "info",
+        "src": "telegram_network",
+        "text": "Using sticky IPv4 Telegram API path 149.154.167.220 (dual-stack hostname tried last — #87015)"
+      },
+      {
+        "t": "17:05:15",
+        "level": "info",
+        "src": "telegram_network",
+        "text": "Sticky Telegram path 149.154.167.220 failed; re-walking IPv4 literals before the hostname"
+      },
+      {
+        "t": "17:05:15",
+        "level": "info",
+        "src": "telegram_network",
+        "text": "IPv4 Telegram API IP 149.154.167.220 failed: ConnectTimeout('')"
+      },
+      {
+        "t": "17:05:25",
+        "level": "info",
+        "src": "telegram_network",
+        "text": "Telegram API transport recovered via 149.154.166.110 after 149.154.167.220 failed: ConnectTimeout('')"
+      },
+      {
+        "t": "17:05:25",
+        "level": "info",
+        "src": "telegram_network",
+        "text": "Using sticky IPv4 Telegram API path 149.154.166.110 (dual-stack hostname tried last — #87015)"
+      },
+      {
+        "t": "17:05:32",
+        "level": "info",
+        "src": "telegram_network",
+        "text": "Sticky Telegram path 149.154.166.110 failed; re-walking IPv4 literals before the hostname"
+      },
+      {
+        "t": "17:05:32",
+        "level": "info",
+        "src": "telegram_network",
+        "text": "IPv4 Telegram API IP 149.154.166.110 failed: ConnectError('')"
+      },
+      {
+        "t": "17:05:42",
+        "level": "info",
+        "src": "telegram_network",
+        "text": "Telegram API transport recovered via 149.154.167.220 after 149.154.166.110 failed: ConnectError('')"
+      },
+      {
+        "t": "17:05:42",
+        "level": "info",
+        "src": "telegram_network",
+        "text": "Using sticky IPv4 Telegram API path 149.154.167.220 (dual-stack hostname tried last — #87015)"
       }
     ],
     "ok": false
