@@ -531,7 +531,8 @@ document.addEventListener('click', e => {
     const di = drafts.findIndex(d => d.id === id);
     if(di >= 0){ drafts.splice(di,1); saveDrafts(); render(); toast('Черновик убран'); }
     else {
-      const cmd = 'Убери виджет ' + id;
+      const w = (DATA && (DATA.widgets||[]).find(x => x.id === id)) || drafts.find(x => x.id === id) || {};
+      const cmd = 'Убери виджет «' + (w.title || id) + '» (id: ' + id + ')';
       navigator.clipboard?.writeText(cmd).catch(()=>{});
       toast('Скопировано — вставь в чат боту');
       if(TG && TG.openTelegramLink) TG.openTelegramLink('https://t.me/' + BOT);
