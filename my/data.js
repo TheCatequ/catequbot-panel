@@ -1,5 +1,5 @@
 window.__DATA__ = {
-  "generated_at": "14.12 08:23",
+  "generated_at": "14.12 08:24",
   "owner": "Я",
   "widgets": [
     {
@@ -92,7 +92,7 @@ window.__DATA__ = {
       {
         "text": "Диск C:",
         "sub": "свободно",
-        "value": "345 ГБ"
+        "value": "344 ГБ"
       },
       {
         "text": "Сторож",
@@ -124,7 +124,7 @@ window.__DATA__ = {
       {
         "name": "Диск C:",
         "ok": true,
-        "value": "345 ГБ"
+        "value": "344 ГБ"
       }
     ],
     "log": [
