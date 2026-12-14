@@ -1,33 +1,33 @@
 window.__DATA__ = {
-  "generated_at": "12.12 08:11",
+  "generated_at": "14.12 08:23",
   "bot": {
     "username": "catequbot",
     "name": "CatequBot"
   },
   "status": {
-    "running": false,
-    "polling": false,
-    "pid": 6176,
-    "uptime": "23ч 5м",
-    "since": null
+    "running": true,
+    "polling": true,
+    "pid": 19948,
+    "uptime": "0ч 9м",
+    "since": "08:20:43"
   },
   "metrics": {
-    "inbound_today": 0,
-    "outbound_today": 0,
-    "last_reply_at": null,
-    "last_reply_chars": null,
-    "disk_free_gb": 350
+    "inbound_today": 2,
+    "outbound_today": 1,
+    "last_reply_at": "08:20",
+    "last_reply_chars": 39,
+    "disk_free_gb": 345
   },
   "checks": [
     {
       "name": "Гейтвей",
       "ok": true,
-      "value": "PID 6176"
+      "value": "PID 19948"
     },
     {
       "name": "Поллинг Telegram",
-      "ok": false,
-      "value": "нет данных"
+      "ok": true,
+      "value": "активен"
     },
     {
       "name": "Профили на шлюзе",
@@ -37,7 +37,7 @@ window.__DATA__ = {
     {
       "name": "Диск C:",
       "ok": true,
-      "value": "350 ГБ свободно"
+      "value": "345 ГБ свободно"
     }
   ],
   "actions": [
@@ -61,121 +61,121 @@ window.__DATA__ = {
     {
       "id": "logs",
       "title": "Логи и диагностика",
-      "hint": "0 ошибок в хвосте лога"
+      "hint": "5 ошибок в хвосте лога"
     }
   ],
   "log": [
     {
-      "t": "07:16:10",
-      "d": "12-12",
-      "level": "ok",
-      "src": "run_housekeeping_disk",
-      "text": "Scratch prune: started the idle pass for C:\\Users\\Catequ\\AppData\\Local\\hermes\\profiles\\domovoy"
-    },
-    {
-      "t": "07:16:10",
-      "d": "12-12",
-      "level": "ok",
-      "src": "run_housekeeping_disk",
-      "text": "Scratch prune: started the idle pass for C:\\Users\\Catequ\\AppData\\Local\\hermes\\profiles\\girl"
-    },
-    {
-      "t": "07:16:10",
-      "d": "12-12",
-      "level": "ok",
-      "src": "run_housekeeping_disk",
-      "text": "Scratch prune: started the idle pass for C:\\Users\\Catequ\\AppData\\Local\\hermes\\profiles\\sekretar"
-    },
-    {
-      "t": "07:16:10",
-      "d": "12-12",
-      "level": "ok",
-      "src": "run_housekeeping_disk",
-      "text": "Scratch prune: started the idle pass for C:\\Users\\Catequ\\AppData\\Local\\hermes\\profiles\\study"
-    },
-    {
-      "t": "07:20:11",
-      "d": "12-12",
-      "level": "info",
-      "src": "telegram_network",
-      "text": "Sticky Telegram path 149.154.167.220 failed; re-walking IPv4 literals before the hostname"
-    },
-    {
-      "t": "07:20:11",
-      "d": "12-12",
-      "level": "info",
-      "src": "telegram_network",
-      "text": "IPv4 Telegram API IP 149.154.167.220 failed: ConnectError('')"
-    },
-    {
-      "t": "07:20:21",
-      "d": "12-12",
-      "level": "info",
-      "src": "telegram_network",
-      "text": "Telegram API transport recovered via 149.154.166.110 after 149.154.167.220 failed: ConnectError("
-    },
-    {
-      "t": "07:20:21",
-      "d": "12-12",
+      "t": "08:20:43",
+      "d": "12-14",
       "level": "info",
       "src": "telegram_network",
       "text": "Using sticky IPv4 Telegram API path 149.154.166.110 (dual-stack hostname tried last — #87015)"
     },
     {
-      "t": "08:01:13",
-      "d": "12-12",
-      "level": "info",
-      "src": "telegram_network",
-      "text": "Sticky Telegram path 149.154.166.110 failed; re-walking IPv4 literals before the hostname"
+      "t": "08:20:43",
+      "d": "12-14",
+      "level": "ok",
+      "src": "adapter",
+      "text": "Telegram polling confirmed healthy: getUpdates progressing (generation 1)"
     },
     {
-      "t": "08:01:13",
-      "d": "12-12",
-      "level": "info",
-      "src": "telegram_network",
-      "text": "IPv4 Telegram API IP 149.154.166.110 failed: ConnectError('')"
+      "t": "08:20:43",
+      "d": "12-14",
+      "level": "ok",
+      "src": "adapter",
+      "text": "set_my_commands OK for scope BotCommandScopeDefault (60 cmds)"
     },
     {
-      "t": "08:01:23",
-      "d": "12-12",
-      "level": "info",
-      "src": "telegram_network",
-      "text": "Telegram API transport recovered via 149.154.167.220 after 149.154.166.110 failed: ConnectError("
+      "t": "08:20:43",
+      "d": "12-14",
+      "level": "ok",
+      "src": "adapter",
+      "text": "set_my_commands OK for scope BotCommandScopeAllPrivateChats (60 cmds)"
     },
     {
-      "t": "08:01:23",
-      "d": "12-12",
-      "level": "info",
-      "src": "telegram_network",
-      "text": "Using sticky IPv4 Telegram API path 149.154.167.220 (dual-stack hostname tried last — #87015)"
+      "t": "08:20:43",
+      "d": "12-14",
+      "level": "ok",
+      "src": "adapter",
+      "text": "set_my_commands OK for scope BotCommandScopeAllGroupChats (60 cmds)"
     },
     {
-      "t": "08:04:45",
-      "d": "12-12",
-      "level": "info",
-      "src": "telegram_network",
-      "text": "Sticky Telegram path 149.154.167.220 failed; re-walking IPv4 literals before the hostname"
+      "t": "08:20:43",
+      "d": "12-14",
+      "level": "warn",
+      "src": "adapter",
+      "text": "Telegram menu: 60 commands registered, 49 hidden (over 60 limit). Use /help <page> for the full "
     },
     {
-      "t": "08:04:45",
-      "d": "12-12",
+      "t": "08:20:43",
+      "d": "12-14",
       "level": "info",
-      "src": "telegram_network",
-      "text": "IPv4 Telegram API IP 149.154.167.220 failed: ConnectError('')"
+      "src": "run",
+      "text": "inbound message: platform=telegram user=h:… chat=h:06f7a8f81e msg_len=15 reply_to_id=None"
     },
     {
-      "t": "08:04:55",
-      "d": "12-12",
+      "t": "08:20:49",
+      "d": "12-14",
       "level": "info",
-      "src": "telegram_network",
-      "text": "Telegram API transport recovered via 149.154.166.110 after 149.154.167.220 failed: ConnectError("
+      "src": "run",
+      "text": "response ready: platform=telegram chat=882…284 session=… time=5.4s api_calls=1 response=39 chars"
     },
     {
-      "t": "08:04:55",
-      "d": "12-12",
+      "t": "08:20:49",
+      "d": "12-14",
       "level": "info",
-      "src": "telegram_network",
-      "text": "Using sticky IPv4 Telegram API path 149.154.166.110 (dual-stack hostname tried last — #87015)"
+      "src": "base",
+      "text": "Sending response (39 chars) to 882391284"
+    },
+    {
+      "t": "08:21:39",
+      "d": "12-14",
+      "level": "info",
+      "src": "run",
+      "text": "inbound message: platform=telegram user=h:… chat=h:06f7a8f81e msg_len=18 reply_to_id=None"
+    },
+    {
+      "t": "08:22:29",
+      "d": "12-14",
+      "level": "info",
+      "src": "run",
+      "text": "Exec approval card delivered (message_id=148, request_id=64279cc3940b4e17baf07e456e0cc761, sessi"
+    },
+    {
+      "t": "08:22:37",
+      "d": "12-14",
+      "level": "info",
+      "src": "adapter",
+      "text": "Telegram button resolved 1 approval(s) for session agent:telegram:dm:882…284 (choice=once, user="
+    },
+    {
+      "t": "08:22:57",
+      "d": "12-14",
+      "level": "info",
+      "src": "run",
+      "text": "Exec approval card delivered (message_id=149, request_id=6c96442dce9a4cc783244e8f460f74d2, sessi"
+    },
+    {
+      "t": "08:23:23",
+      "d": "12-14",
+      "level": "info",
+      "src": "adapter",
+      "text": "Telegram button resolved 1 approval(s) for session agent:telegram:dm:882…284 (choice=once, user="
+    },
+    {
+      "t": "08:23:28",
+      "d": "12-14",
+      "level": "info",
+      "src": "run",
+      "text": "Exec approval card delivered (message_id=150, request_id=413e9cacf47647609aca97f30de36887, sessi"
+    },
+    {
+      "t": "08:23:30",
+      "d": "12-14",
+      "level": "info",
+      "src": "adapter",
+      "text": "Telegram button resolved 1 approval(s) for session agent:telegram:dm:882…284 (choice=once, user="
     }
   ]
 };
