@@ -1,5 +1,5 @@
 {
-  "generated_at": "14.12 09:11",
+  "generated_at": "14.12 09:41",
   "bot": {
     "username": "catequbot",
     "name": "CatequBot"
@@ -8,7 +8,7 @@
     "running": true,
     "polling": true,
     "pid": 19948,
-    "uptime": "0ч 56м",
+    "uptime": "1ч 26м",
     "since": "08:20:43"
   },
   "metrics": {
@@ -65,41 +65,6 @@
     }
   ],
   "log": [
-    {
-      "t": "08:32:11",
-      "d": "12-14",
-      "level": "info",
-      "src": "base",
-      "text": "Sending response (139 chars) to 882391284"
-    },
-    {
-      "t": "08:33:42",
-      "d": "12-14",
-      "level": "info",
-      "src": "run",
-      "text": "inbound message: platform=telegram user=h:… chat=h:06f7a8f81e msg_len=22 reply_to_id=None"
-    },
-    {
-      "t": "08:35:55",
-      "d": "12-14",
-      "level": "info",
-      "src": "run",
-      "text": "response ready: platform=telegram chat=882…284 session=… time=133.1s api_calls=4 response=109 ch"
-    },
-    {
-      "t": "08:35:55",
-      "d": "12-14",
-      "level": "info",
-      "src": "base",
-      "text": "Sending response (109 chars) to 882391284"
-    },
-    {
-      "t": "08:43:22",
-      "d": "12-14",
-      "level": "info",
-      "src": "telegram_network",
-      "text": "Sticky Telegram path 149.154.166.110 failed; re-walking IPv4 literals before the hostname"
-    },
     {
       "t": "08:43:22",
       "d": "12-14",
@@ -176,6 +141,41 @@
       "level": "info",
       "src": "telegram_network",
       "text": "Using sticky IPv4 Telegram API path 149.154.166.110 (dual-stack hostname tried last — #87015)"
+    },
+    {
+      "t": "09:13:37",
+      "d": "12-14",
+      "level": "ok",
+      "src": "run_housekeeping_disk",
+      "text": "Scratch prune: started the idle pass for C:\\Users\\Catequ\\AppData\\Local\\hermes\\profiles\\domovoy"
+    },
+    {
+      "t": "09:13:37",
+      "d": "12-14",
+      "level": "ok",
+      "src": "run_housekeeping_disk",
+      "text": "Scratch prune: started the idle pass for C:\\Users\\Catequ\\AppData\\Local\\hermes\\profiles\\girl"
+    },
+    {
+      "t": "09:13:37",
+      "d": "12-14",
+      "level": "ok",
+      "src": "run_housekeeping_disk",
+      "text": "Scratch prune: started the idle pass for C:\\Users\\Catequ\\AppData\\Local\\hermes\\profiles\\sekretar"
+    },
+    {
+      "t": "09:13:37",
+      "d": "12-14",
+      "level": "ok",
+      "src": "run_housekeeping_disk",
+      "text": "Scratch prune: started the idle pass for C:\\Users\\Catequ\\AppData\\Local\\hermes\\profiles\\study"
+    },
+    {
+      "t": "09:37:59",
+      "d": "12-14",
+      "level": "info",
+      "src": "run",
+      "text": "Agent cache idle-TTL evict: session=… (idle=3724s)"
     }
   ]
 }
