@@ -1,5 +1,5 @@
 window.__DATA__ = {
-  "generated_at": "15.12 02:44",
+  "generated_at": "15.12 02:54",
   "owner": "Я",
   "widgets": [
     {
@@ -499,7 +499,7 @@ window.__DATA__ = {
       {
         "text": "Очередь обновлений",
         "sub": "непрочитанных сообщений",
-        "value": "0"
+        "value": "—"
       },
       {
         "text": "Диск C:",
@@ -508,7 +508,7 @@ window.__DATA__ = {
       },
       {
         "text": "Сторож",
-        "sub": "последняя проверка 02:35",
+        "sub": "последняя проверка 02:45",
         "value": "всё ок"
       }
     ],
@@ -526,12 +526,12 @@ window.__DATA__ = {
       {
         "name": "Очередь обновлений",
         "ok": true,
-        "value": "0"
+        "value": "—"
       },
       {
         "name": "Сторож",
         "ok": true,
-        "value": "02:35"
+        "value": "02:45"
       },
       {
         "name": "Диск C:",
@@ -541,124 +541,124 @@ window.__DATA__ = {
     ],
     "log": [
       {
-        "t": "02:21:38",
-        "level": "info",
-        "src": "telegram_network",
-        "text": "IPv4 Telegram API IP 149.154.166.110 failed: ConnectTimeout('')"
-      },
-      {
-        "t": "02:21:49",
-        "level": "info",
-        "src": "telegram_network",
-        "text": "Telegram API transport recovered via 149.154.167.220 after 149.154.166.110 failed: ConnectTimeout('')"
-      },
-      {
-        "t": "02:21:49",
-        "level": "info",
-        "src": "telegram_network",
-        "text": "Using sticky IPv4 Telegram API path 149.154.167.220 (dual-stack hostname tried last — #87015)"
-      },
-      {
-        "t": "02:21:59",
-        "level": "info",
-        "src": "telegram_network",
-        "text": "Sticky Telegram path 149.154.167.220 failed; re-walking IPv4 literals before the hostname"
-      },
-      {
-        "t": "02:21:59",
-        "level": "info",
-        "src": "telegram_network",
-        "text": "IPv4 Telegram API IP 149.154.167.220 failed: ConnectTimeout('')"
-      },
-      {
-        "t": "02:22:01",
-        "level": "info",
-        "src": "telegram_network",
-        "text": "IPv4 Telegram API IP 149.154.166.110 failed: ConnectTimeout('')"
-      },
-      {
-        "t": "02:22:11",
-        "level": "info",
-        "src": "telegram_network",
-        "text": "Telegram API transport recovered via api.telegram.org after 149.154.166.110 failed: ConnectTimeout('')"
-      },
-      {
-        "t": "02:22:12",
-        "level": "info",
-        "src": "telegram_network",
-        "text": "Sticky Telegram path api.telegram.org failed; re-walking IPv4 literals before the hostname"
-      },
-      {
-        "t": "02:22:12",
+        "t": "02:51:16",
         "level": "info",
         "src": "telegram_network",
         "text": "Dual-stack api.telegram.org path failed (ConnectTimeout(''))"
       },
       {
-        "t": "02:22:12",
+        "t": "02:51:16",
         "level": "info",
         "src": "telegram_network",
-        "text": "Telegram API transport recovered via 149.154.166.110 after api.telegram.org failed: ConnectTimeout('')"
+        "text": "Telegram API unreachable via all paths: 149.154.166.110 (ConnectTimeout('')); 149.154.167.220 (ConnectTimeout('')); api."
       },
       {
-        "t": "02:22:12",
+        "t": "02:51:16",
         "level": "info",
-        "src": "telegram_network",
-        "text": "Using sticky IPv4 Telegram API path 149.154.166.110 (dual-stack hostname tried last — #87015)"
+        "src": "adapter",
+        "text": "Telegram polling reconnect failed: Timed out"
       },
       {
-        "t": "02:22:21",
-        "level": "info",
-        "src": "telegram_network",
-        "text": "Sticky Telegram path api.telegram.org failed; re-walking IPv4 literals before the hostname"
+        "t": "02:51:16",
+        "level": "bad",
+        "src": "adapter",
+        "text": "Telegram network error (attempt 7/10), reconnecting in 60s. Error: Timed out"
       },
       {
-        "t": "02:22:21",
-        "level": "info",
-        "src": "telegram_network",
-        "text": "Dual-stack api.telegram.org path failed (ConnectTimeout(''))"
-      },
-      {
-        "t": "02:22:24",
+        "t": "02:51:40",
         "level": "info",
         "src": "telegram_network",
         "text": "IPv4 Telegram API IP 149.154.166.110 failed: ConnectTimeout('')"
       },
       {
-        "t": "02:22:34",
-        "level": "info",
-        "src": "telegram_network",
-        "text": "Telegram API transport recovered via 149.154.167.220 after 149.154.166.110 failed: ConnectTimeout('')"
-      },
-      {
-        "t": "02:22:34",
-        "level": "info",
-        "src": "telegram_network",
-        "text": "Using sticky IPv4 Telegram API path 149.154.167.220 (dual-stack hostname tried last — #87015)"
-      },
-      {
-        "t": "02:22:54",
-        "level": "info",
-        "src": "telegram_network",
-        "text": "Sticky Telegram path 149.154.167.220 failed; re-walking IPv4 literals before the hostname"
-      },
-      {
-        "t": "02:22:54",
+        "t": "02:51:42",
         "level": "info",
         "src": "telegram_network",
         "text": "IPv4 Telegram API IP 149.154.167.220 failed: ConnectTimeout('')"
       },
       {
-        "t": "02:23:04",
+        "t": "02:52:26",
         "level": "info",
         "src": "telegram_network",
-        "text": "Telegram API transport recovered via 149.154.166.110 after 149.154.167.220 failed: ConnectTimeout('')"
+        "text": "IPv4 Telegram API IP 149.154.166.110 failed: ConnectTimeout('')"
       },
       {
-        "t": "02:23:04",
+        "t": "02:52:29",
         "level": "info",
         "src": "telegram_network",
-        "text": "Using sticky IPv4 Telegram API path 149.154.166.110 (dual-stack hostname tried last — #87015)"
+        "text": "IPv4 Telegram API IP 149.154.167.220 failed: ConnectTimeout('')"
+      },
+      {
+        "t": "02:52:31",
+        "level": "info",
+        "src": "telegram_network",
+        "text": "Dual-stack api.telegram.org path failed (ConnectTimeout(''))"
+      },
+      {
+        "t": "02:52:31",
+        "level": "info",
+        "src": "telegram_network",
+        "text": "Telegram API unreachable via all paths: 149.154.166.110 (ConnectTimeout('')); 149.154.167.220 (ConnectTimeout('')); api."
+      },
+      {
+        "t": "02:52:31",
+        "level": "info",
+        "src": "adapter",
+        "text": "Telegram polling reconnect failed: Timed out"
+      },
+      {
+        "t": "02:52:31",
+        "level": "bad",
+        "src": "adapter",
+        "text": "Telegram network error (attempt 8/10), reconnecting in 60s. Error: Timed out"
+      },
+      {
+        "t": "02:53:25",
+        "level": "info",
+        "src": "telegram_network",
+        "text": "IPv4 Telegram API IP 149.154.166.110 failed: ConnectTimeout('')"
+      },
+      {
+        "t": "02:53:27",
+        "level": "info",
+        "src": "telegram_network",
+        "text": "IPv4 Telegram API IP 149.154.167.220 failed: ConnectTimeout('')"
+      },
+      {
+        "t": "02:53:41",
+        "level": "info",
+        "src": "telegram_network",
+        "text": "IPv4 Telegram API IP 149.154.166.110 failed: ConnectTimeout('')"
+      },
+      {
+        "t": "02:53:44",
+        "level": "info",
+        "src": "telegram_network",
+        "text": "IPv4 Telegram API IP 149.154.167.220 failed: ConnectTimeout('')"
+      },
+      {
+        "t": "02:53:46",
+        "level": "info",
+        "src": "telegram_network",
+        "text": "Dual-stack api.telegram.org path failed (ConnectTimeout(''))"
+      },
+      {
+        "t": "02:53:46",
+        "level": "info",
+        "src": "telegram_network",
+        "text": "Telegram API unreachable via all paths: 149.154.166.110 (ConnectTimeout('')); 149.154.167.220 (ConnectTimeout('')); api."
+      },
+      {
+        "t": "02:53:47",
+        "level": "info",
+        "src": "adapter",
+        "text": "Telegram polling reconnect failed: Timed out"
+      },
+      {
+        "t": "02:53:47",
+        "level": "bad",
+        "src": "adapter",
+        "text": "Telegram network error (attempt 9/10), reconnecting in 60s. Error: Timed out"
       }
     ],
     "ok": false
