@@ -1,5 +1,5 @@
 window.__DATA__ = {
-  "generated_at": "14.12 17:09",
+  "generated_at": "14.12 17:14",
   "owner": "Я",
   "widgets": [
     {
@@ -499,7 +499,7 @@ window.__DATA__ = {
       {
         "text": "Очередь обновлений",
         "sub": "непрочитанных сообщений",
-        "value": "0"
+        "value": "—"
       },
       {
         "text": "Диск C:",
