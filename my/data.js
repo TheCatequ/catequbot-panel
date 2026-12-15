@@ -1,5 +1,5 @@
 window.__DATA__ = {
-  "generated_at": "15.12 14:24",
+  "generated_at": "15.12 14:34",
   "owner": "Я",
   "widgets": [
     {
@@ -508,7 +508,7 @@ window.__DATA__ = {
       },
       {
         "text": "Сторож",
-        "sub": "последняя проверка 14:15",
+        "sub": "последняя проверка 14:25",
         "value": "всё ок"
       }
     ],
@@ -531,7 +531,7 @@ window.__DATA__ = {
       {
         "name": "Сторож",
         "ok": true,
-        "value": "14:15"
+        "value": "14:25"
       },
       {
         "name": "Диск C:",
@@ -540,30 +540,6 @@ window.__DATA__ = {
       }
     ],
     "log": [
-      {
-        "t": "13:56:41",
-        "level": "info",
-        "src": "run_plugin_rewire",
-        "text": "Re-wired plugin handlers on 1 adapter(s) for profile 'study'"
-      },
-      {
-        "t": "13:56:41",
-        "level": "ok",
-        "src": "run_profile_reconcile",
-        "text": "[MULTIPLEX] Re-scanned profile 'study' after config/.env change (0 adapter(s) connected)"
-      },
-      {
-        "t": "13:57:02",
-        "level": "info",
-        "src": "run_plugin_rewire",
-        "text": "Re-wired plugin handlers on 1 adapter(s) for profile 'study'"
-      },
-      {
-        "t": "13:57:02",
-        "level": "ok",
-        "src": "run_profile_reconcile",
-        "text": "[MULTIPLEX] Re-scanned profile 'study' after config/.env change (0 adapter(s) connected)"
-      },
       {
         "t": "14:00:56",
         "level": "info",
@@ -659,6 +635,30 @@ window.__DATA__ = {
         "level": "info",
         "src": "telegram_network",
         "text": "Using sticky IPv4 Telegram API path 149.154.167.220 (dual-stack hostname tried last — #87015)"
+      },
+      {
+        "t": "14:27:15",
+        "level": "ok",
+        "src": "run_housekeeping_disk",
+        "text": "Scratch prune: started the idle pass for C:\\Users\\Catequ\\AppData\\Local\\hermes\\profiles\\domovoy"
+      },
+      {
+        "t": "14:27:15",
+        "level": "ok",
+        "src": "run_housekeeping_disk",
+        "text": "Scratch prune: started the idle pass for C:\\Users\\Catequ\\AppData\\Local\\hermes\\profiles\\girl"
+      },
+      {
+        "t": "14:27:15",
+        "level": "ok",
+        "src": "run_housekeeping_disk",
+        "text": "Scratch prune: started the idle pass for C:\\Users\\Catequ\\AppData\\Local\\hermes\\profiles\\sekretar"
+      },
+      {
+        "t": "14:27:15",
+        "level": "ok",
+        "src": "run_housekeeping_disk",
+        "text": "Scratch prune: started the idle pass for C:\\Users\\Catequ\\AppData\\Local\\hermes\\profiles\\study"
       }
     ],
     "ok": true
