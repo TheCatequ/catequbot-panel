@@ -1,5 +1,5 @@
 window.__DATA__ = {
-  "generated_at": "15.12 13:54",
+  "generated_at": "15.12 14:04",
   "owner": "Я",
   "widgets": [
     {
@@ -508,7 +508,7 @@ window.__DATA__ = {
       },
       {
         "text": "Сторож",
-        "sub": "последняя проверка 13:45",
+        "sub": "последняя проверка 13:55",
         "value": "всё ок"
       }
     ],
@@ -531,7 +531,7 @@ window.__DATA__ = {
       {
         "name": "Сторож",
         "ok": true,
-        "value": "13:45"
+        "value": "13:55"
       },
       {
         "name": "Диск C:",
@@ -540,96 +540,6 @@ window.__DATA__ = {
       }
     ],
     "log": [
-      {
-        "t": "13:50:41",
-        "level": "info",
-        "src": "telegram_network",
-        "text": "Using sticky IPv4 Telegram API path 149.154.167.220 (dual-stack hostname tried last — #87015)"
-      },
-      {
-        "t": "13:50:41",
-        "level": "info",
-        "src": "adapter",
-        "text": "Cold boot: preserving Telegram updates queued while offline (platforms.telegram.extra.drop_pending_on_cold_boot: false)"
-      },
-      {
-        "t": "13:50:51",
-        "level": "info",
-        "src": "telegram_network",
-        "text": "Using sticky IPv4 Telegram API path 149.154.166.110 (dual-stack hostname tried last — #87015)"
-      },
-      {
-        "t": "13:50:51",
-        "level": "ok",
-        "src": "adapter",
-        "text": "Telegram polling confirmed healthy: getUpdates progressing (generation 1)"
-      },
-      {
-        "t": "13:50:51",
-        "level": "ok",
-        "src": "adapter",
-        "text": "Connected to Telegram (polling mode)"
-      },
-      {
-        "t": "13:50:51",
-        "level": "ok",
-        "src": "run",
-        "text": "✓ telegram connected"
-      },
-      {
-        "t": "13:50:54",
-        "level": "ok",
-        "src": "adapter",
-        "text": "set_my_commands OK for scope BotCommandScopeDefault (60 cmds)"
-      },
-      {
-        "t": "13:50:54",
-        "level": "ok",
-        "src": "adapter",
-        "text": "set_my_commands OK for scope BotCommandScopeAllPrivateChats (60 cmds)"
-      },
-      {
-        "t": "13:50:54",
-        "level": "ok",
-        "src": "adapter",
-        "text": "set_my_commands OK for scope BotCommandScopeAllGroupChats (60 cmds)"
-      },
-      {
-        "t": "13:50:54",
-        "level": "warn",
-        "src": "adapter",
-        "text": "Telegram menu: 60 commands registered, 50 hidden (over 60 limit). Use /help <page> for the full list."
-      },
-      {
-        "t": "13:51:05",
-        "level": "info",
-        "src": "run",
-        "text": "Gateway running with 1 platform(s)"
-      },
-      {
-        "t": "13:51:06",
-        "level": "info",
-        "src": "run",
-        "text": "Sent home-channel startup notification to telegram:882391284"
-      },
-      {
-        "t": "13:51:13",
-        "level": "info",
-        "src": "run",
-        "text": "Cron scheduler will tick 5 profile(s): ['default', 'domovoy', 'girl', 'sekretar', 'study']"
-      },
-      {
-        "t": "13:51:13",
-        "level": "info",
-        "src": "run",
-        "text": "kanban dispatcher: embedded in gateway (interval=60.0s)"
-      },
-      {
-        "t": "13:51:13",
-        "level": "ok",
-        "src": "run",
-        "text": "Gateway housekeeping started (interval=60s)"
-      },
       {
         "t": "13:51:53",
         "level": "ok",
@@ -659,6 +569,96 @@ window.__DATA__ = {
         "level": "info",
         "src": "telegram_network",
         "text": "Using sticky IPv4 Telegram API path 149.154.167.220 (dual-stack hostname tried last — #87015)"
+      },
+      {
+        "t": "13:54:28",
+        "level": "ok",
+        "src": "run_profile_reconcile",
+        "text": "[MULTIPLEX] Re-scanned profile 'domovoy' after config/.env change (0 adapter(s) connected)"
+      },
+      {
+        "t": "13:54:48",
+        "level": "ok",
+        "src": "run_profile_reconcile",
+        "text": "[MULTIPLEX] Re-scanned profile 'girl' after config/.env change (0 adapter(s) connected)"
+      },
+      {
+        "t": "13:55:10",
+        "level": "ok",
+        "src": "run_profile_reconcile",
+        "text": "[MULTIPLEX] Re-scanned profile 'girl' after config/.env change (0 adapter(s) connected)"
+      },
+      {
+        "t": "13:55:25",
+        "level": "ok",
+        "src": "run_profile_reconcile",
+        "text": "[MULTIPLEX] Re-scanned profile 'girl' after config/.env change (0 adapter(s) connected)"
+      },
+      {
+        "t": "13:55:38",
+        "level": "ok",
+        "src": "run_profile_reconcile",
+        "text": "[MULTIPLEX] Re-scanned profile 'girl' after config/.env change (0 adapter(s) connected)"
+      },
+      {
+        "t": "13:55:58",
+        "level": "ok",
+        "src": "run_profile_reconcile",
+        "text": "[MULTIPLEX] Re-scanned profile 'sekretar' after config/.env change (0 adapter(s) connected)"
+      },
+      {
+        "t": "13:56:20",
+        "level": "ok",
+        "src": "run_profile_reconcile",
+        "text": "[MULTIPLEX] Re-scanned profile 'sekretar' after config/.env change (0 adapter(s) connected)"
+      },
+      {
+        "t": "13:56:41",
+        "level": "info",
+        "src": "run_plugin_rewire",
+        "text": "Re-wired plugin handlers on 1 adapter(s) for profile 'study'"
+      },
+      {
+        "t": "13:56:41",
+        "level": "ok",
+        "src": "run_profile_reconcile",
+        "text": "[MULTIPLEX] Re-scanned profile 'study' after config/.env change (0 adapter(s) connected)"
+      },
+      {
+        "t": "13:57:02",
+        "level": "info",
+        "src": "run_plugin_rewire",
+        "text": "Re-wired plugin handlers on 1 adapter(s) for profile 'study'"
+      },
+      {
+        "t": "13:57:02",
+        "level": "ok",
+        "src": "run_profile_reconcile",
+        "text": "[MULTIPLEX] Re-scanned profile 'study' after config/.env change (0 adapter(s) connected)"
+      },
+      {
+        "t": "14:00:56",
+        "level": "info",
+        "src": "telegram_network",
+        "text": "Sticky Telegram path 149.154.167.220 failed; re-walking IPv4 literals before the hostname"
+      },
+      {
+        "t": "14:00:56",
+        "level": "info",
+        "src": "telegram_network",
+        "text": "IPv4 Telegram API IP 149.154.167.220 failed: ConnectTimeout('')"
+      },
+      {
+        "t": "14:01:06",
+        "level": "info",
+        "src": "telegram_network",
+        "text": "Telegram API transport recovered via 149.154.166.110 after 149.154.167.220 failed: ConnectTimeout('')"
+      },
+      {
+        "t": "14:01:06",
+        "level": "info",
+        "src": "telegram_network",
+        "text": "Using sticky IPv4 Telegram API path 149.154.166.110 (dual-stack hostname tried last — #87015)"
       }
     ],
     "ok": true
