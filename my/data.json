@@ -1,5 +1,5 @@
 {
-  "generated_at": "15.12 03:14",
+  "generated_at": "15.12 03:24",
   "owner": "Я",
   "widgets": [
     {
@@ -508,7 +508,7 @@
       },
       {
         "text": "Сторож",
-        "sub": "последняя проверка 03:05",
+        "sub": "последняя проверка 03:15",
         "value": "всё ок"
       }
     ],
@@ -531,7 +531,7 @@
       {
         "name": "Сторож",
         "ok": true,
-        "value": "03:05"
+        "value": "03:15"
       },
       {
         "name": "Диск C:",
@@ -540,30 +540,6 @@
       }
     ],
     "log": [
-      {
-        "t": "03:01:34",
-        "level": "info",
-        "src": "telegram_network",
-        "text": "Dual-stack api.telegram.org path failed (ConnectTimeout(''))"
-      },
-      {
-        "t": "03:01:34",
-        "level": "info",
-        "src": "telegram_network",
-        "text": "Telegram API unreachable via all paths: 149.154.166.110 (ConnectTimeout('')); 149.154.167.220 (ConnectTimeout('')); api."
-      },
-      {
-        "t": "03:01:34",
-        "level": "info",
-        "src": "adapter",
-        "text": "Connect attempt 1/8 failed: Timed out — retrying in 1s"
-      },
-      {
-        "t": "03:01:35",
-        "level": "info",
-        "src": "adapter",
-        "text": "Connecting to Telegram (attempt 2/8)…"
-      },
       {
         "t": "03:01:45",
         "level": "info",
@@ -659,6 +635,30 @@
         "level": "ok",
         "src": "adapter",
         "text": "Telegram polling confirmed healthy: getUpdates progressing (generation 1)"
+      },
+      {
+        "t": "03:21:24",
+        "level": "ok",
+        "src": "run_housekeeping_disk",
+        "text": "Scratch prune: started the idle pass for C:\\Users\\Catequ\\AppData\\Local\\hermes\\profiles\\domovoy"
+      },
+      {
+        "t": "03:21:24",
+        "level": "ok",
+        "src": "run_housekeeping_disk",
+        "text": "Scratch prune: started the idle pass for C:\\Users\\Catequ\\AppData\\Local\\hermes\\profiles\\girl"
+      },
+      {
+        "t": "03:21:24",
+        "level": "ok",
+        "src": "run_housekeeping_disk",
+        "text": "Scratch prune: started the idle pass for C:\\Users\\Catequ\\AppData\\Local\\hermes\\profiles\\sekretar"
+      },
+      {
+        "t": "03:21:24",
+        "level": "ok",
+        "src": "run_housekeeping_disk",
+        "text": "Scratch prune: started the idle pass for C:\\Users\\Catequ\\AppData\\Local\\hermes\\profiles\\study"
       }
     ],
     "ok": false
