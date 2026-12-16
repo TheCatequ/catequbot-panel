@@ -1,5 +1,5 @@
 {
-  "generated_at": "16.12 07:48",
+  "generated_at": "16.12 07:54",
   "owner": "Я",
   "widgets": [
     {
@@ -70,18 +70,6 @@
       }
     ],
     "log": [
-      {
-        "t": "07:21:32",
-        "level": "info",
-        "src": "telegram_network",
-        "text": "Telegram API transport recovered via 149.154.166.110 after 149.154.167.220 failed: ConnectError('')"
-      },
-      {
-        "t": "07:21:32",
-        "level": "info",
-        "src": "telegram_network",
-        "text": "Using sticky IPv4 Telegram API path 149.154.166.110 (dual-stack hostname tried last — #87015)"
-      },
       {
         "t": "07:23:05",
         "level": "info",
@@ -189,6 +177,18 @@
         "level": "info",
         "src": "run",
         "text": "inbound message: platform=telegram user=h:… chat=h:06f7a8f81e msg_len=52 reply_to_id=None"
+      },
+      {
+        "t": "07:50:19",
+        "level": "info",
+        "src": "run",
+        "text": "response ready: platform=telegram chat=…284 session=… time=132.1s api_calls=3 response=161 chars"
+      },
+      {
+        "t": "07:50:19",
+        "level": "info",
+        "src": "base",
+        "text": "Sending response (161 chars) to 882391284"
       }
     ],
     "ok": false
