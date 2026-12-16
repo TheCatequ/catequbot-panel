@@ -1,5 +1,5 @@
 {
-  "generated_at": "16.12 11:44",
+  "generated_at": "16.12 11:54",
   "owner": "Я",
   "widgets": [
     {
@@ -38,7 +38,7 @@
       },
       {
         "text": "Сторож",
-        "sub": "последняя проверка 11:35",
+        "sub": "последняя проверка 11:45",
         "value": "всё ок"
       }
     ],
@@ -61,7 +61,7 @@
       {
         "name": "Сторож",
         "ok": true,
-        "value": "11:35"
+        "value": "11:45"
       },
       {
         "name": "Диск C:",
@@ -70,12 +70,6 @@
       }
     ],
     "log": [
-      {
-        "t": "10:17:45",
-        "level": "info",
-        "src": "telegram_network",
-        "text": "IPv4 Telegram API IP 149.154.166.110 failed: ConnectError('')"
-      },
       {
         "t": "10:17:55",
         "level": "info",
@@ -189,6 +183,12 @@
         "level": "ok",
         "src": "run_housekeeping_disk",
         "text": "Scratch prune: started the idle pass for C:\\Users\\Catequ\\AppData\\Local\\hermes\\profiles\\study"
+      },
+      {
+        "t": "11:45:24",
+        "level": "info",
+        "src": "run",
+        "text": "Agent cache idle-TTL evict: session=… (idle=3615s)"
       }
     ],
     "ok": false
