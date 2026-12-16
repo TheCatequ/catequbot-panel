@@ -1,5 +1,5 @@
 window.__DATA__ = {
-  "generated_at": "16.12 11:14",
+  "generated_at": "16.12 11:24",
   "owner": "Я",
   "widgets": [
     {
@@ -34,11 +34,11 @@ window.__DATA__ = {
       {
         "text": "Диск C:",
         "sub": "свободно",
-        "value": "342 ГБ"
+        "value": "339 ГБ"
       },
       {
         "text": "Сторож",
-        "sub": "последняя проверка 11:05",
+        "sub": "последняя проверка 11:15",
         "value": "всё ок"
       }
     ],
@@ -61,21 +61,15 @@ window.__DATA__ = {
       {
         "name": "Сторож",
         "ok": true,
-        "value": "11:05"
+        "value": "11:15"
       },
       {
         "name": "Диск C:",
         "ok": true,
-        "value": "342 ГБ"
+        "value": "339 ГБ"
       }
     ],
     "log": [
-      {
-        "t": "09:44:05",
-        "level": "info",
-        "src": "telegram_network",
-        "text": "Sticky Telegram path 149.154.166.110 failed; re-walking IPv4 literals before the hostname"
-      },
       {
         "t": "09:44:05",
         "level": "info",
@@ -189,6 +183,12 @@ window.__DATA__ = {
         "level": "info",
         "src": "base",
         "text": "Sending response (1466 chars) to 882391284"
+      },
+      {
+        "t": "11:15:04",
+        "level": "info",
+        "src": "run",
+        "text": "Cache-expiry offload: session=…"
       }
     ],
     "ok": false
