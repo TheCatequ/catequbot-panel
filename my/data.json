@@ -1,5 +1,5 @@
 {
-  "generated_at": "16.12 08:04",
+  "generated_at": "16.12 08:14",
   "owner": "Я",
   "widgets": [
     {
@@ -34,11 +34,11 @@
       {
         "text": "Диск C:",
         "sub": "свободно",
-        "value": "346 ГБ"
+        "value": "345 ГБ"
       },
       {
         "text": "Сторож",
-        "sub": "последняя проверка 07:55",
+        "sub": "последняя проверка 08:05",
         "value": "всё ок"
       }
     ],
@@ -61,63 +61,15 @@
       {
         "name": "Сторож",
         "ok": true,
-        "value": "07:55"
+        "value": "08:05"
       },
       {
         "name": "Диск C:",
         "ok": true,
-        "value": "346 ГБ"
+        "value": "345 ГБ"
       }
     ],
     "log": [
-      {
-        "t": "07:43:09",
-        "level": "info",
-        "src": "adapter",
-        "text": "Flushing text batch h:66c4cbe303 (41 chars)"
-      },
-      {
-        "t": "07:43:09",
-        "level": "info",
-        "src": "run",
-        "text": "inbound message: platform=telegram user=h:… chat=h:06f7a8f81e msg_len=41 reply_to_id=None"
-      },
-      {
-        "t": "07:46:39",
-        "level": "info",
-        "src": "run",
-        "text": "response ready: platform=telegram chat=…284 session=… time=210.8s api_calls=16 response=607 chars"
-      },
-      {
-        "t": "07:46:40",
-        "level": "info",
-        "src": "base",
-        "text": "Sending response (607 chars) to 882391284"
-      },
-      {
-        "t": "07:48:07",
-        "level": "info",
-        "src": "adapter",
-        "text": "Flushing text batch h:66c4cbe303 (52 chars)"
-      },
-      {
-        "t": "07:48:07",
-        "level": "info",
-        "src": "run",
-        "text": "inbound message: platform=telegram user=h:… chat=h:06f7a8f81e msg_len=52 reply_to_id=None"
-      },
-      {
-        "t": "07:50:19",
-        "level": "info",
-        "src": "run",
-        "text": "response ready: platform=telegram chat=…284 session=… time=132.1s api_calls=3 response=161 chars"
-      },
-      {
-        "t": "07:50:19",
-        "level": "info",
-        "src": "base",
-        "text": "Sending response (161 chars) to 882391284"
-      },
       {
         "t": "07:54:18",
         "level": "info",
@@ -186,6 +138,54 @@
       },
       {
         "t": "08:03:07",
+        "level": "info",
+        "src": "telegram_network",
+        "text": "Using sticky IPv4 Telegram API path 149.154.167.220 (dual-stack hostname tried last — #87015)"
+      },
+      {
+        "t": "08:04:26",
+        "level": "info",
+        "src": "telegram_network",
+        "text": "Sticky Telegram path 149.154.167.220 failed; re-walking IPv4 literals before the hostname"
+      },
+      {
+        "t": "08:04:26",
+        "level": "info",
+        "src": "telegram_network",
+        "text": "IPv4 Telegram API IP 149.154.167.220 failed: ConnectError('')"
+      },
+      {
+        "t": "08:04:36",
+        "level": "info",
+        "src": "telegram_network",
+        "text": "Telegram API transport recovered via 149.154.166.110 after 149.154.167.220 failed: ConnectError('')"
+      },
+      {
+        "t": "08:04:36",
+        "level": "info",
+        "src": "telegram_network",
+        "text": "Using sticky IPv4 Telegram API path 149.154.166.110 (dual-stack hostname tried last — #87015)"
+      },
+      {
+        "t": "08:08:40",
+        "level": "info",
+        "src": "telegram_network",
+        "text": "Sticky Telegram path 149.154.166.110 failed; re-walking IPv4 literals before the hostname"
+      },
+      {
+        "t": "08:08:40",
+        "level": "info",
+        "src": "telegram_network",
+        "text": "IPv4 Telegram API IP 149.154.166.110 failed: ConnectError('')"
+      },
+      {
+        "t": "08:08:50",
+        "level": "info",
+        "src": "telegram_network",
+        "text": "Telegram API transport recovered via 149.154.167.220 after 149.154.166.110 failed: ConnectError('')"
+      },
+      {
+        "t": "08:08:50",
         "level": "info",
         "src": "telegram_network",
         "text": "Using sticky IPv4 Telegram API path 149.154.167.220 (dual-stack hostname tried last — #87015)"
