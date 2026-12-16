@@ -1,5 +1,5 @@
 window.__DATA__ = {
-  "generated_at": "16.12 10:41",
+  "generated_at": "16.12 11:11",
   "bot": {
     "username": "catequbot",
     "name": "CatequBot"
@@ -13,9 +13,9 @@ window.__DATA__ = {
   },
   "metrics": {
     "inbound_today": 4,
-    "outbound_today": 3,
-    "last_reply_at": "07:50",
-    "last_reply_chars": 161,
+    "outbound_today": 4,
+    "last_reply_at": "10:45",
+    "last_reply_chars": 1466,
     "disk_free_gb": 342
   },
   "checks": [
@@ -65,20 +65,6 @@ window.__DATA__ = {
     }
   ],
   "log": [
-    {
-      "t": "09:44:05",
-      "d": "12-16",
-      "level": "info",
-      "src": "telegram_network",
-      "text": "IPv4 Telegram API IP 149.154.166.110 failed: ConnectError('')"
-    },
-    {
-      "t": "09:44:15",
-      "d": "12-16",
-      "level": "info",
-      "src": "telegram_network",
-      "text": "Telegram API transport recovered via 149.154.167.220 after 149.154.166.110 failed: ConnectError("
-    },
     {
       "t": "09:44:15",
       "d": "12-16",
@@ -176,6 +162,20 @@ window.__DATA__ = {
       "level": "ok",
       "src": "run_housekeeping_disk",
       "text": "Scratch prune: started the idle pass for C:\\Users\\Catequ\\AppData\\Local\\hermes\\profiles\\study"
+    },
+    {
+      "t": "10:45:09",
+      "d": "12-16",
+      "level": "info",
+      "src": "run",
+      "text": "response ready: platform=telegram chat=882…284 session=… time=672.1s api_calls=14 response=1466 "
+    },
+    {
+      "t": "10:45:09",
+      "d": "12-16",
+      "level": "info",
+      "src": "base",
+      "text": "Sending response (1466 chars) to 882391284"
     }
   ]
 };
