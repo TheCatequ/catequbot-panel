@@ -1,5 +1,5 @@
 window.__DATA__ = {
-  "generated_at": "17.12 08:06",
+  "generated_at": "17.12 08:11",
   "bot": {
     "username": "catequbot",
     "name": "CatequBot"
@@ -12,10 +12,10 @@ window.__DATA__ = {
     "since": "03:12:37"
   },
   "metrics": {
-    "inbound_today": 0,
-    "outbound_today": 0,
-    "last_reply_at": null,
-    "last_reply_chars": null,
+    "inbound_today": 1,
+    "outbound_today": 1,
+    "last_reply_at": "08:10",
+    "last_reply_chars": 600,
     "disk_free_gb": 342
   },
   "checks": [
@@ -65,27 +65,6 @@ window.__DATA__ = {
     }
   ],
   "log": [
-    {
-      "t": "03:12:37",
-      "d": "12-17",
-      "level": "info",
-      "src": "telegram_network",
-      "text": "Using sticky IPv4 Telegram API path 149.154.166.110 (dual-stack hostname tried last — #87015)"
-    },
-    {
-      "t": "03:12:37",
-      "d": "12-17",
-      "level": "ok",
-      "src": "run_housekeeping_disk",
-      "text": "Scratch prune: started the idle pass for C:\\Users\\Catequ\\AppData\\Local\\hermes\\profiles\\sekretar"
-    },
-    {
-      "t": "03:12:37",
-      "d": "12-17",
-      "level": "ok",
-      "src": "run_housekeeping_disk",
-      "text": "Scratch prune: started the idle pass for C:\\Users\\Catequ\\AppData\\Local\\hermes\\profiles\\study"
-    },
     {
       "t": "03:12:37",
       "d": "12-17",
@@ -176,6 +155,27 @@ window.__DATA__ = {
       "level": "ok",
       "src": "run_housekeeping_disk",
       "text": "Scratch prune: started the idle pass for C:\\Users\\Catequ\\AppData\\Local\\hermes\\profiles\\study"
+    },
+    {
+      "t": "08:09:47",
+      "d": "12-17",
+      "level": "info",
+      "src": "run",
+      "text": "inbound message: platform=telegram user=h:… chat=h:06f7a8f81e msg_len=32 reply_to_id=None"
+    },
+    {
+      "t": "08:10:12",
+      "d": "12-17",
+      "level": "info",
+      "src": "run",
+      "text": "response ready: platform=telegram chat=882…284 session=… time=25.5s api_calls=2 response=600 cha"
+    },
+    {
+      "t": "08:10:13",
+      "d": "12-17",
+      "level": "info",
+      "src": "base",
+      "text": "Sending response (600 chars) to 882391284"
     }
   ]
 };
