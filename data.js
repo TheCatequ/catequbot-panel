@@ -1,5 +1,5 @@
 window.__DATA__ = {
-  "generated_at": "17.12 09:11",
+  "generated_at": "17.12 09:41",
   "bot": {
     "username": "catequbot",
     "name": "CatequBot"
@@ -8,7 +8,7 @@ window.__DATA__ = {
     "running": true,
     "polling": true,
     "pid": 4124,
-    "uptime": "3д 0ч",
+    "uptime": "3д 1ч",
     "since": "03:12:37"
   },
   "metrics": {
@@ -65,13 +65,6 @@ window.__DATA__ = {
     }
   ],
   "log": [
-    {
-      "t": "08:10:12",
-      "d": "12-17",
-      "level": "info",
-      "src": "run",
-      "text": "response ready: platform=telegram chat=882…284 session=… time=25.5s api_calls=2 response=600 cha"
-    },
     {
       "t": "08:10:13",
       "d": "12-17",
@@ -176,6 +169,13 @@ window.__DATA__ = {
       "level": "ok",
       "src": "run_housekeeping_disk",
       "text": "Scratch prune: started the idle pass for C:\\Users\\Catequ\\AppData\\Local\\hermes\\profiles\\study"
+    },
+    {
+      "t": "09:17:56",
+      "d": "12-17",
+      "level": "info",
+      "src": "run",
+      "text": "Agent cache idle-TTL evict: session=… (idle=3686s)"
     }
   ]
 };
