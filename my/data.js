@@ -1,5 +1,5 @@
 window.__DATA__ = {
-  "generated_at": "17.12 03:14",
+  "generated_at": "17.12 08:06",
   "owner": "Я",
   "widgets": [
     {
@@ -34,11 +34,11 @@ window.__DATA__ = {
       {
         "text": "Диск C:",
         "sub": "свободно",
-        "value": "341 ГБ"
+        "value": "342 ГБ"
       },
       {
         "text": "Сторож",
-        "sub": "последняя проверка 03:13",
+        "sub": "последняя проверка 08:06",
         "value": "всё ок"
       }
     ],
@@ -61,39 +61,15 @@ window.__DATA__ = {
       {
         "name": "Сторож",
         "ok": true,
-        "value": "03:13"
+        "value": "08:06"
       },
       {
         "name": "Диск C:",
         "ok": true,
-        "value": "341 ГБ"
+        "value": "342 ГБ"
       }
     ],
     "log": [
-      {
-        "t": "03:12:33",
-        "level": "info",
-        "src": "run",
-        "text": "telegram queued for background reconnection"
-      },
-      {
-        "t": "03:12:34",
-        "level": "info",
-        "src": "run",
-        "text": "Reconnecting telegram (attempt 1)..."
-      },
-      {
-        "t": "03:12:34",
-        "level": "info",
-        "src": "adapter",
-        "text": "Discovering Telegram API fallback IPs via DNS-over-HTTPS…"
-      },
-      {
-        "t": "03:12:36",
-        "level": "info",
-        "src": "adapter",
-        "text": "Auto-discovered Telegram fallback IPs: 149.154.166.110, 149.154.167.220"
-      },
       {
         "t": "03:12:36",
         "level": "info",
@@ -189,6 +165,30 @@ window.__DATA__ = {
         "level": "ok",
         "src": "adapter",
         "text": "Telegram polling confirmed healthy: getUpdates progressing (generation 1)"
+      },
+      {
+        "t": "08:06:02",
+        "level": "ok",
+        "src": "run_housekeeping_disk",
+        "text": "Scratch prune: started the idle pass for C:\\Users\\Catequ\\AppData\\Local\\hermes\\profiles\\domovoy"
+      },
+      {
+        "t": "08:06:02",
+        "level": "ok",
+        "src": "run_housekeeping_disk",
+        "text": "Scratch prune: started the idle pass for C:\\Users\\Catequ\\AppData\\Local\\hermes\\profiles\\girl"
+      },
+      {
+        "t": "08:06:02",
+        "level": "ok",
+        "src": "run_housekeeping_disk",
+        "text": "Scratch prune: started the idle pass for C:\\Users\\Catequ\\AppData\\Local\\hermes\\profiles\\sekretar"
+      },
+      {
+        "t": "08:06:02",
+        "level": "ok",
+        "src": "run_housekeeping_disk",
+        "text": "Scratch prune: started the idle pass for C:\\Users\\Catequ\\AppData\\Local\\hermes\\profiles\\study"
       }
     ],
     "ok": false
