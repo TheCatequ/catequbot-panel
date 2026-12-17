@@ -1,5 +1,5 @@
 window.__DATA__ = {
-  "generated_at": "17.12 10:11",
+  "generated_at": "17.12 10:41",
   "bot": {
     "username": "catequbot",
     "name": "CatequBot"
@@ -8,7 +8,7 @@ window.__DATA__ = {
     "running": true,
     "polling": true,
     "pid": 4124,
-    "uptime": "3д 1ч",
+    "uptime": "3д 2ч",
     "since": "03:12:37"
   },
   "metrics": {
@@ -16,7 +16,7 @@ window.__DATA__ = {
     "outbound_today": 3,
     "last_reply_at": "08:16",
     "last_reply_chars": 1831,
-    "disk_free_gb": 342
+    "disk_free_gb": 341
   },
   "checks": [
     {
@@ -37,7 +37,7 @@ window.__DATA__ = {
     {
       "name": "Диск C:",
       "ok": true,
-      "value": "342 ГБ свободно"
+      "value": "341 ГБ свободно"
     }
   ],
   "actions": [
