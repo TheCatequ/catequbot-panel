@@ -1,5 +1,5 @@
 window.__DATA__ = {
-  "generated_at": "18.12 08:03",
+  "generated_at": "18.12 08:14",
   "owner": "Я",
   "widgets": [
     {
@@ -34,11 +34,11 @@ window.__DATA__ = {
       {
         "text": "Диск C:",
         "sub": "свободно",
-        "value": "342 ГБ"
+        "value": "341 ГБ"
       },
       {
         "text": "Сторож",
-        "sub": "последняя проверка 03:11",
+        "sub": "последняя проверка 08:05",
         "value": "всё ок"
       }
     ],
@@ -61,39 +61,15 @@ window.__DATA__ = {
       {
         "name": "Сторож",
         "ok": true,
-        "value": "03:11"
+        "value": "08:05"
       },
       {
         "name": "Диск C:",
         "ok": true,
-        "value": "342 ГБ"
+        "value": "341 ГБ"
       }
     ],
     "log": [
-      {
-        "t": "19:38:43",
-        "level": "ok",
-        "src": "adapter",
-        "text": "set_my_commands OK for scope BotCommandScopeDefault (60 cmds)"
-      },
-      {
-        "t": "19:38:43",
-        "level": "ok",
-        "src": "adapter",
-        "text": "set_my_commands OK for scope BotCommandScopeAllPrivateChats (60 cmds)"
-      },
-      {
-        "t": "19:38:43",
-        "level": "ok",
-        "src": "adapter",
-        "text": "set_my_commands OK for scope BotCommandScopeAllGroupChats (60 cmds)"
-      },
-      {
-        "t": "19:38:43",
-        "level": "warn",
-        "src": "adapter",
-        "text": "Telegram menu: 60 commands registered, 50 hidden (over 60 limit). Use /help <page> for the full list."
-      },
       {
         "t": "19:38:45",
         "level": "info",
@@ -189,6 +165,30 @@ window.__DATA__ = {
         "level": "info",
         "src": "adapter",
         "text": "Telegram polling recovered: getUpdates progressing (generation 2)"
+      },
+      {
+        "t": "08:03:51",
+        "level": "ok",
+        "src": "run_housekeeping_disk",
+        "text": "Scratch prune: started the idle pass for C:\\Users\\Catequ\\AppData\\Local\\hermes\\profiles\\domovoy"
+      },
+      {
+        "t": "08:03:51",
+        "level": "ok",
+        "src": "run_housekeeping_disk",
+        "text": "Scratch prune: started the idle pass for C:\\Users\\Catequ\\AppData\\Local\\hermes\\profiles\\girl"
+      },
+      {
+        "t": "08:03:51",
+        "level": "ok",
+        "src": "run_housekeeping_disk",
+        "text": "Scratch prune: started the idle pass for C:\\Users\\Catequ\\AppData\\Local\\hermes\\profiles\\sekretar"
+      },
+      {
+        "t": "08:03:51",
+        "level": "ok",
+        "src": "run_housekeeping_disk",
+        "text": "Scratch prune: started the idle pass for C:\\Users\\Catequ\\AppData\\Local\\hermes\\profiles\\study"
       }
     ],
     "ok": false
