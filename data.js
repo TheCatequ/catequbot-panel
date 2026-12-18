@@ -1,5 +1,5 @@
 window.__DATA__ = {
-  "generated_at": "18.12 11:09",
+  "generated_at": "18.12 11:11",
   "bot": {
     "username": "catequbot",
     "name": "CatequBot"
@@ -12,11 +12,11 @@ window.__DATA__ = {
     "since": "19:38:43"
   },
   "metrics": {
-    "inbound_today": 1,
-    "outbound_today": 0,
-    "last_reply_at": null,
-    "last_reply_chars": null,
-    "disk_free_gb": 342
+    "inbound_today": 4,
+    "outbound_today": 2,
+    "last_reply_at": "11:10",
+    "last_reply_chars": 704,
+    "disk_free_gb": 343
   },
   "checks": [
     {
@@ -37,7 +37,7 @@ window.__DATA__ = {
     {
       "name": "Диск C:",
       "ok": true,
-      "value": "342 ГБ свободно"
+      "value": "343 ГБ свободно"
     }
   ],
   "actions": [
@@ -65,48 +65,6 @@ window.__DATA__ = {
     }
   ],
   "log": [
-    {
-      "t": "09:39:01",
-      "d": "12-18",
-      "level": "info",
-      "src": "telegram_network",
-      "text": "Telegram API transport recovered via 149.154.167.220 after 149.154.166.110 failed: ConnectError("
-    },
-    {
-      "t": "09:39:01",
-      "d": "12-18",
-      "level": "info",
-      "src": "telegram_network",
-      "text": "Using sticky IPv4 Telegram API path 149.154.167.220 (dual-stack hostname tried last — #87015)"
-    },
-    {
-      "t": "09:53:51",
-      "d": "12-18",
-      "level": "info",
-      "src": "telegram_network",
-      "text": "Retired the 149.154.167.220 pool after a failure past the request write"
-    },
-    {
-      "t": "09:53:51",
-      "d": "12-18",
-      "level": "bad",
-      "src": "adapter",
-      "text": "Telegram network error, scheduling reconnect: httpx.ReadError:"
-    },
-    {
-      "t": "09:53:51",
-      "d": "12-18",
-      "level": "bad",
-      "src": "adapter",
-      "text": "Telegram network error (attempt 1/10), reconnecting in 5s. Error: httpx.ReadError:"
-    },
-    {
-      "t": "09:53:56",
-      "d": "12-18",
-      "level": "ok",
-      "src": "adapter",
-      "text": "Telegram polling restarted after network error (attempt 1); health pending getUpdates progress"
-    },
     {
       "t": "09:54:06",
       "d": "12-18",
@@ -176,6 +134,48 @@ window.__DATA__ = {
       "level": "info",
       "src": "run",
       "text": "inbound message: platform=telegram user=h:… chat=h:06f7a8f81e msg_len=89 reply_to_id=None"
+    },
+    {
+      "t": "11:09:48",
+      "d": "12-18",
+      "level": "info",
+      "src": "run",
+      "text": "response ready: platform=telegram chat=882…284 session=… time=34.2s api_calls=3 response=2339 ch"
+    },
+    {
+      "t": "11:09:48",
+      "d": "12-18",
+      "level": "info",
+      "src": "base",
+      "text": "Sending response (2339 chars) to 882391284"
+    },
+    {
+      "t": "11:09:55",
+      "d": "12-18",
+      "level": "info",
+      "src": "run",
+      "text": "inbound message: platform=telegram user=h:… chat=h:06f7a8f81e msg_len=51 reply_to_id=None"
+    },
+    {
+      "t": "11:10:40",
+      "d": "12-18",
+      "level": "info",
+      "src": "run",
+      "text": "response ready: platform=telegram chat=882…284 session=… time=44.9s api_calls=6 response=704 cha"
+    },
+    {
+      "t": "11:10:40",
+      "d": "12-18",
+      "level": "info",
+      "src": "base",
+      "text": "Sending response (704 chars) to 882391284"
+    },
+    {
+      "t": "11:10:40",
+      "d": "12-18",
+      "level": "info",
+      "src": "run",
+      "text": "inbound message: platform=telegram user=h:… chat=h:06f7a8f81e msg_len=4 reply_to_id=None"
     }
   ]
 };
