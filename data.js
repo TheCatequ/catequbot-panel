@@ -1,5 +1,5 @@
 window.__DATA__ = {
-  "generated_at": "18.12 11:41",
+  "generated_at": "18.12 12:11",
   "bot": {
     "username": "catequbot",
     "name": "CatequBot"
@@ -16,7 +16,7 @@ window.__DATA__ = {
     "outbound_today": 3,
     "last_reply_at": "11:11",
     "last_reply_chars": 208,
-    "disk_free_gb": 343
+    "disk_free_gb": 339
   },
   "checks": [
     {
@@ -37,7 +37,7 @@ window.__DATA__ = {
     {
       "name": "Диск C:",
       "ok": true,
-      "value": "343 ГБ свободно"
+      "value": "339 ГБ свободно"
     }
   ],
   "actions": [
@@ -65,62 +65,6 @@ window.__DATA__ = {
     }
   ],
   "log": [
-    {
-      "t": "11:09:13",
-      "d": "12-18",
-      "level": "ok",
-      "src": "run_housekeeping_disk",
-      "text": "Scratch prune: started the idle pass for C:\\Users\\Catequ\\AppData\\Local\\hermes\\profiles\\sekretar"
-    },
-    {
-      "t": "11:09:13",
-      "d": "12-18",
-      "level": "ok",
-      "src": "run_housekeeping_disk",
-      "text": "Scratch prune: started the idle pass for C:\\Users\\Catequ\\AppData\\Local\\hermes\\profiles\\study"
-    },
-    {
-      "t": "11:09:13",
-      "d": "12-18",
-      "level": "info",
-      "src": "adapter",
-      "text": "Telegram polling heartbeat: 1 update(s) queued but not consumed (stuck probe 1/2)"
-    },
-    {
-      "t": "11:09:14",
-      "d": "12-18",
-      "level": "info",
-      "src": "run",
-      "text": "inbound message: platform=telegram user=h:… chat=h:06f7a8f81e msg_len=89 reply_to_id=None"
-    },
-    {
-      "t": "11:09:48",
-      "d": "12-18",
-      "level": "info",
-      "src": "run",
-      "text": "response ready: platform=telegram chat=882…284 session=… time=34.2s api_calls=3 response=2339 ch"
-    },
-    {
-      "t": "11:09:48",
-      "d": "12-18",
-      "level": "info",
-      "src": "base",
-      "text": "Sending response (2339 chars) to 882391284"
-    },
-    {
-      "t": "11:09:55",
-      "d": "12-18",
-      "level": "info",
-      "src": "run",
-      "text": "inbound message: platform=telegram user=h:… chat=h:06f7a8f81e msg_len=51 reply_to_id=None"
-    },
-    {
-      "t": "11:10:40",
-      "d": "12-18",
-      "level": "info",
-      "src": "run",
-      "text": "response ready: platform=telegram chat=882…284 session=… time=44.9s api_calls=6 response=704 cha"
-    },
     {
       "t": "11:10:40",
       "d": "12-18",
@@ -176,6 +120,62 @@ window.__DATA__ = {
       "level": "info",
       "src": "telegram_network",
       "text": "Using sticky IPv4 Telegram API path 149.154.167.220 (dual-stack hostname tried last — #87015)"
+    },
+    {
+      "t": "12:08:29",
+      "d": "12-18",
+      "level": "info",
+      "src": "telegram_network",
+      "text": "Sticky Telegram path 149.154.167.220 failed; re-walking IPv4 literals before the hostname"
+    },
+    {
+      "t": "12:08:29",
+      "d": "12-18",
+      "level": "info",
+      "src": "telegram_network",
+      "text": "IPv4 Telegram API IP 149.154.167.220 failed: ConnectError('')"
+    },
+    {
+      "t": "12:08:30",
+      "d": "12-18",
+      "level": "info",
+      "src": "telegram_network",
+      "text": "Telegram API transport recovered via 149.154.166.110 after 149.154.167.220 failed: ConnectError("
+    },
+    {
+      "t": "12:08:30",
+      "d": "12-18",
+      "level": "info",
+      "src": "telegram_network",
+      "text": "Using sticky IPv4 Telegram API path 149.154.166.110 (dual-stack hostname tried last — #87015)"
+    },
+    {
+      "t": "12:09:41",
+      "d": "12-18",
+      "level": "ok",
+      "src": "run_housekeeping_disk",
+      "text": "Scratch prune: started the idle pass for C:\\Users\\Catequ\\AppData\\Local\\hermes\\profiles\\domovoy"
+    },
+    {
+      "t": "12:09:41",
+      "d": "12-18",
+      "level": "ok",
+      "src": "run_housekeeping_disk",
+      "text": "Scratch prune: started the idle pass for C:\\Users\\Catequ\\AppData\\Local\\hermes\\profiles\\girl"
+    },
+    {
+      "t": "12:09:41",
+      "d": "12-18",
+      "level": "ok",
+      "src": "run_housekeeping_disk",
+      "text": "Scratch prune: started the idle pass for C:\\Users\\Catequ\\AppData\\Local\\hermes\\profiles\\sekretar"
+    },
+    {
+      "t": "12:09:41",
+      "d": "12-18",
+      "level": "ok",
+      "src": "run_housekeeping_disk",
+      "text": "Scratch prune: started the idle pass for C:\\Users\\Catequ\\AppData\\Local\\hermes\\profiles\\study"
     }
   ]
 };
