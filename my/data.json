@@ -1,5 +1,5 @@
 {
-  "generated_at": "18.12 13:14",
+  "generated_at": "18.12 13:24",
   "owner": "Я",
   "widgets": [
     {
@@ -38,7 +38,7 @@
       },
       {
         "text": "Сторож",
-        "sub": "последняя проверка 13:05",
+        "sub": "последняя проверка 13:15",
         "value": "всё ок"
       }
     ],
@@ -61,7 +61,7 @@
       {
         "name": "Сторож",
         "ok": true,
-        "value": "13:05"
+        "value": "13:15"
       },
       {
         "name": "Диск C:",
@@ -70,12 +70,6 @@
       }
     ],
     "log": [
-      {
-        "t": "12:16:09",
-        "level": "info",
-        "src": "run",
-        "text": "inbound message: platform=telegram user=h:… chat=h:06f7a8f81e msg_len=36 reply_to_id=None"
-      },
       {
         "t": "12:17:07",
         "level": "info",
@@ -189,6 +183,12 @@
         "level": "ok",
         "src": "run_housekeeping_disk",
         "text": "Scratch prune: started the idle pass for C:\\Users\\Catequ\\AppData\\Local\\hermes\\profiles\\study"
+      },
+      {
+        "t": "13:20:36",
+        "level": "info",
+        "src": "run",
+        "text": "Agent cache idle-TTL evict: session=… (idle=3810s)"
       }
     ],
     "ok": false
