@@ -1,5 +1,5 @@
 window.__DATA__ = {
-  "generated_at": "18.12 08:03",
+  "generated_at": "18.12 08:11",
   "bot": {
     "username": "catequbot",
     "name": "CatequBot"
@@ -16,7 +16,7 @@ window.__DATA__ = {
     "outbound_today": 0,
     "last_reply_at": null,
     "last_reply_chars": null,
-    "disk_free_gb": 342
+    "disk_free_gb": 341
   },
   "checks": [
     {
@@ -37,7 +37,7 @@ window.__DATA__ = {
     {
       "name": "Диск C:",
       "ok": true,
-      "value": "342 ГБ свободно"
+      "value": "341 ГБ свободно"
     }
   ],
   "actions": [
