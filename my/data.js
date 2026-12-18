@@ -1,5 +1,5 @@
 window.__DATA__ = {
-  "generated_at": "17.12 19:38",
+  "generated_at": "18.12 08:03",
   "owner": "Я",
   "widgets": [
     {
@@ -34,11 +34,11 @@ window.__DATA__ = {
       {
         "text": "Диск C:",
         "sub": "свободно",
-        "value": "341 ГБ"
+        "value": "342 ГБ"
       },
       {
         "text": "Сторож",
-        "sub": "последняя проверка 19:38",
+        "sub": "последняя проверка 03:11",
         "value": "всё ок"
       }
     ],
@@ -61,93 +61,15 @@ window.__DATA__ = {
       {
         "name": "Сторож",
         "ok": true,
-        "value": "19:38"
+        "value": "03:11"
       },
       {
         "name": "Диск C:",
         "ok": true,
-        "value": "341 ГБ"
+        "value": "342 ГБ"
       }
     ],
     "log": [
-      {
-        "t": "19:38:40",
-        "level": "info",
-        "src": "run",
-        "text": "telegram queued for background reconnection"
-      },
-      {
-        "t": "19:38:41",
-        "level": "info",
-        "src": "run",
-        "text": "Reconnecting telegram (attempt 1)..."
-      },
-      {
-        "t": "19:38:41",
-        "level": "info",
-        "src": "adapter",
-        "text": "Discovering Telegram API fallback IPs via DNS-over-HTTPS…"
-      },
-      {
-        "t": "19:38:41",
-        "level": "info",
-        "src": "adapter",
-        "text": "Auto-discovered Telegram fallback IPs: 149.154.166.110, 149.154.167.220"
-      },
-      {
-        "t": "19:38:41",
-        "level": "info",
-        "src": "adapter",
-        "text": "Telegram fallback IPs active: 149.154.166.110, 149.154.167.220"
-      },
-      {
-        "t": "19:38:41",
-        "level": "ok",
-        "src": "run_housekeeping_disk",
-        "text": "Scratch prune: started the idle pass for C:\\Users\\Catequ\\AppData\\Local\\hermes\\profiles\\domovoy"
-      },
-      {
-        "t": "19:38:41",
-        "level": "info",
-        "src": "adapter",
-        "text": "Connecting to Telegram (attempt 1/8)…"
-      },
-      {
-        "t": "19:38:41",
-        "level": "ok",
-        "src": "run_housekeeping_disk",
-        "text": "Scratch prune: started the idle pass for C:\\Users\\Catequ\\AppData\\Local\\hermes\\profiles\\girl"
-      },
-      {
-        "t": "19:38:42",
-        "level": "ok",
-        "src": "run_housekeeping_disk",
-        "text": "Scratch prune: started the idle pass for C:\\Users\\Catequ\\AppData\\Local\\hermes\\profiles\\sekretar"
-      },
-      {
-        "t": "19:38:42",
-        "level": "ok",
-        "src": "run_housekeeping_disk",
-        "text": "Scratch prune: started the idle pass for C:\\Users\\Catequ\\AppData\\Local\\hermes\\profiles\\study"
-      },
-      {
-        "t": "19:38:43",
-        "level": "info",
-        "src": "telegram_network",
-        "text": "Using sticky IPv4 Telegram API path 149.154.166.110 (dual-stack hostname tried last — #87015)"
-      },
-      {
-        "t": "19:38:43",
-        "level": "ok",
-        "src": "adapter",
-        "text": "Connected to Telegram (polling mode)"
-      },
-      {
-        "t": "19:38:43",
-        "level": "ok",
-        "src": "run",
-        "text": "⚠ telegram reconnected in degraded mode (receive path not yet confirmed)"
-      },
       {
         "t": "19:38:43",
         "level": "ok",
@@ -189,6 +111,84 @@ window.__DATA__ = {
         "level": "ok",
         "src": "adapter",
         "text": "Telegram polling confirmed healthy: getUpdates progressing (generation 1)"
+      },
+      {
+        "t": "03:10:59",
+        "level": "ok",
+        "src": "run_housekeeping_disk",
+        "text": "Scratch prune: started the idle pass for C:\\Users\\Catequ\\AppData\\Local\\hermes\\profiles\\domovoy"
+      },
+      {
+        "t": "03:10:59",
+        "level": "ok",
+        "src": "run_housekeeping_disk",
+        "text": "Scratch prune: started the idle pass for C:\\Users\\Catequ\\AppData\\Local\\hermes\\profiles\\girl"
+      },
+      {
+        "t": "03:10:59",
+        "level": "ok",
+        "src": "run_housekeeping_disk",
+        "text": "Scratch prune: started the idle pass for C:\\Users\\Catequ\\AppData\\Local\\hermes\\profiles\\sekretar"
+      },
+      {
+        "t": "03:10:59",
+        "level": "ok",
+        "src": "run_housekeeping_disk",
+        "text": "Scratch prune: started the idle pass for C:\\Users\\Catequ\\AppData\\Local\\hermes\\profiles\\study"
+      },
+      {
+        "t": "03:11:17",
+        "level": "info",
+        "src": "telegram_network",
+        "text": "Sticky Telegram path 149.154.166.110 failed; re-walking IPv4 literals before the hostname"
+      },
+      {
+        "t": "03:11:17",
+        "level": "info",
+        "src": "telegram_network",
+        "text": "IPv4 Telegram API IP 149.154.166.110 failed: ConnectTimeout('')"
+      },
+      {
+        "t": "03:11:17",
+        "level": "info",
+        "src": "telegram_network",
+        "text": "Telegram API connect budget exhausted before all paths were tried: 149.154.166.110 (ConnectTimeout(''))"
+      },
+      {
+        "t": "03:11:17",
+        "level": "bad",
+        "src": "adapter",
+        "text": "Telegram polling degraded (heartbeat probe); gateway stays alive and will retry. Error: Timed out"
+      },
+      {
+        "t": "03:11:17",
+        "level": "bad",
+        "src": "adapter",
+        "text": "Telegram network error (attempt 1/10), reconnecting in 5s. Error: Timed out"
+      },
+      {
+        "t": "03:11:22",
+        "level": "info",
+        "src": "telegram_network",
+        "text": "Telegram API transport recovered via 149.154.166.110 after 149.154.166.110 failed: ConnectTimeout('')"
+      },
+      {
+        "t": "03:11:22",
+        "level": "info",
+        "src": "telegram_network",
+        "text": "Using sticky IPv4 Telegram API path 149.154.166.110 (dual-stack hostname tried last — #87015)"
+      },
+      {
+        "t": "03:11:22",
+        "level": "ok",
+        "src": "adapter",
+        "text": "Telegram polling restarted after network error (attempt 1); health pending getUpdates progress"
+      },
+      {
+        "t": "08:03:43",
+        "level": "info",
+        "src": "adapter",
+        "text": "Telegram polling recovered: getUpdates progressing (generation 2)"
       }
     ],
     "ok": false
