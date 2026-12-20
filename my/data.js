@@ -1,5 +1,5 @@
 window.__DATA__ = {
-  "generated_at": "19.12 05:28",
+  "generated_at": "21.12 00:44",
   "owner": "Я",
   "widgets": [
     {
@@ -29,16 +29,16 @@ window.__DATA__ = {
       {
         "text": "Очередь обновлений",
         "sub": "непрочитанных сообщений",
-        "value": "—"
+        "value": "0"
       },
       {
         "text": "Диск C:",
         "sub": "свободно",
-        "value": "341 ГБ"
+        "value": "339 ГБ"
       },
       {
         "text": "Сторож",
-        "sub": "последняя проверка 16:55",
+        "sub": "последняя проверка 00:38",
         "value": "всё ок"
       }
     ],
@@ -56,139 +56,139 @@ window.__DATA__ = {
       {
         "name": "Очередь обновлений",
         "ok": true,
-        "value": "—"
+        "value": "0"
       },
       {
         "name": "Сторож",
         "ok": true,
-        "value": "16:55"
+        "value": "00:38"
       },
       {
         "name": "Диск C:",
         "ok": true,
-        "value": "341 ГБ"
+        "value": "339 ГБ"
       }
     ],
     "log": [
       {
-        "t": "05:20:07",
+        "t": "03:29:15",
+        "level": "info",
+        "src": "telegram_network",
+        "text": "IPv4 Telegram API IP 149.154.167.220 failed: ConnectError('All connection attempts failed')"
+      },
+      {
+        "t": "03:29:15",
+        "level": "info",
+        "src": "telegram_network",
+        "text": "IPv4 Telegram API IP 149.154.166.110 failed: ConnectError('All connection attempts failed')"
+      },
+      {
+        "t": "03:29:15",
+        "level": "info",
+        "src": "telegram_network",
+        "text": "Dual-stack api.telegram.org path failed (ConnectError('[Errno 11001] getaddrinfo failed'))"
+      },
+      {
+        "t": "03:29:15",
+        "level": "info",
+        "src": "telegram_network",
+        "text": "Telegram API unreachable via all paths: 149.154.166.110 (ConnectError('All connection attempts failed')); 149.154.167.22"
+      },
+      {
+        "t": "03:29:15",
+        "level": "info",
+        "src": "telegram_network",
+        "text": "IPv4 Telegram API IP 149.154.167.220 failed: ConnectError('All connection attempts failed')"
+      },
+      {
+        "t": "03:29:15",
+        "level": "info",
+        "src": "telegram_network",
+        "text": "Dual-stack api.telegram.org path failed (ConnectError('[Errno 11001] getaddrinfo failed'))"
+      },
+      {
+        "t": "03:29:15",
+        "level": "info",
+        "src": "telegram_network",
+        "text": "Telegram API unreachable via all paths: 149.154.166.110 (ConnectError('All connection attempts failed')); 149.154.167.22"
+      },
+      {
+        "t": "03:29:15",
+        "level": "info",
+        "src": "adapter",
+        "text": "Telegram polling reconnect failed: httpx.ConnectError: [Errno 11001] getaddrinfo failed"
+      },
+      {
+        "t": "03:29:15",
+        "level": "bad",
+        "src": "adapter",
+        "text": "Telegram network error (attempt 3/10), reconnecting in 20s. Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed"
+      },
+      {
+        "t": "00:38:00",
+        "level": "info",
+        "src": "telegram_network",
+        "text": "Telegram API transport recovered via 149.154.166.110 after api.telegram.org failed: ConnectError('[Errno 11001] getaddri"
+      },
+      {
+        "t": "00:38:00",
+        "level": "info",
+        "src": "telegram_network",
+        "text": "Using sticky IPv4 Telegram API path 149.154.166.110 (dual-stack hostname tried last — #87015)"
+      },
+      {
+        "t": "00:38:00",
+        "level": "ok",
+        "src": "adapter",
+        "text": "Telegram polling restarted after network error (attempt 3); health pending getUpdates progress"
+      },
+      {
+        "t": "00:38:11",
+        "level": "info",
+        "src": "telegram_network",
+        "text": "Telegram API transport recovered via 149.154.166.110 after api.telegram.org failed: ConnectError('[Errno 11001] getaddri"
+      },
+      {
+        "t": "00:38:11",
+        "level": "info",
+        "src": "telegram_network",
+        "text": "Using sticky IPv4 Telegram API path 149.154.166.110 (dual-stack hostname tried last — #87015)"
+      },
+      {
+        "t": "00:38:11",
+        "level": "info",
+        "src": "adapter",
+        "text": "Telegram polling recovered: getUpdates progressing (generation 6)"
+      },
+      {
+        "t": "00:38:44",
+        "level": "ok",
+        "src": "run_housekeeping_disk",
+        "text": "Scratch prune: started the idle pass for C:\\Users\\Catequ\\AppData\\Local\\hermes\\profiles\\domovoy"
+      },
+      {
+        "t": "00:38:44",
+        "level": "ok",
+        "src": "run_housekeeping_disk",
+        "text": "Scratch prune: started the idle pass for C:\\Users\\Catequ\\AppData\\Local\\hermes\\profiles\\girl"
+      },
+      {
+        "t": "00:38:44",
+        "level": "ok",
+        "src": "run_housekeeping_disk",
+        "text": "Scratch prune: started the idle pass for C:\\Users\\Catequ\\AppData\\Local\\hermes\\profiles\\sekretar"
+      },
+      {
+        "t": "00:38:44",
+        "level": "ok",
+        "src": "run_housekeeping_disk",
+        "text": "Scratch prune: started the idle pass for C:\\Users\\Catequ\\AppData\\Local\\hermes\\profiles\\study"
+      },
+      {
+        "t": "00:42:47",
         "level": "info",
         "src": "run",
-        "text": "Wedged-turn stack dump (task=20261210_155036_b329abe7 thread=hermes-gateway_904 ident=31324): File \"C:\\Users\\Catequ\\AppD"
-      },
-      {
-        "t": "05:28:58",
-        "level": "info",
-        "src": "telegram_network",
-        "text": "Sticky Telegram path 149.154.166.110 failed; re-walking IPv4 literals before the hostname"
-      },
-      {
-        "t": "05:28:58",
-        "level": "info",
-        "src": "telegram_network",
-        "text": "IPv4 Telegram API IP 149.154.166.110 failed: ConnectTimeout('')"
-      },
-      {
-        "t": "05:28:58",
-        "level": "info",
-        "src": "telegram_network",
-        "text": "Telegram API connect budget exhausted before all paths were tried: 149.154.166.110 (ConnectTimeout(''))"
-      },
-      {
-        "t": "05:28:58",
-        "level": "bad",
-        "src": "adapter",
-        "text": "Telegram polling degraded (heartbeat probe); gateway stays alive and will retry. Error: Timed out"
-      },
-      {
-        "t": "05:28:58",
-        "level": "info",
-        "src": "telegram_network",
-        "text": "IPv4 Telegram API IP 149.154.166.110 failed: ConnectTimeout('')"
-      },
-      {
-        "t": "05:28:58",
-        "level": "info",
-        "src": "telegram_network",
-        "text": "Telegram API connect budget exhausted before all paths were tried: 149.154.166.110 (ConnectTimeout(''))"
-      },
-      {
-        "t": "05:28:58",
-        "level": "info",
-        "src": "telegram_network",
-        "text": "Sticky Telegram path 149.154.167.220 failed; re-walking IPv4 literals before the hostname"
-      },
-      {
-        "t": "05:28:58",
-        "level": "info",
-        "src": "telegram_network",
-        "text": "IPv4 Telegram API IP 149.154.167.220 failed: ConnectTimeout('')"
-      },
-      {
-        "t": "05:28:58",
-        "level": "info",
-        "src": "telegram_network",
-        "text": "Telegram API connect budget exhausted before all paths were tried: 149.154.167.220 (ConnectTimeout(''))"
-      },
-      {
-        "t": "05:28:58",
-        "level": "bad",
-        "src": "adapter",
-        "text": "Telegram network error (attempt 1/10), reconnecting in 5s. Error: Timed out"
-      },
-      {
-        "t": "05:28:58",
-        "level": "bad",
-        "src": "adapter",
-        "text": "Network error on send (attempt 1/3), retrying in 1s: Timed out"
-      },
-      {
-        "t": "05:28:58",
-        "level": "info",
-        "src": "telegram_network",
-        "text": "IPv4 Telegram API IP 149.154.166.110 failed: ConnectError('All connection attempts failed')"
-      },
-      {
-        "t": "05:28:58",
-        "level": "info",
-        "src": "telegram_network",
-        "text": "IPv4 Telegram API IP 149.154.166.110 failed: ConnectError('All connection attempts failed')"
-      },
-      {
-        "t": "05:28:58",
-        "level": "info",
-        "src": "telegram_network",
-        "text": "IPv4 Telegram API IP 149.154.167.220 failed: ConnectError('All connection attempts failed')"
-      },
-      {
-        "t": "05:28:58",
-        "level": "info",
-        "src": "telegram_network",
-        "text": "Dual-stack api.telegram.org path failed (ConnectError('[Errno 11001] getaddrinfo failed'))"
-      },
-      {
-        "t": "05:28:59",
-        "level": "info",
-        "src": "telegram_network",
-        "text": "Telegram API unreachable via all paths: 149.154.166.110 (ConnectError('All connection attempts failed')); 149.154.167.22"
-      },
-      {
-        "t": "05:28:59",
-        "level": "info",
-        "src": "telegram_network",
-        "text": "IPv4 Telegram API IP 149.154.167.220 failed: ConnectError('All connection attempts failed')"
-      },
-      {
-        "t": "05:28:59",
-        "level": "info",
-        "src": "telegram_network",
-        "text": "Dual-stack api.telegram.org path failed (ConnectError('[Errno 11001] getaddrinfo failed'))"
-      },
-      {
-        "t": "05:28:59",
-        "level": "info",
-        "src": "telegram_network",
-        "text": "Telegram API unreachable via all paths: 149.154.166.110 (ConnectError('All connection attempts failed')); 149.154.167.22"
+        "text": "Agent cache idle-TTL evict: session=… (idle=155629s)"
       }
     ],
     "ok": false
