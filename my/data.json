@@ -1,5 +1,5 @@
 {
-  "generated_at": "21.12 08:24",
+  "generated_at": "21.12 08:34",
   "owner": "Я",
   "widgets": [
     {
@@ -34,11 +34,11 @@
       {
         "text": "Диск C:",
         "sub": "свободно",
-        "value": "343 ГБ"
+        "value": "344 ГБ"
       },
       {
         "text": "Сторож",
-        "sub": "последняя проверка 08:15",
+        "sub": "последняя проверка 08:25",
         "value": "всё ок"
       }
     ],
@@ -61,39 +61,15 @@
       {
         "name": "Сторож",
         "ok": true,
-        "value": "08:15"
+        "value": "08:25"
       },
       {
         "name": "Диск C:",
         "ok": true,
-        "value": "343 ГБ"
+        "value": "344 ГБ"
       }
     ],
     "log": [
-      {
-        "t": "03:29:47",
-        "level": "info",
-        "src": "adapter",
-        "text": "Connecting to Telegram (attempt 1/8)…"
-      },
-      {
-        "t": "03:29:48",
-        "level": "info",
-        "src": "telegram_network",
-        "text": "Using sticky IPv4 Telegram API path 149.154.166.110 (dual-stack hostname tried last — #87015)"
-      },
-      {
-        "t": "03:29:48",
-        "level": "ok",
-        "src": "adapter",
-        "text": "Connected to Telegram (polling mode)"
-      },
-      {
-        "t": "03:29:48",
-        "level": "ok",
-        "src": "run",
-        "text": "⚠ telegram reconnected in degraded mode (receive path not yet confirmed)"
-      },
       {
         "t": "03:29:49",
         "level": "ok",
@@ -189,6 +165,30 @@
         "level": "bad",
         "src": "run",
         "text": "Exec approval text prompt send (success=True, outcome=sent, message_id=7d191eea65be4b82bf47b457924be3e1, error=None, req"
+      },
+      {
+        "t": "08:24:07",
+        "level": "info",
+        "src": "adapter",
+        "text": "Flushing text batch h:66c4cbe303 (8 chars)"
+      },
+      {
+        "t": "08:24:07",
+        "level": "info",
+        "src": "run",
+        "text": "inbound message: platform=telegram user=h:… chat=h:06f7a8f81e msg_len=8 reply_to_id=None"
+      },
+      {
+        "t": "08:24:21",
+        "level": "info",
+        "src": "run",
+        "text": "response ready: platform=telegram chat=…284 session=… time=13.3s api_calls=1 response=12 chars"
+      },
+      {
+        "t": "08:24:21",
+        "level": "info",
+        "src": "base",
+        "text": "Sending response (12 chars) to 882391284"
       }
     ],
     "ok": false
