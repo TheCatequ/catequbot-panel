@@ -1,5 +1,5 @@
 {
-  "generated_at": "21.12 00:44",
+  "generated_at": "21.12 08:11",
   "owner": "Я",
   "widgets": [
     {
@@ -34,11 +34,11 @@
       {
         "text": "Диск C:",
         "sub": "свободно",
-        "value": "339 ГБ"
+        "value": "340 ГБ"
       },
       {
         "text": "Сторож",
-        "sub": "последняя проверка 00:38",
+        "sub": "последняя проверка 08:11",
         "value": "всё ок"
       }
     ],
@@ -61,134 +61,134 @@
       {
         "name": "Сторож",
         "ok": true,
-        "value": "00:38"
+        "value": "08:11"
       },
       {
         "name": "Диск C:",
         "ok": true,
-        "value": "339 ГБ"
+        "value": "340 ГБ"
       }
     ],
     "log": [
       {
-        "t": "03:29:15",
-        "level": "info",
-        "src": "telegram_network",
-        "text": "IPv4 Telegram API IP 149.154.167.220 failed: ConnectError('All connection attempts failed')"
-      },
-      {
-        "t": "03:29:15",
-        "level": "info",
-        "src": "telegram_network",
-        "text": "IPv4 Telegram API IP 149.154.166.110 failed: ConnectError('All connection attempts failed')"
-      },
-      {
-        "t": "03:29:15",
-        "level": "info",
-        "src": "telegram_network",
-        "text": "Dual-stack api.telegram.org path failed (ConnectError('[Errno 11001] getaddrinfo failed'))"
-      },
-      {
-        "t": "03:29:15",
-        "level": "info",
-        "src": "telegram_network",
-        "text": "Telegram API unreachable via all paths: 149.154.166.110 (ConnectError('All connection attempts failed')); 149.154.167.22"
-      },
-      {
-        "t": "03:29:15",
-        "level": "info",
-        "src": "telegram_network",
-        "text": "IPv4 Telegram API IP 149.154.167.220 failed: ConnectError('All connection attempts failed')"
-      },
-      {
-        "t": "03:29:15",
-        "level": "info",
-        "src": "telegram_network",
-        "text": "Dual-stack api.telegram.org path failed (ConnectError('[Errno 11001] getaddrinfo failed'))"
-      },
-      {
-        "t": "03:29:15",
-        "level": "info",
-        "src": "telegram_network",
-        "text": "Telegram API unreachable via all paths: 149.154.166.110 (ConnectError('All connection attempts failed')); 149.154.167.22"
-      },
-      {
-        "t": "03:29:15",
+        "t": "03:29:47",
         "level": "info",
         "src": "adapter",
-        "text": "Telegram polling reconnect failed: httpx.ConnectError: [Errno 11001] getaddrinfo failed"
+        "text": "Telegram fallback IPs active: 149.154.166.110, 149.154.167.220"
       },
       {
-        "t": "03:29:15",
-        "level": "bad",
-        "src": "adapter",
-        "text": "Telegram network error (attempt 3/10), reconnecting in 20s. Error: httpx.ConnectError: [Errno 11001] getaddrinfo failed"
-      },
-      {
-        "t": "00:38:00",
+        "t": "03:29:47",
         "level": "info",
-        "src": "telegram_network",
-        "text": "Telegram API transport recovered via 149.154.166.110 after api.telegram.org failed: ConnectError('[Errno 11001] getaddri"
+        "src": "adapter",
+        "text": "Connecting to Telegram (attempt 1/8)…"
       },
       {
-        "t": "00:38:00",
+        "t": "03:29:48",
         "level": "info",
         "src": "telegram_network",
         "text": "Using sticky IPv4 Telegram API path 149.154.166.110 (dual-stack hostname tried last — #87015)"
       },
       {
-        "t": "00:38:00",
+        "t": "03:29:48",
         "level": "ok",
         "src": "adapter",
-        "text": "Telegram polling restarted after network error (attempt 3); health pending getUpdates progress"
+        "text": "Connected to Telegram (polling mode)"
       },
       {
-        "t": "00:38:11",
-        "level": "info",
-        "src": "telegram_network",
-        "text": "Telegram API transport recovered via 149.154.166.110 after api.telegram.org failed: ConnectError('[Errno 11001] getaddri"
+        "t": "03:29:48",
+        "level": "ok",
+        "src": "run",
+        "text": "⚠ telegram reconnected in degraded mode (receive path not yet confirmed)"
       },
       {
-        "t": "00:38:11",
-        "level": "info",
-        "src": "telegram_network",
-        "text": "Using sticky IPv4 Telegram API path 149.154.166.110 (dual-stack hostname tried last — #87015)"
-      },
-      {
-        "t": "00:38:11",
-        "level": "info",
-        "src": "adapter",
-        "text": "Telegram polling recovered: getUpdates progressing (generation 6)"
-      },
-      {
-        "t": "00:38:44",
+        "t": "03:29:49",
         "level": "ok",
         "src": "run_housekeeping_disk",
         "text": "Scratch prune: started the idle pass for C:\\Users\\Catequ\\AppData\\Local\\hermes\\profiles\\domovoy"
       },
       {
-        "t": "00:38:44",
+        "t": "03:29:49",
+        "level": "ok",
+        "src": "adapter",
+        "text": "set_my_commands OK for scope BotCommandScopeDefault (60 cmds)"
+      },
+      {
+        "t": "03:29:49",
         "level": "ok",
         "src": "run_housekeeping_disk",
         "text": "Scratch prune: started the idle pass for C:\\Users\\Catequ\\AppData\\Local\\hermes\\profiles\\girl"
       },
       {
-        "t": "00:38:44",
+        "t": "03:29:49",
+        "level": "ok",
+        "src": "adapter",
+        "text": "set_my_commands OK for scope BotCommandScopeAllPrivateChats (60 cmds)"
+      },
+      {
+        "t": "03:29:49",
         "level": "ok",
         "src": "run_housekeeping_disk",
         "text": "Scratch prune: started the idle pass for C:\\Users\\Catequ\\AppData\\Local\\hermes\\profiles\\sekretar"
       },
       {
-        "t": "00:38:44",
+        "t": "03:29:50",
+        "level": "ok",
+        "src": "adapter",
+        "text": "set_my_commands OK for scope BotCommandScopeAllGroupChats (60 cmds)"
+      },
+      {
+        "t": "03:29:50",
+        "level": "warn",
+        "src": "adapter",
+        "text": "Telegram menu: 60 commands registered, 50 hidden (over 60 limit). Use /help <page> for the full list."
+      },
+      {
+        "t": "03:29:50",
         "level": "ok",
         "src": "run_housekeeping_disk",
         "text": "Scratch prune: started the idle pass for C:\\Users\\Catequ\\AppData\\Local\\hermes\\profiles\\study"
       },
       {
-        "t": "00:42:47",
+        "t": "03:29:51",
         "level": "info",
         "src": "run",
-        "text": "Agent cache idle-TTL evict: session=… (idle=155629s)"
+        "text": "Timed out after 5.0s while disconnecting telegram adapter; continuing shutdown"
+      },
+      {
+        "t": "08:11:02",
+        "level": "info",
+        "src": "telegram_network",
+        "text": "Using sticky IPv4 Telegram API path 149.154.166.110 (dual-stack hostname tried last — #87015)"
+      },
+      {
+        "t": "08:11:02",
+        "level": "ok",
+        "src": "adapter",
+        "text": "Telegram polling confirmed healthy: getUpdates progressing (generation 1)"
+      },
+      {
+        "t": "08:11:07",
+        "level": "ok",
+        "src": "run_housekeeping_disk",
+        "text": "Scratch prune: started the idle pass for C:\\Users\\Catequ\\AppData\\Local\\hermes\\profiles\\domovoy"
+      },
+      {
+        "t": "08:11:07",
+        "level": "ok",
+        "src": "run_housekeeping_disk",
+        "text": "Scratch prune: started the idle pass for C:\\Users\\Catequ\\AppData\\Local\\hermes\\profiles\\girl"
+      },
+      {
+        "t": "08:11:07",
+        "level": "ok",
+        "src": "run_housekeeping_disk",
+        "text": "Scratch prune: started the idle pass for C:\\Users\\Catequ\\AppData\\Local\\hermes\\profiles\\sekretar"
+      },
+      {
+        "t": "08:11:07",
+        "level": "ok",
+        "src": "run_housekeeping_disk",
+        "text": "Scratch prune: started the idle pass for C:\\Users\\Catequ\\AppData\\Local\\hermes\\profiles\\study"
       }
     ],
     "ok": false
