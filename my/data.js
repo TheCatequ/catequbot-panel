@@ -1,5 +1,5 @@
 window.__DATA__ = {
-  "generated_at": "21.12 11:04",
+  "generated_at": "21.12 11:14",
   "owner": "Я",
   "widgets": [
     {
@@ -34,11 +34,11 @@ window.__DATA__ = {
       {
         "text": "Диск C:",
         "sub": "свободно",
-        "value": "342 ГБ"
+        "value": "339 ГБ"
       },
       {
         "text": "Сторож",
-        "sub": "последняя проверка 10:55",
+        "sub": "последняя проверка 11:05",
         "value": "всё ок"
       }
     ],
@@ -61,63 +61,15 @@ window.__DATA__ = {
       {
         "name": "Сторож",
         "ok": true,
-        "value": "10:55"
+        "value": "11:05"
       },
       {
         "name": "Диск C:",
         "ok": true,
-        "value": "342 ГБ"
+        "value": "339 ГБ"
       }
     ],
     "log": [
-      {
-        "t": "09:55:14",
-        "level": "bad",
-        "src": "adapter",
-        "text": "Telegram network error (attempt 1/10), reconnecting in 5s. Error: httpx.ReadError:"
-      },
-      {
-        "t": "09:55:19",
-        "level": "ok",
-        "src": "adapter",
-        "text": "Telegram polling restarted after network error (attempt 1); health pending getUpdates progress"
-      },
-      {
-        "t": "09:55:30",
-        "level": "info",
-        "src": "telegram_network",
-        "text": "Using sticky IPv4 Telegram API path 149.154.166.110 (dual-stack hostname tried last — #87015)"
-      },
-      {
-        "t": "09:55:30",
-        "level": "info",
-        "src": "adapter",
-        "text": "Telegram polling recovered: getUpdates progressing (generation 2)"
-      },
-      {
-        "t": "10:07:13",
-        "level": "info",
-        "src": "telegram_network",
-        "text": "Sticky Telegram path 149.154.166.110 failed; re-walking IPv4 literals before the hostname"
-      },
-      {
-        "t": "10:07:13",
-        "level": "info",
-        "src": "telegram_network",
-        "text": "IPv4 Telegram API IP 149.154.166.110 failed: ConnectTimeout('')"
-      },
-      {
-        "t": "10:07:23",
-        "level": "info",
-        "src": "telegram_network",
-        "text": "Telegram API transport recovered via 149.154.167.220 after 149.154.166.110 failed: ConnectTimeout('')"
-      },
-      {
-        "t": "10:07:23",
-        "level": "info",
-        "src": "telegram_network",
-        "text": "Using sticky IPv4 Telegram API path 149.154.167.220 (dual-stack hostname tried last — #87015)"
-      },
       {
         "t": "10:08:17",
         "level": "info",
@@ -189,6 +141,54 @@ window.__DATA__ = {
         "level": "info",
         "src": "telegram_network",
         "text": "Using sticky IPv4 Telegram API path 149.154.166.110 (dual-stack hostname tried last — #87015)"
+      },
+      {
+        "t": "11:06:29",
+        "level": "info",
+        "src": "telegram_network",
+        "text": "Sticky Telegram path 149.154.166.110 failed; re-walking IPv4 literals before the hostname"
+      },
+      {
+        "t": "11:06:29",
+        "level": "info",
+        "src": "telegram_network",
+        "text": "IPv4 Telegram API IP 149.154.166.110 failed: ConnectError('')"
+      },
+      {
+        "t": "11:06:39",
+        "level": "info",
+        "src": "telegram_network",
+        "text": "Telegram API transport recovered via 149.154.167.220 after 149.154.166.110 failed: ConnectError('')"
+      },
+      {
+        "t": "11:06:39",
+        "level": "info",
+        "src": "telegram_network",
+        "text": "Using sticky IPv4 Telegram API path 149.154.167.220 (dual-stack hostname tried last — #87015)"
+      },
+      {
+        "t": "11:12:31",
+        "level": "ok",
+        "src": "run_housekeeping_disk",
+        "text": "Scratch prune: started the idle pass for C:\\Users\\Catequ\\AppData\\Local\\hermes\\profiles\\domovoy"
+      },
+      {
+        "t": "11:12:31",
+        "level": "ok",
+        "src": "run_housekeeping_disk",
+        "text": "Scratch prune: started the idle pass for C:\\Users\\Catequ\\AppData\\Local\\hermes\\profiles\\girl"
+      },
+      {
+        "t": "11:12:31",
+        "level": "ok",
+        "src": "run_housekeeping_disk",
+        "text": "Scratch prune: started the idle pass for C:\\Users\\Catequ\\AppData\\Local\\hermes\\profiles\\sekretar"
+      },
+      {
+        "t": "11:12:31",
+        "level": "ok",
+        "src": "run_housekeeping_disk",
+        "text": "Scratch prune: started the idle pass for C:\\Users\\Catequ\\AppData\\Local\\hermes\\profiles\\study"
       }
     ],
     "ok": false
