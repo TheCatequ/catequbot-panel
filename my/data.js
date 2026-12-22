@@ -1,5 +1,5 @@
 window.__DATA__ = {
-  "generated_at": "22.12 11:44",
+  "generated_at": "22.12 11:54",
   "owner": "Я",
   "widgets": [
     {
@@ -38,7 +38,7 @@ window.__DATA__ = {
       },
       {
         "text": "Сторож",
-        "sub": "последняя проверка 11:35",
+        "sub": "последняя проверка 11:45",
         "value": "всё ок"
       }
     ],
@@ -61,7 +61,7 @@ window.__DATA__ = {
       {
         "name": "Сторож",
         "ok": true,
-        "value": "11:35"
+        "value": "11:45"
       },
       {
         "name": "Диск C:",
@@ -70,18 +70,6 @@ window.__DATA__ = {
       }
     ],
     "log": [
-      {
-        "t": "10:05:33",
-        "level": "info",
-        "src": "telegram_network",
-        "text": "Using sticky IPv4 Telegram API path 149.154.166.110 (dual-stack hostname tried last — #87015)"
-      },
-      {
-        "t": "10:14:43",
-        "level": "info",
-        "src": "telegram_network",
-        "text": "Sticky Telegram path 149.154.166.110 failed; re-walking IPv4 literals before the hostname"
-      },
       {
         "t": "10:14:43",
         "level": "info",
@@ -189,6 +177,18 @@ window.__DATA__ = {
         "level": "info",
         "src": "run",
         "text": "inbound message: platform=telegram user=h:… chat=h:06f7a8f81e msg_len=0 reply_to_id=None"
+      },
+      {
+        "t": "11:46:19",
+        "level": "info",
+        "src": "run",
+        "text": "response ready: platform=telegram chat=…284 session=… time=283.2s api_calls=5 response=991 chars"
+      },
+      {
+        "t": "11:46:19",
+        "level": "info",
+        "src": "base",
+        "text": "Sending response (991 chars) to 882391284"
       }
     ],
     "ok": false
