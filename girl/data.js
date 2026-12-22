@@ -1,5 +1,5 @@
 window.__DATA__ = {
-  "generated_at": "22.12 15:12",
+  "generated_at": "22.12 15:22",
   "owner": "Лиза",
   "widgets": [
     {
