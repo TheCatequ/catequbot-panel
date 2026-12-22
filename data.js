@@ -1,5 +1,5 @@
 window.__DATA__ = {
-  "generated_at": "22.12 10:41",
+  "generated_at": "22.12 11:11",
   "bot": {
     "username": "catequbot",
     "name": "CatequBot"
