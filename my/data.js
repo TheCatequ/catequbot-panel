@@ -1,5 +1,5 @@
 window.__DATA__ = {
-  "generated_at": "22.12 08:34",
+  "generated_at": "22.12 08:44",
   "owner": "Я",
   "widgets": [
     {
@@ -38,7 +38,7 @@ window.__DATA__ = {
       },
       {
         "text": "Сторож",
-        "sub": "последняя проверка 08:25",
+        "sub": "последняя проверка 08:35",
         "value": "всё ок"
       }
     ],
@@ -61,7 +61,7 @@ window.__DATA__ = {
       {
         "name": "Сторож",
         "ok": true,
-        "value": "08:25"
+        "value": "08:35"
       },
       {
         "name": "Диск C:",
@@ -70,12 +70,6 @@ window.__DATA__ = {
       }
     ],
     "log": [
-      {
-        "t": "07:26:49",
-        "level": "info",
-        "src": "telegram_network",
-        "text": "Sticky Telegram path 149.154.166.110 failed; re-walking IPv4 literals before the hostname"
-      },
       {
         "t": "07:26:49",
         "level": "info",
@@ -189,6 +183,12 @@ window.__DATA__ = {
         "level": "info",
         "src": "telegram_network",
         "text": "Using sticky IPv4 Telegram API path 149.154.167.220 (dual-stack hostname tried last — #87015)"
+      },
+      {
+        "t": "08:38:41",
+        "level": "info",
+        "src": "run",
+        "text": "Agent cache idle-TTL evict: session=… (idle=3897s)"
       }
     ],
     "ok": false
