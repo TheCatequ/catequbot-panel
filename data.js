@@ -1,5 +1,5 @@
 window.__DATA__ = {
-  "generated_at": "22.12 02:41",
+  "generated_at": "22.12 03:11",
   "bot": {
     "username": "catequbot",
     "name": "CatequBot"
@@ -65,34 +65,6 @@ window.__DATA__ = {
     }
   ],
   "log": [
-    {
-      "t": "01:51:18",
-      "d": "12-22",
-      "level": "info",
-      "src": "telegram_network",
-      "text": "Sticky Telegram path 149.154.167.220 failed; re-walking IPv4 literals before the hostname"
-    },
-    {
-      "t": "01:51:18",
-      "d": "12-22",
-      "level": "info",
-      "src": "telegram_network",
-      "text": "IPv4 Telegram API IP 149.154.167.220 failed: ConnectError('')"
-    },
-    {
-      "t": "01:51:28",
-      "d": "12-22",
-      "level": "info",
-      "src": "telegram_network",
-      "text": "Telegram API transport recovered via 149.154.166.110 after 149.154.167.220 failed: ConnectError("
-    },
-    {
-      "t": "01:51:28",
-      "d": "12-22",
-      "level": "info",
-      "src": "telegram_network",
-      "text": "Using sticky IPv4 Telegram API path 149.154.166.110 (dual-stack hostname tried last — #87015)"
-    },
     {
       "t": "02:18:48",
       "d": "12-22",
@@ -172,6 +144,34 @@ window.__DATA__ = {
     },
     {
       "t": "02:33:52",
+      "d": "12-22",
+      "level": "info",
+      "src": "telegram_network",
+      "text": "Using sticky IPv4 Telegram API path 149.154.166.110 (dual-stack hostname tried last — #87015)"
+    },
+    {
+      "t": "02:48:22",
+      "d": "12-22",
+      "level": "info",
+      "src": "telegram_network",
+      "text": "Sticky Telegram path 149.154.167.220 failed; re-walking IPv4 literals before the hostname"
+    },
+    {
+      "t": "02:48:22",
+      "d": "12-22",
+      "level": "info",
+      "src": "telegram_network",
+      "text": "IPv4 Telegram API IP 149.154.167.220 failed: ConnectError('')"
+    },
+    {
+      "t": "02:48:32",
+      "d": "12-22",
+      "level": "info",
+      "src": "telegram_network",
+      "text": "Telegram API transport recovered via 149.154.166.110 after 149.154.167.220 failed: ConnectError("
+    },
+    {
+      "t": "02:48:32",
       "d": "12-22",
       "level": "info",
       "src": "telegram_network",
