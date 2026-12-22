@@ -1,5 +1,5 @@
 window.__DATA__ = {
-  "generated_at": "22.12 11:34",
+  "generated_at": "22.12 11:44",
   "owner": "Я",
   "widgets": [
     {
@@ -38,7 +38,7 @@ window.__DATA__ = {
       },
       {
         "text": "Сторож",
-        "sub": "последняя проверка 11:25",
+        "sub": "последняя проверка 11:35",
         "value": "всё ок"
       }
     ],
@@ -61,7 +61,7 @@ window.__DATA__ = {
       {
         "name": "Сторож",
         "ok": true,
-        "value": "11:25"
+        "value": "11:35"
       },
       {
         "name": "Диск C:",
@@ -70,24 +70,6 @@ window.__DATA__ = {
       }
     ],
     "log": [
-      {
-        "t": "10:05:23",
-        "level": "info",
-        "src": "telegram_network",
-        "text": "Sticky Telegram path 149.154.167.220 failed; re-walking IPv4 literals before the hostname"
-      },
-      {
-        "t": "10:05:23",
-        "level": "info",
-        "src": "telegram_network",
-        "text": "IPv4 Telegram API IP 149.154.167.220 failed: ConnectTimeout('')"
-      },
-      {
-        "t": "10:05:33",
-        "level": "info",
-        "src": "telegram_network",
-        "text": "Telegram API transport recovered via 149.154.166.110 after 149.154.167.220 failed: ConnectTimeout('')"
-      },
       {
         "t": "10:05:33",
         "level": "info",
@@ -189,6 +171,24 @@ window.__DATA__ = {
         "level": "ok",
         "src": "run_housekeeping_disk",
         "text": "Scratch prune: started the idle pass for C:\\Users\\Catequ\\AppData\\Local\\hermes\\profiles\\study"
+      },
+      {
+        "t": "11:41:35",
+        "level": "info",
+        "src": "adapter",
+        "text": "Cached user photo at C:\\Users\\Catequ\\AppData\\Local\\hermes\\cache\\images\\img_dc755782052c.jpg"
+      },
+      {
+        "t": "11:41:35",
+        "level": "info",
+        "src": "adapter",
+        "text": "Flushing photo batch agent:telegram:dm:…284:from:882391284:photo-burst with 1 image(s)"
+      },
+      {
+        "t": "11:41:36",
+        "level": "info",
+        "src": "run",
+        "text": "inbound message: platform=telegram user=h:… chat=h:06f7a8f81e msg_len=0 reply_to_id=None"
       }
     ],
     "ok": false
