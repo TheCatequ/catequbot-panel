@@ -1,5 +1,5 @@
 window.__DATA__ = {
-  "generated_at": "22.12 12:44",
+  "generated_at": "22.12 12:54",
   "owner": "Я",
   "widgets": [
     {
@@ -38,7 +38,7 @@ window.__DATA__ = {
       },
       {
         "text": "Сторож",
-        "sub": "последняя проверка 12:35",
+        "sub": "последняя проверка 12:45",
         "value": "всё ок"
       }
     ],
@@ -61,7 +61,7 @@ window.__DATA__ = {
       {
         "name": "Сторож",
         "ok": true,
-        "value": "12:35"
+        "value": "12:45"
       },
       {
         "name": "Диск C:",
@@ -70,12 +70,6 @@ window.__DATA__ = {
       }
     ],
     "log": [
-      {
-        "t": "11:41:35",
-        "level": "info",
-        "src": "adapter",
-        "text": "Flushing photo batch agent:telegram:dm:…284:from:882391284:photo-burst with 1 image(s)"
-      },
       {
         "t": "11:41:36",
         "level": "info",
@@ -189,6 +183,12 @@ window.__DATA__ = {
         "level": "ok",
         "src": "run_housekeeping_disk",
         "text": "Scratch prune: started the idle pass for C:\\Users\\Catequ\\AppData\\Local\\hermes\\profiles\\study"
+      },
+      {
+        "t": "12:51:17",
+        "level": "info",
+        "src": "run",
+        "text": "Agent cache idle-TTL evict: session=… (idle=3899s)"
       }
     ],
     "ok": false
