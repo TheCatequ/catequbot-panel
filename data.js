@@ -1,5 +1,5 @@
 window.__DATA__ = {
-  "generated_at": "23.12 10:41",
+  "generated_at": "23.12 11:11",
   "bot": {
     "username": "catequbot",
     "name": "CatequBot"
@@ -65,20 +65,6 @@ window.__DATA__ = {
     }
   ],
   "log": [
-    {
-      "t": "10:20:13",
-      "d": "12-23",
-      "level": "info",
-      "src": "telegram_network",
-      "text": "Sticky Telegram path 149.154.166.110 failed; re-walking IPv4 literals before the hostname"
-    },
-    {
-      "t": "10:20:13",
-      "d": "12-23",
-      "level": "info",
-      "src": "telegram_network",
-      "text": "IPv4 Telegram API IP 149.154.166.110 failed: ConnectError('')"
-    },
     {
       "t": "10:20:24",
       "d": "12-23",
@@ -176,6 +162,20 @@ window.__DATA__ = {
       "level": "info",
       "src": "telegram_network",
       "text": "Using sticky IPv4 Telegram API path 149.154.167.220 (dual-stack hostname tried last — #87015)"
+    },
+    {
+      "t": "10:41:05",
+      "d": "12-23",
+      "level": "info",
+      "src": "telegram_network",
+      "text": "Retired the 149.154.167.220 pool after a failure past the request write"
+    },
+    {
+      "t": "10:41:16",
+      "d": "12-23",
+      "level": "info",
+      "src": "telegram_network",
+      "text": "Using sticky IPv4 Telegram API path 149.154.166.110 (dual-stack hostname tried last — #87015)"
     }
   ]
 };
