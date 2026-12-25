@@ -1,5 +1,5 @@
 window.__DATA__ = {
-  "generated_at": "25.12 16:04",
+  "generated_at": "25.12 16:14",
   "owner": "Я",
   "widgets": [
     {
@@ -38,7 +38,7 @@ window.__DATA__ = {
       },
       {
         "text": "Сторож",
-        "sub": "последняя проверка 15:55",
+        "sub": "последняя проверка 16:05",
         "value": "всё ок"
       }
     ],
@@ -56,12 +56,12 @@ window.__DATA__ = {
       {
         "name": "Очередь обновлений",
         "ok": true,
-        "value": "0"
+        "value": "—"
       },
       {
         "name": "Сторож",
         "ok": true,
-        "value": "15:55"
+        "value": "16:05"
       },
       {
         "name": "Диск C:",
@@ -70,30 +70,6 @@ window.__DATA__ = {
       }
     ],
     "log": [
-      {
-        "t": "15:45:50",
-        "level": "info",
-        "src": "telegram_network",
-        "text": "Using sticky IPv4 Telegram API path 149.154.167.220 (dual-stack hostname tried last — #87015)"
-      },
-      {
-        "t": "15:52:43",
-        "level": "info",
-        "src": "telegram_network",
-        "text": "Retired the 149.154.167.220 pool after a failure past the request write"
-      },
-      {
-        "t": "15:52:55",
-        "level": "info",
-        "src": "telegram_network",
-        "text": "Using sticky IPv4 Telegram API path 149.154.166.110 (dual-stack hostname tried last — #87015)"
-      },
-      {
-        "t": "15:56:57",
-        "level": "ok",
-        "src": "run_housekeeping_disk",
-        "text": "Scratch prune: started the idle pass for C:\\Users\\Catequ\\AppData\\Local\\hermes\\profiles\\domovoy"
-      },
       {
         "t": "15:56:57",
         "level": "ok",
@@ -186,6 +162,30 @@ window.__DATA__ = {
       },
       {
         "t": "15:59:23",
+        "level": "info",
+        "src": "telegram_network",
+        "text": "Using sticky IPv4 Telegram API path 149.154.166.110 (dual-stack hostname tried last — #87015)"
+      },
+      {
+        "t": "16:10:39",
+        "level": "info",
+        "src": "telegram_network",
+        "text": "Retired the 149.154.166.110 pool after a failure past the request write"
+      },
+      {
+        "t": "16:10:50",
+        "level": "info",
+        "src": "telegram_network",
+        "text": "Using sticky IPv4 Telegram API path 149.154.166.110 (dual-stack hostname tried last — #87015)"
+      },
+      {
+        "t": "16:13:47",
+        "level": "info",
+        "src": "telegram_network",
+        "text": "Retired the 149.154.166.110 pool after a failure past the request write"
+      },
+      {
+        "t": "16:14:01",
         "level": "info",
         "src": "telegram_network",
         "text": "Using sticky IPv4 Telegram API path 149.154.166.110 (dual-stack hostname tried last — #87015)"
