@@ -1,5 +1,5 @@
 {
-  "generated_at": "25.12 04:54",
+  "generated_at": "25.12 05:04",
   "owner": "Я",
   "widgets": [
     {
@@ -38,7 +38,7 @@
       },
       {
         "text": "Сторож",
-        "sub": "последняя проверка 04:45",
+        "sub": "последняя проверка 04:55",
         "value": "всё ок"
       }
     ],
@@ -61,7 +61,7 @@
       {
         "name": "Сторож",
         "ok": true,
-        "value": "04:45"
+        "value": "04:55"
       },
       {
         "name": "Диск C:",
@@ -70,18 +70,6 @@
       }
     ],
     "log": [
-      {
-        "t": "04:12:50",
-        "level": "info",
-        "src": "telegram_network",
-        "text": "Retired the 149.154.166.110 pool after a failure past the request write"
-      },
-      {
-        "t": "04:12:50",
-        "level": "info",
-        "src": "adapter",
-        "text": "Telegram polling reconnect failed: Timed out"
-      },
       {
         "t": "04:12:50",
         "level": "bad",
@@ -189,6 +177,18 @@
         "level": "ok",
         "src": "run_housekeeping_disk",
         "text": "Scratch prune: started the idle pass for C:\\Users\\Catequ\\AppData\\Local\\hermes\\profiles\\study"
+      },
+      {
+        "t": "05:03:52",
+        "level": "info",
+        "src": "telegram_network",
+        "text": "Sticky Telegram path 149.154.166.110 failed; re-walking IPv4 literals before the hostname"
+      },
+      {
+        "t": "05:03:52",
+        "level": "info",
+        "src": "telegram_network",
+        "text": "IPv4 Telegram API IP 149.154.166.110 failed: ConnectTimeout('')"
       }
     ],
     "ok": false
