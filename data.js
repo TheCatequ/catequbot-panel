@@ -1,5 +1,5 @@
 window.__DATA__ = {
-  "generated_at": "25.12 16:11",
+  "generated_at": "25.12 16:41",
   "bot": {
     "username": "catequbot",
     "name": "CatequBot"
@@ -8,7 +8,7 @@ window.__DATA__ = {
     "running": false,
     "polling": false,
     "pid": 4124,
-    "uptime": "11д 7ч",
+    "uptime": "11д 8ч",
     "since": null
   },
   "metrics": {
@@ -66,112 +66,112 @@ window.__DATA__ = {
   ],
   "log": [
     {
-      "t": "15:56:57",
-      "d": "12-25",
-      "level": "ok",
-      "src": "run_housekeeping_disk",
-      "text": "Scratch prune: started the idle pass for C:\\Users\\Catequ\\AppData\\Local\\hermes\\profiles\\study"
-    },
-    {
-      "t": "15:57:27",
+      "t": "16:18:10",
       "d": "12-25",
       "level": "info",
       "src": "telegram_network",
-      "text": "Sticky Telegram path 149.154.167.220 failed; re-walking IPv4 literals before the hostname"
+      "text": "Sticky Telegram path 149.154.166.110 failed; re-walking IPv4 literals before the hostname"
     },
     {
-      "t": "15:57:27",
+      "t": "16:18:10",
       "d": "12-25",
       "level": "info",
       "src": "telegram_network",
-      "text": "IPv4 Telegram API IP 149.154.167.220 failed: ConnectTimeout('')"
+      "text": "IPv4 Telegram API IP 149.154.166.110 failed: ConnectError('')"
     },
     {
-      "t": "15:57:29",
+      "t": "16:18:24",
+      "d": "12-25",
+      "level": "info",
+      "src": "telegram_network",
+      "text": "Telegram API transport recovered via 149.154.167.220 after 149.154.166.110 failed: ConnectError("
+    },
+    {
+      "t": "16:18:24",
+      "d": "12-25",
+      "level": "info",
+      "src": "telegram_network",
+      "text": "Using sticky IPv4 Telegram API path 149.154.167.220 (dual-stack hostname tried last — #87015)"
+    },
+    {
+      "t": "16:21:55",
+      "d": "12-25",
+      "level": "info",
+      "src": "telegram_network",
+      "text": "Retired the 149.154.167.220 pool after a failure past the request write"
+    },
+    {
+      "t": "16:22:09",
+      "d": "12-25",
+      "level": "info",
+      "src": "telegram_network",
+      "text": "Using sticky IPv4 Telegram API path 149.154.166.110 (dual-stack hostname tried last — #87015)"
+    },
+    {
+      "t": "16:25:27",
+      "d": "12-25",
+      "level": "info",
+      "src": "telegram_network",
+      "text": "Sticky Telegram path 149.154.166.110 failed; re-walking IPv4 literals before the hostname"
+    },
+    {
+      "t": "16:25:27",
+      "d": "12-25",
+      "level": "info",
+      "src": "telegram_network",
+      "text": "IPv4 Telegram API IP 149.154.166.110 failed: ConnectError('')"
+    },
+    {
+      "t": "16:25:45",
+      "d": "12-25",
+      "level": "info",
+      "src": "telegram_network",
+      "text": "Telegram API transport recovered via 149.154.167.220 after 149.154.166.110 failed: ConnectError("
+    },
+    {
+      "t": "16:25:45",
+      "d": "12-25",
+      "level": "info",
+      "src": "telegram_network",
+      "text": "Using sticky IPv4 Telegram API path 149.154.167.220 (dual-stack hostname tried last — #87015)"
+    },
+    {
+      "t": "16:27:15",
+      "d": "12-25",
+      "level": "info",
+      "src": "telegram_network",
+      "text": "Sticky Telegram path 149.154.166.110 failed; re-walking IPv4 literals before the hostname"
+    },
+    {
+      "t": "16:27:15",
       "d": "12-25",
       "level": "info",
       "src": "telegram_network",
       "text": "IPv4 Telegram API IP 149.154.166.110 failed: ConnectTimeout('')"
     },
     {
-      "t": "15:57:32",
-      "d": "12-25",
-      "level": "bad",
-      "src": "adapter",
-      "text": "Telegram polling degraded (heartbeat probe); gateway stays alive and will retry. Error: <Timeout"
-    },
-    {
-      "t": "15:57:32",
-      "d": "12-25",
-      "level": "bad",
-      "src": "adapter",
-      "text": "Telegram network error (attempt 1/10), reconnecting in 5s. Error: <TimeoutError>"
-    },
-    {
-      "t": "15:57:34",
+      "t": "16:27:17",
       "d": "12-25",
       "level": "info",
       "src": "telegram_network",
-      "text": "Retired the 149.154.166.110 pool after a failure past the request write"
+      "text": "IPv4 Telegram API IP 149.154.167.220 failed: ConnectTimeout('')"
     },
     {
-      "t": "15:57:37",
+      "t": "16:27:17",
       "d": "12-25",
       "level": "info",
       "src": "telegram_network",
-      "text": "Telegram API transport recovered via 149.154.166.110 after 149.154.166.110 failed: ConnectTimeou"
+      "text": "Telegram API transport recovered via api.telegram.org after 149.154.167.220 failed: ConnectTimeo"
     },
     {
-      "t": "15:57:37",
+      "t": "16:29:45",
       "d": "12-25",
       "level": "info",
       "src": "telegram_network",
-      "text": "Using sticky IPv4 Telegram API path 149.154.166.110 (dual-stack hostname tried last — #87015)"
+      "text": "Retired the 149.154.167.220 pool after a failure past the request write"
     },
     {
-      "t": "15:57:37",
-      "d": "12-25",
-      "level": "ok",
-      "src": "adapter",
-      "text": "Telegram polling restarted after network error (attempt 1); health pending getUpdates progress"
-    },
-    {
-      "t": "15:57:47",
-      "d": "12-25",
-      "level": "info",
-      "src": "telegram_network",
-      "text": "Using sticky IPv4 Telegram API path 149.154.166.110 (dual-stack hostname tried last — #87015)"
-    },
-    {
-      "t": "15:57:47",
-      "d": "12-25",
-      "level": "info",
-      "src": "adapter",
-      "text": "Telegram polling recovered: getUpdates progressing (generation 10)"
-    },
-    {
-      "t": "15:59:11",
-      "d": "12-25",
-      "level": "info",
-      "src": "telegram_network",
-      "text": "Retired the 149.154.166.110 pool after a failure past the request write"
-    },
-    {
-      "t": "15:59:23",
-      "d": "12-25",
-      "level": "info",
-      "src": "telegram_network",
-      "text": "Using sticky IPv4 Telegram API path 149.154.166.110 (dual-stack hostname tried last — #87015)"
-    },
-    {
-      "t": "16:10:39",
-      "d": "12-25",
-      "level": "info",
-      "src": "telegram_network",
-      "text": "Retired the 149.154.166.110 pool after a failure past the request write"
-    },
-    {
-      "t": "16:10:50",
+      "t": "16:30:07",
       "d": "12-25",
       "level": "info",
       "src": "telegram_network",
