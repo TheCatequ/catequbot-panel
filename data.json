@@ -1,5 +1,5 @@
 {
-  "generated_at": "25.12 04:41",
+  "generated_at": "25.12 05:11",
   "bot": {
     "username": "catequbot",
     "name": "CatequBot"
@@ -66,90 +66,6 @@
   ],
   "log": [
     {
-      "t": "04:12:24",
-      "d": "12-25",
-      "level": "bad",
-      "src": "adapter",
-      "text": "Telegram network error, scheduling reconnect: Bad Gateway"
-    },
-    {
-      "t": "04:12:24",
-      "d": "12-25",
-      "level": "bad",
-      "src": "adapter",
-      "text": "Telegram network error (attempt 1/10), reconnecting in 5s. Error: Bad Gateway"
-    },
-    {
-      "t": "04:12:27",
-      "d": "12-25",
-      "level": "info",
-      "src": "telegram_network",
-      "text": "Sticky Telegram path 149.154.166.110 failed; re-walking IPv4 literals before the hostname"
-    },
-    {
-      "t": "04:12:27",
-      "d": "12-25",
-      "level": "info",
-      "src": "telegram_network",
-      "text": "IPv4 Telegram API IP 149.154.166.110 failed: ConnectError('')"
-    },
-    {
-      "t": "04:12:50",
-      "d": "12-25",
-      "level": "info",
-      "src": "telegram_network",
-      "text": "Retired the 149.154.166.110 pool after a failure past the request write"
-    },
-    {
-      "t": "04:12:50",
-      "d": "12-25",
-      "level": "info",
-      "src": "adapter",
-      "text": "Telegram polling reconnect failed: Timed out"
-    },
-    {
-      "t": "04:12:50",
-      "d": "12-25",
-      "level": "bad",
-      "src": "adapter",
-      "text": "Telegram network error (attempt 2/10), reconnecting in 10s. Error: Timed out"
-    },
-    {
-      "t": "04:13:13",
-      "d": "12-25",
-      "level": "info",
-      "src": "telegram_network",
-      "text": "Using sticky IPv4 Telegram API path 149.154.166.110 (dual-stack hostname tried last — #87015)"
-    },
-    {
-      "t": "04:13:13",
-      "d": "12-25",
-      "level": "ok",
-      "src": "adapter",
-      "text": "Telegram polling restarted after network error (attempt 2); health pending getUpdates progress"
-    },
-    {
-      "t": "04:13:23",
-      "d": "12-25",
-      "level": "info",
-      "src": "telegram_network",
-      "text": "Telegram API transport recovered via 149.154.166.110 after 149.154.166.110 failed: ConnectError("
-    },
-    {
-      "t": "04:13:23",
-      "d": "12-25",
-      "level": "info",
-      "src": "telegram_network",
-      "text": "Using sticky IPv4 Telegram API path 149.154.166.110 (dual-stack hostname tried last — #87015)"
-    },
-    {
-      "t": "04:13:23",
-      "d": "12-25",
-      "level": "info",
-      "src": "adapter",
-      "text": "Telegram polling recovered: getUpdates progressing (generation 9)"
-    },
-    {
       "t": "04:34:39",
       "d": "12-25",
       "level": "info",
@@ -172,6 +88,90 @@
     },
     {
       "t": "04:34:49",
+      "d": "12-25",
+      "level": "info",
+      "src": "telegram_network",
+      "text": "Using sticky IPv4 Telegram API path 149.154.167.220 (dual-stack hostname tried last — #87015)"
+    },
+    {
+      "t": "04:51:02",
+      "d": "12-25",
+      "level": "info",
+      "src": "telegram_network",
+      "text": "Sticky Telegram path 149.154.167.220 failed; re-walking IPv4 literals before the hostname"
+    },
+    {
+      "t": "04:51:02",
+      "d": "12-25",
+      "level": "info",
+      "src": "telegram_network",
+      "text": "IPv4 Telegram API IP 149.154.167.220 failed: ConnectTimeout('')"
+    },
+    {
+      "t": "04:51:12",
+      "d": "12-25",
+      "level": "info",
+      "src": "telegram_network",
+      "text": "Telegram API transport recovered via 149.154.166.110 after 149.154.167.220 failed: ConnectTimeou"
+    },
+    {
+      "t": "04:51:12",
+      "d": "12-25",
+      "level": "info",
+      "src": "telegram_network",
+      "text": "Using sticky IPv4 Telegram API path 149.154.166.110 (dual-stack hostname tried last — #87015)"
+    },
+    {
+      "t": "04:51:59",
+      "d": "12-25",
+      "level": "ok",
+      "src": "run_housekeeping_disk",
+      "text": "Scratch prune: started the idle pass for C:\\Users\\Catequ\\AppData\\Local\\hermes\\profiles\\domovoy"
+    },
+    {
+      "t": "04:51:59",
+      "d": "12-25",
+      "level": "ok",
+      "src": "run_housekeeping_disk",
+      "text": "Scratch prune: started the idle pass for C:\\Users\\Catequ\\AppData\\Local\\hermes\\profiles\\girl"
+    },
+    {
+      "t": "04:51:59",
+      "d": "12-25",
+      "level": "ok",
+      "src": "run_housekeeping_disk",
+      "text": "Scratch prune: started the idle pass for C:\\Users\\Catequ\\AppData\\Local\\hermes\\profiles\\sekretar"
+    },
+    {
+      "t": "04:51:59",
+      "d": "12-25",
+      "level": "ok",
+      "src": "run_housekeeping_disk",
+      "text": "Scratch prune: started the idle pass for C:\\Users\\Catequ\\AppData\\Local\\hermes\\profiles\\study"
+    },
+    {
+      "t": "05:03:52",
+      "d": "12-25",
+      "level": "info",
+      "src": "telegram_network",
+      "text": "Sticky Telegram path 149.154.166.110 failed; re-walking IPv4 literals before the hostname"
+    },
+    {
+      "t": "05:03:52",
+      "d": "12-25",
+      "level": "info",
+      "src": "telegram_network",
+      "text": "IPv4 Telegram API IP 149.154.166.110 failed: ConnectTimeout('')"
+    },
+    {
+      "t": "05:04:02",
+      "d": "12-25",
+      "level": "info",
+      "src": "telegram_network",
+      "text": "Telegram API transport recovered via 149.154.167.220 after 149.154.166.110 failed: ConnectTimeou"
+    },
+    {
+      "t": "05:04:02",
       "d": "12-25",
       "level": "info",
       "src": "telegram_network",
