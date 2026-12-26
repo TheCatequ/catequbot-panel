@@ -1,5 +1,5 @@
 window.__DATA__ = {
-  "generated_at": "26.12 13:11",
+  "generated_at": "26.12 13:41",
   "bot": {
     "username": "catequbot",
     "name": "CatequBot"
@@ -8,7 +8,7 @@ window.__DATA__ = {
     "running": false,
     "polling": false,
     "pid": 4124,
-    "uptime": "12д 4ч",
+    "uptime": "12д 5ч",
     "since": null
   },
   "metrics": {
@@ -61,94 +61,10 @@ window.__DATA__ = {
     {
       "id": "logs",
       "title": "Логи и диагностика",
-      "hint": "1 ошибок в хвосте лога"
+      "hint": "0 ошибок в хвосте лога"
     }
   ],
   "log": [
-    {
-      "t": "12:05:33",
-      "d": "12-26",
-      "level": "ok",
-      "src": "run_housekeeping_disk",
-      "text": "Scratch prune: started the idle pass for C:\\Users\\Catequ\\AppData\\Local\\hermes\\profiles\\domovoy"
-    },
-    {
-      "t": "12:05:33",
-      "d": "12-26",
-      "level": "ok",
-      "src": "run_housekeeping_disk",
-      "text": "Scratch prune: started the idle pass for C:\\Users\\Catequ\\AppData\\Local\\hermes\\profiles\\girl"
-    },
-    {
-      "t": "12:05:33",
-      "d": "12-26",
-      "level": "ok",
-      "src": "run_housekeeping_disk",
-      "text": "Scratch prune: started the idle pass for C:\\Users\\Catequ\\AppData\\Local\\hermes\\profiles\\sekretar"
-    },
-    {
-      "t": "12:05:34",
-      "d": "12-26",
-      "level": "ok",
-      "src": "run_housekeeping_disk",
-      "text": "Scratch prune: started the idle pass for C:\\Users\\Catequ\\AppData\\Local\\hermes\\profiles\\study"
-    },
-    {
-      "t": "13:06:00",
-      "d": "12-26",
-      "level": "ok",
-      "src": "run_housekeeping_disk",
-      "text": "Scratch prune: started the idle pass for C:\\Users\\Catequ\\AppData\\Local\\hermes\\profiles\\domovoy"
-    },
-    {
-      "t": "13:06:01",
-      "d": "12-26",
-      "level": "ok",
-      "src": "run_housekeeping_disk",
-      "text": "Scratch prune: started the idle pass for C:\\Users\\Catequ\\AppData\\Local\\hermes\\profiles\\girl"
-    },
-    {
-      "t": "13:06:01",
-      "d": "12-26",
-      "level": "ok",
-      "src": "run_housekeeping_disk",
-      "text": "Scratch prune: started the idle pass for C:\\Users\\Catequ\\AppData\\Local\\hermes\\profiles\\sekretar"
-    },
-    {
-      "t": "13:06:01",
-      "d": "12-26",
-      "level": "ok",
-      "src": "run_housekeeping_disk",
-      "text": "Scratch prune: started the idle pass for C:\\Users\\Catequ\\AppData\\Local\\hermes\\profiles\\study"
-    },
-    {
-      "t": "13:07:45",
-      "d": "12-26",
-      "level": "info",
-      "src": "telegram_network",
-      "text": "Sticky Telegram path 149.154.167.220 failed; re-walking IPv4 literals before the hostname"
-    },
-    {
-      "t": "13:07:45",
-      "d": "12-26",
-      "level": "info",
-      "src": "telegram_network",
-      "text": "IPv4 Telegram API IP 149.154.167.220 failed: ConnectError('')"
-    },
-    {
-      "t": "13:07:55",
-      "d": "12-26",
-      "level": "info",
-      "src": "telegram_network",
-      "text": "Telegram API transport recovered via 149.154.166.110 after 149.154.167.220 failed: ConnectError("
-    },
-    {
-      "t": "13:07:55",
-      "d": "12-26",
-      "level": "info",
-      "src": "telegram_network",
-      "text": "Using sticky IPv4 Telegram API path 149.154.166.110 (dual-stack hostname tried last — #87015)"
-    },
     {
       "t": "13:08:15",
       "d": "12-26",
@@ -172,6 +88,90 @@ window.__DATA__ = {
     },
     {
       "t": "13:08:25",
+      "d": "12-26",
+      "level": "info",
+      "src": "telegram_network",
+      "text": "Using sticky IPv4 Telegram API path 149.154.167.220 (dual-stack hostname tried last — #87015)"
+    },
+    {
+      "t": "13:15:54",
+      "d": "12-26",
+      "level": "info",
+      "src": "telegram_network",
+      "text": "Sticky Telegram path 149.154.167.220 failed; re-walking IPv4 literals before the hostname"
+    },
+    {
+      "t": "13:15:54",
+      "d": "12-26",
+      "level": "info",
+      "src": "telegram_network",
+      "text": "IPv4 Telegram API IP 149.154.167.220 failed: ConnectTimeout('')"
+    },
+    {
+      "t": "13:15:54",
+      "d": "12-26",
+      "level": "info",
+      "src": "telegram_network",
+      "text": "IPv4 Telegram API IP 149.154.166.110 failed: ConnectError('')"
+    },
+    {
+      "t": "13:16:04",
+      "d": "12-26",
+      "level": "info",
+      "src": "telegram_network",
+      "text": "Telegram API transport recovered via api.telegram.org after 149.154.166.110 failed: ConnectError"
+    },
+    {
+      "t": "13:16:04",
+      "d": "12-26",
+      "level": "info",
+      "src": "telegram_network",
+      "text": "Sticky Telegram path api.telegram.org failed; re-walking IPv4 literals before the hostname"
+    },
+    {
+      "t": "13:16:04",
+      "d": "12-26",
+      "level": "info",
+      "src": "telegram_network",
+      "text": "Dual-stack api.telegram.org path failed (ConnectError(''))"
+    },
+    {
+      "t": "13:16:14",
+      "d": "12-26",
+      "level": "info",
+      "src": "telegram_network",
+      "text": "Telegram API transport recovered via 149.154.166.110 after api.telegram.org failed: ConnectError"
+    },
+    {
+      "t": "13:16:14",
+      "d": "12-26",
+      "level": "info",
+      "src": "telegram_network",
+      "text": "Using sticky IPv4 Telegram API path 149.154.166.110 (dual-stack hostname tried last — #87015)"
+    },
+    {
+      "t": "13:16:14",
+      "d": "12-26",
+      "level": "info",
+      "src": "telegram_network",
+      "text": "Sticky Telegram path 149.154.166.110 failed; re-walking IPv4 literals before the hostname"
+    },
+    {
+      "t": "13:16:14",
+      "d": "12-26",
+      "level": "info",
+      "src": "telegram_network",
+      "text": "IPv4 Telegram API IP 149.154.166.110 failed: ConnectError('')"
+    },
+    {
+      "t": "13:16:24",
+      "d": "12-26",
+      "level": "info",
+      "src": "telegram_network",
+      "text": "Telegram API transport recovered via 149.154.167.220 after 149.154.166.110 failed: ConnectError("
+    },
+    {
+      "t": "13:16:24",
       "d": "12-26",
       "level": "info",
       "src": "telegram_network",
