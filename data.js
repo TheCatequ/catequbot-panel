@@ -1,5 +1,5 @@
 window.__DATA__ = {
-  "generated_at": "26.12 08:11",
+  "generated_at": "26.12 08:41",
   "bot": {
     "username": "catequbot",
     "name": "CatequBot"
@@ -8,7 +8,7 @@ window.__DATA__ = {
     "running": false,
     "polling": false,
     "pid": 4124,
-    "uptime": "11д 23ч",
+    "uptime": "12д 0ч",
     "since": null
   },
   "metrics": {
