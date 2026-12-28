@@ -1,5 +1,5 @@
 window.__DATA__ = {
-  "generated_at": "28.12 05:14",
+  "generated_at": "28.12 05:24",
   "owner": "Я",
   "widgets": [
     {
@@ -38,7 +38,7 @@ window.__DATA__ = {
       },
       {
         "text": "Сторож",
-        "sub": "последняя проверка 05:05",
+        "sub": "последняя проверка 05:15",
         "value": "всё ок"
       }
     ],
@@ -61,7 +61,7 @@ window.__DATA__ = {
       {
         "name": "Сторож",
         "ok": true,
-        "value": "05:05"
+        "value": "05:15"
       },
       {
         "name": "Диск C:",
@@ -70,30 +70,6 @@ window.__DATA__ = {
       }
     ],
     "log": [
-      {
-        "t": "03:22:17",
-        "level": "ok",
-        "src": "run_housekeeping_disk",
-        "text": "Scratch prune: started the idle pass for C:\\Users\\Catequ\\AppData\\Local\\hermes\\profiles\\domovoy"
-      },
-      {
-        "t": "03:22:17",
-        "level": "ok",
-        "src": "run_housekeeping_disk",
-        "text": "Scratch prune: started the idle pass for C:\\Users\\Catequ\\AppData\\Local\\hermes\\profiles\\girl"
-      },
-      {
-        "t": "03:22:18",
-        "level": "ok",
-        "src": "run_housekeeping_disk",
-        "text": "Scratch prune: started the idle pass for C:\\Users\\Catequ\\AppData\\Local\\hermes\\profiles\\sekretar"
-      },
-      {
-        "t": "03:22:18",
-        "level": "ok",
-        "src": "run_housekeeping_disk",
-        "text": "Scratch prune: started the idle pass for C:\\Users\\Catequ\\AppData\\Local\\hermes\\profiles\\study"
-      },
       {
         "t": "03:54:10",
         "level": "info",
@@ -189,6 +165,30 @@ window.__DATA__ = {
         "level": "info",
         "src": "telegram_network",
         "text": "Using sticky IPv4 Telegram API path 149.154.166.110 (dual-stack hostname tried last — #87015)"
+      },
+      {
+        "t": "05:23:12",
+        "level": "ok",
+        "src": "run_housekeeping_disk",
+        "text": "Scratch prune: started the idle pass for C:\\Users\\Catequ\\AppData\\Local\\hermes\\profiles\\domovoy"
+      },
+      {
+        "t": "05:23:12",
+        "level": "ok",
+        "src": "run_housekeeping_disk",
+        "text": "Scratch prune: started the idle pass for C:\\Users\\Catequ\\AppData\\Local\\hermes\\profiles\\girl"
+      },
+      {
+        "t": "05:23:12",
+        "level": "ok",
+        "src": "run_housekeeping_disk",
+        "text": "Scratch prune: started the idle pass for C:\\Users\\Catequ\\AppData\\Local\\hermes\\profiles\\sekretar"
+      },
+      {
+        "t": "05:23:12",
+        "level": "ok",
+        "src": "run_housekeeping_disk",
+        "text": "Scratch prune: started the idle pass for C:\\Users\\Catequ\\AppData\\Local\\hermes\\profiles\\study"
       }
     ],
     "ok": false
