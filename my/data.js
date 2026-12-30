@@ -1,5 +1,5 @@
 window.__DATA__ = {
-  "generated_at": "30.12 22:14",
+  "generated_at": "30.12 22:24",
   "owner": "Я",
   "widgets": [
     {
@@ -38,7 +38,7 @@ window.__DATA__ = {
       },
       {
         "text": "Сторож",
-        "sub": "последняя проверка 22:05",
+        "sub": "последняя проверка 22:15",
         "value": "всё ок"
       }
     ],
@@ -61,7 +61,7 @@ window.__DATA__ = {
       {
         "name": "Сторож",
         "ok": true,
-        "value": "22:05"
+        "value": "22:15"
       },
       {
         "name": "Диск C:",
@@ -70,30 +70,6 @@ window.__DATA__ = {
       }
     ],
     "log": [
-      {
-        "t": "21:18:57",
-        "level": "info",
-        "src": "telegram_network",
-        "text": "Sticky Telegram path 149.154.167.220 failed; re-walking IPv4 literals before the hostname"
-      },
-      {
-        "t": "21:18:57",
-        "level": "info",
-        "src": "telegram_network",
-        "text": "IPv4 Telegram API IP 149.154.167.220 failed: ConnectError('')"
-      },
-      {
-        "t": "21:18:57",
-        "level": "info",
-        "src": "telegram_network",
-        "text": "Telegram API transport recovered via 149.154.166.110 after 149.154.167.220 failed: ConnectError('')"
-      },
-      {
-        "t": "21:18:57",
-        "level": "info",
-        "src": "telegram_network",
-        "text": "Using sticky IPv4 Telegram API path 149.154.166.110 (dual-stack hostname tried last — #87015)"
-      },
       {
         "t": "21:30:59",
         "level": "info",
@@ -189,6 +165,30 @@ window.__DATA__ = {
         "level": "info",
         "src": "telegram_network",
         "text": "Telegram API transport recovered via api.telegram.org after 149.154.167.220 failed: ConnectTimeout('')"
+      },
+      {
+        "t": "22:17:43",
+        "level": "info",
+        "src": "telegram_network",
+        "text": "Sticky Telegram path api.telegram.org failed; re-walking IPv4 literals before the hostname"
+      },
+      {
+        "t": "22:17:43",
+        "level": "info",
+        "src": "telegram_network",
+        "text": "Dual-stack api.telegram.org path failed (ConnectError(''))"
+      },
+      {
+        "t": "22:17:54",
+        "level": "info",
+        "src": "telegram_network",
+        "text": "Telegram API transport recovered via 149.154.166.110 after api.telegram.org failed: ConnectError('')"
+      },
+      {
+        "t": "22:17:54",
+        "level": "info",
+        "src": "telegram_network",
+        "text": "Using sticky IPv4 Telegram API path 149.154.166.110 (dual-stack hostname tried last — #87015)"
       }
     ],
     "ok": false
