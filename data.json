@@ -1,5 +1,5 @@
 {
-  "generated_at": "30.12 08:11",
+  "generated_at": "30.12 08:41",
   "bot": {
     "username": "catequbot",
     "name": "CatequBot"
@@ -8,7 +8,7 @@
     "running": false,
     "polling": false,
     "pid": 4124,
-    "uptime": "15д 23ч",
+    "uptime": "16д 0ч",
     "since": null
   },
   "metrics": {
@@ -61,121 +61,121 @@
     {
       "id": "logs",
       "title": "Логи и диагностика",
-      "hint": "0 ошибок в хвосте лога"
+      "hint": "3 ошибок в хвосте лога"
     }
   ],
   "log": [
     {
-      "t": "07:55:04",
+      "t": "08:21:02",
+      "d": "12-30",
+      "level": "info",
+      "src": "telegram_network",
+      "text": "Dual-stack api.telegram.org path failed (ConnectError('[Errno 11001] getaddrinfo failed'))"
+    },
+    {
+      "t": "08:21:02",
+      "d": "12-30",
+      "level": "info",
+      "src": "telegram_network",
+      "text": "Telegram API unreachable via all paths: 149.154.166.110 (ConnectError('All connection attempts f"
+    },
+    {
+      "t": "08:21:06",
+      "d": "12-30",
+      "level": "info",
+      "src": "telegram_network",
+      "text": "Sticky Telegram path 149.154.166.110 failed; re-walking IPv4 literals before the hostname"
+    },
+    {
+      "t": "08:21:06",
+      "d": "12-30",
+      "level": "info",
+      "src": "telegram_network",
+      "text": "IPv4 Telegram API IP 149.154.166.110 failed: ConnectError('All connection attempts failed')"
+    },
+    {
+      "t": "08:21:06",
+      "d": "12-30",
+      "level": "info",
+      "src": "telegram_network",
+      "text": "IPv4 Telegram API IP 149.154.167.220 failed: ConnectError('All connection attempts failed')"
+    },
+    {
+      "t": "08:21:06",
+      "d": "12-30",
+      "level": "info",
+      "src": "telegram_network",
+      "text": "Dual-stack api.telegram.org path failed (ConnectError('[Errno 11001] getaddrinfo failed'))"
+    },
+    {
+      "t": "08:21:06",
+      "d": "12-30",
+      "level": "info",
+      "src": "telegram_network",
+      "text": "Telegram API unreachable via all paths: 149.154.166.110 (ConnectError('All connection attempts f"
+    },
+    {
+      "t": "08:21:06",
+      "d": "12-30",
+      "level": "info",
+      "src": "adapter",
+      "text": "Telegram polling reconnect failed: httpx.ConnectError: [Errno 11001] getaddrinfo failed"
+    },
+    {
+      "t": "08:21:06",
+      "d": "12-30",
+      "level": "bad",
+      "src": "adapter",
+      "text": "Telegram network error (attempt 2/10), reconnecting in 10s. Error: httpx.ConnectError: [Errno 11"
+    },
+    {
+      "t": "08:21:16",
+      "d": "12-30",
+      "level": "info",
+      "src": "telegram_network",
+      "text": "Telegram API transport recovered via 149.154.166.110 after api.telegram.org failed: ConnectError"
+    },
+    {
+      "t": "08:21:16",
       "d": "12-30",
       "level": "info",
       "src": "telegram_network",
       "text": "Using sticky IPv4 Telegram API path 149.154.166.110 (dual-stack hostname tried last — #87015)"
     },
     {
-      "t": "07:55:53",
+      "t": "08:21:16",
+      "d": "12-30",
+      "level": "ok",
+      "src": "adapter",
+      "text": "Telegram polling restarted after network error (attempt 2); health pending getUpdates progress"
+    },
+    {
+      "t": "08:21:26",
+      "d": "12-30",
+      "level": "info",
+      "src": "telegram_network",
+      "text": "Telegram API transport recovered via 149.154.166.110 after api.telegram.org failed: ConnectError"
+    },
+    {
+      "t": "08:21:26",
+      "d": "12-30",
+      "level": "info",
+      "src": "telegram_network",
+      "text": "Using sticky IPv4 Telegram API path 149.154.166.110 (dual-stack hostname tried last — #87015)"
+    },
+    {
+      "t": "08:21:26",
+      "d": "12-30",
+      "level": "info",
+      "src": "adapter",
+      "text": "Telegram polling recovered: getUpdates progressing (generation 12)"
+    },
+    {
+      "t": "08:33:24",
       "d": "12-30",
       "level": "info",
       "src": "run",
-      "text": "inbound message: platform=telegram user=h:… chat=h:06f7a8f81e msg_len=113 reply_to_id=None"
-    },
-    {
-      "t": "07:56:28",
-      "d": "12-30",
-      "level": "info",
-      "src": "run",
-      "text": "response ready: platform=telegram chat=882…284 session=… time=35.5s api_calls=3 response=1296 ch"
-    },
-    {
-      "t": "07:56:29",
-      "d": "12-30",
-      "level": "info",
-      "src": "base",
-      "text": "Sending response (1296 chars) to 882391284"
-    },
-    {
-      "t": "07:58:21",
-      "d": "12-30",
-      "level": "info",
-      "src": "run",
-      "text": "inbound message: platform=telegram user=h:… chat=h:06f7a8f81e msg_len=52 reply_to_id=None"
-    },
-    {
-      "t": "07:58:43",
-      "d": "12-30",
-      "level": "info",
-      "src": "run",
-      "text": "response ready: platform=telegram chat=882…284 session=… time=22.0s api_calls=2 response=1109 ch"
-    },
-    {
-      "t": "07:58:44",
-      "d": "12-30",
-      "level": "info",
-      "src": "base",
-      "text": "Sending response (1109 chars) to 882391284"
-    },
-    {
-      "t": "07:59:48",
-      "d": "12-30",
-      "level": "info",
-      "src": "run",
-      "text": "inbound message: platform=telegram user=h:… chat=h:06f7a8f81e msg_len=12 reply_to_id=None"
-    },
-    {
-      "t": "08:00:04",
-      "d": "12-30",
-      "level": "info",
-      "src": "run",
-      "text": "response ready: platform=telegram chat=882…284 session=… time=16.2s api_calls=2 response=1226 ch"
-    },
-    {
-      "t": "08:00:04",
-      "d": "12-30",
-      "level": "info",
-      "src": "base",
-      "text": "Sending response (1226 chars) to 882391284"
-    },
-    {
-      "t": "08:01:05",
-      "d": "12-30",
-      "level": "info",
-      "src": "run",
-      "text": "inbound message: platform=telegram user=h:… chat=h:06f7a8f81e msg_len=13 reply_to_id=None"
-    },
-    {
-      "t": "08:01:13",
-      "d": "12-30",
-      "level": "info",
-      "src": "run",
-      "text": "response ready: platform=telegram chat=882…284 session=… time=8.1s api_calls=1 response=276 char"
-    },
-    {
-      "t": "08:01:13",
-      "d": "12-30",
-      "level": "info",
-      "src": "base",
-      "text": "Sending response (276 chars) to 882391284"
-    },
-    {
-      "t": "08:03:04",
-      "d": "12-30",
-      "level": "info",
-      "src": "run",
-      "text": "inbound message: platform=telegram user=h:… chat=h:06f7a8f81e msg_len=94 reply_to_id=None"
-    },
-    {
-      "t": "08:03:15",
-      "d": "12-30",
-      "level": "info",
-      "src": "run",
-      "text": "response ready: platform=telegram chat=882…284 session=… time=10.6s api_calls=1 response=780 cha"
-    },
-    {
-      "t": "08:03:15",
-      "d": "12-30",
-      "level": "info",
-      "src": "base",
-      "text": "Sending response (780 chars) to 882391284"
+      "text": "Cache-expiry offload: session=…"
     }
   ]
 }
