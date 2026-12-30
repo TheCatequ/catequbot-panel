@@ -1,5 +1,5 @@
 window.__DATA__ = {
-  "generated_at": "30.12 07:44",
+  "generated_at": "30.12 07:54",
   "owner": "Я",
   "widgets": [
     {
@@ -38,7 +38,7 @@ window.__DATA__ = {
       },
       {
         "text": "Сторож",
-        "sub": "последняя проверка 07:35",
+        "sub": "последняя проверка 07:45",
         "value": "всё ок"
       }
     ],
@@ -61,7 +61,7 @@ window.__DATA__ = {
       {
         "name": "Сторож",
         "ok": true,
-        "value": "07:35"
+        "value": "07:45"
       },
       {
         "name": "Диск C:",
@@ -71,124 +71,124 @@ window.__DATA__ = {
     ],
     "log": [
       {
-        "t": "07:08:24",
-        "level": "info",
-        "src": "telegram_network",
-        "text": "IPv4 Telegram API IP 149.154.167.220 failed: ConnectError('')"
+        "t": "07:46:59",
+        "level": "ok",
+        "src": "run_housekeeping_disk",
+        "text": "Scratch prune: started the idle pass for C:\\Users\\Catequ\\AppData\\Local\\hermes\\profiles\\domovoy"
       },
       {
-        "t": "07:08:35",
-        "level": "info",
-        "src": "telegram_network",
-        "text": "Telegram API transport recovered via 149.154.166.110 after 149.154.167.220 failed: ConnectError('')"
+        "t": "07:46:59",
+        "level": "ok",
+        "src": "run_housekeeping_disk",
+        "text": "Scratch prune: started the idle pass for C:\\Users\\Catequ\\AppData\\Local\\hermes\\profiles\\girl"
       },
       {
-        "t": "07:08:35",
-        "level": "info",
-        "src": "telegram_network",
-        "text": "Using sticky IPv4 Telegram API path 149.154.166.110 (dual-stack hostname tried last — #87015)"
+        "t": "07:46:59",
+        "level": "ok",
+        "src": "run_housekeeping_disk",
+        "text": "Scratch prune: started the idle pass for C:\\Users\\Catequ\\AppData\\Local\\hermes\\profiles\\sekretar"
       },
       {
-        "t": "07:16:21",
-        "level": "info",
-        "src": "telegram_network",
-        "text": "Sticky Telegram path 149.154.166.110 failed; re-walking IPv4 literals before the hostname"
+        "t": "07:46:59",
+        "level": "ok",
+        "src": "run_housekeeping_disk",
+        "text": "Scratch prune: started the idle pass for C:\\Users\\Catequ\\AppData\\Local\\hermes\\profiles\\study"
       },
       {
-        "t": "07:16:21",
-        "level": "info",
-        "src": "telegram_network",
-        "text": "IPv4 Telegram API IP 149.154.166.110 failed: ConnectError('')"
-      },
-      {
-        "t": "07:16:31",
-        "level": "info",
-        "src": "telegram_network",
-        "text": "Telegram API transport recovered via 149.154.167.220 after 149.154.166.110 failed: ConnectError('')"
-      },
-      {
-        "t": "07:16:31",
-        "level": "info",
-        "src": "telegram_network",
-        "text": "Using sticky IPv4 Telegram API path 149.154.167.220 (dual-stack hostname tried last — #87015)"
-      },
-      {
-        "t": "07:29:04",
-        "level": "info",
-        "src": "telegram_network",
-        "text": "Sticky Telegram path 149.154.167.220 failed; re-walking IPv4 literals before the hostname"
-      },
-      {
-        "t": "07:29:04",
-        "level": "info",
-        "src": "telegram_network",
-        "text": "IPv4 Telegram API IP 149.154.167.220 failed: ConnectError('')"
-      },
-      {
-        "t": "07:29:14",
-        "level": "info",
-        "src": "telegram_network",
-        "text": "Telegram API transport recovered via 149.154.166.110 after 149.154.167.220 failed: ConnectError('')"
-      },
-      {
-        "t": "07:29:14",
-        "level": "info",
-        "src": "telegram_network",
-        "text": "Using sticky IPv4 Telegram API path 149.154.166.110 (dual-stack hostname tried last — #87015)"
-      },
-      {
-        "t": "07:38:02",
-        "level": "info",
-        "src": "telegram_network",
-        "text": "Sticky Telegram path 149.154.166.110 failed; re-walking IPv4 literals before the hostname"
-      },
-      {
-        "t": "07:38:02",
-        "level": "info",
-        "src": "telegram_network",
-        "text": "IPv4 Telegram API IP 149.154.166.110 failed: ConnectError('')"
-      },
-      {
-        "t": "07:38:13",
-        "level": "info",
-        "src": "telegram_network",
-        "text": "Telegram API transport recovered via 149.154.167.220 after 149.154.166.110 failed: ConnectError('')"
-      },
-      {
-        "t": "07:38:13",
-        "level": "info",
-        "src": "telegram_network",
-        "text": "Using sticky IPv4 Telegram API path 149.154.167.220 (dual-stack hostname tried last — #87015)"
-      },
-      {
-        "t": "07:39:29",
-        "level": "info",
-        "src": "adapter",
-        "text": "Cached user photo at C:\\Users\\Catequ\\AppData\\Local\\hermes\\cache\\images\\img_26965a46a11c.jpg"
-      },
-      {
-        "t": "07:39:30",
-        "level": "info",
-        "src": "adapter",
-        "text": "Flushing photo batch agent:telegram:dm:…284:from:882391284:photo-burst with 1 image(s)"
-      },
-      {
-        "t": "07:39:30",
+        "t": "07:48:19",
         "level": "info",
         "src": "run",
-        "text": "inbound message: platform=telegram user=h:… chat=h:06f7a8f81e msg_len=687 reply_to_id=None"
+        "text": "response ready: platform=telegram chat=…284 session=… time=107.8s api_calls=9 response=824 chars"
       },
       {
-        "t": "07:40:22",
-        "level": "info",
-        "src": "run",
-        "text": "response ready: platform=telegram chat=…284 session=… time=51.6s api_calls=3 response=873 chars"
-      },
-      {
-        "t": "07:40:22",
+        "t": "07:48:19",
         "level": "info",
         "src": "base",
-        "text": "Sending response (873 chars) to 882391284"
+        "text": "Sending response (824 chars) to 882391284"
+      },
+      {
+        "t": "07:49:14",
+        "level": "info",
+        "src": "adapter",
+        "text": "Flushing text batch h:66c4cbe303 (40 chars)"
+      },
+      {
+        "t": "07:49:14",
+        "level": "info",
+        "src": "run",
+        "text": "inbound message: platform=telegram user=h:… chat=h:06f7a8f81e msg_len=40 reply_to_id=None"
+      },
+      {
+        "t": "07:49:35",
+        "level": "info",
+        "src": "run",
+        "text": "response ready: platform=telegram chat=…284 session=… time=21.5s api_calls=2 response=983 chars"
+      },
+      {
+        "t": "07:49:35",
+        "level": "info",
+        "src": "base",
+        "text": "Sending response (983 chars) to 882391284"
+      },
+      {
+        "t": "07:50:48",
+        "level": "info",
+        "src": "adapter",
+        "text": "Flushing text batch h:66c4cbe303 (47 chars)"
+      },
+      {
+        "t": "07:50:48",
+        "level": "info",
+        "src": "run",
+        "text": "inbound message: platform=telegram user=h:… chat=h:06f7a8f81e msg_len=47 reply_to_id=None"
+      },
+      {
+        "t": "07:51:14",
+        "level": "info",
+        "src": "run",
+        "text": "response ready: platform=telegram chat=…284 session=… time=26.2s api_calls=2 response=786 chars"
+      },
+      {
+        "t": "07:51:15",
+        "level": "info",
+        "src": "base",
+        "text": "Sending response (786 chars) to 882391284"
+      },
+      {
+        "t": "07:52:07",
+        "level": "info",
+        "src": "adapter",
+        "text": "Flushing text batch h:66c4cbe303 (35 chars)"
+      },
+      {
+        "t": "07:52:08",
+        "level": "info",
+        "src": "run",
+        "text": "inbound message: platform=telegram user=h:… chat=h:06f7a8f81e msg_len=35 reply_to_id=None"
+      },
+      {
+        "t": "07:52:17",
+        "level": "info",
+        "src": "run",
+        "text": "response ready: platform=telegram chat=…284 session=… time=9.1s api_calls=1 response=847 chars"
+      },
+      {
+        "t": "07:52:17",
+        "level": "info",
+        "src": "base",
+        "text": "Sending response (847 chars) to 882391284"
+      },
+      {
+        "t": "07:53:28",
+        "level": "info",
+        "src": "adapter",
+        "text": "Flushing text batch h:66c4cbe303 (111 chars)"
+      },
+      {
+        "t": "07:53:28",
+        "level": "info",
+        "src": "run",
+        "text": "inbound message: platform=telegram user=h:… chat=h:06f7a8f81e msg_len=111 reply_to_id=None"
       }
     ],
     "ok": false
