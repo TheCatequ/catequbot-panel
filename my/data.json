@@ -1,5 +1,5 @@
 {
-  "generated_at": "30.12 08:24",
+  "generated_at": "30.12 08:34",
   "owner": "Я",
   "widgets": [
     {
@@ -38,7 +38,7 @@
       },
       {
         "text": "Сторож",
-        "sub": "последняя проверка 08:15",
+        "sub": "последняя проверка 08:25",
         "value": "всё ок"
       }
     ],
@@ -61,7 +61,7 @@
       {
         "name": "Сторож",
         "ok": true,
-        "value": "08:15"
+        "value": "08:25"
       },
       {
         "name": "Диск C:",
@@ -70,12 +70,6 @@
       }
     ],
     "log": [
-      {
-        "t": "08:21:00",
-        "level": "info",
-        "src": "telegram_network",
-        "text": "IPv4 Telegram API IP 149.154.167.220 failed: ConnectError('All connection attempts failed')"
-      },
       {
         "t": "08:21:00",
         "level": "info",
@@ -189,6 +183,12 @@
         "level": "info",
         "src": "adapter",
         "text": "Telegram polling recovered: getUpdates progressing (generation 12)"
+      },
+      {
+        "t": "08:33:24",
+        "level": "info",
+        "src": "run",
+        "text": "Cache-expiry offload: session=…"
       }
     ],
     "ok": false
