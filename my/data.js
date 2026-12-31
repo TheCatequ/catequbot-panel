@@ -1,5 +1,5 @@
 window.__DATA__ = {
-  "generated_at": "01.01 01:14",
+  "generated_at": "01.01 01:24",
   "owner": "Я",
   "widgets": [
     {
@@ -38,7 +38,7 @@ window.__DATA__ = {
       },
       {
         "text": "Сторож",
-        "sub": "последняя проверка 23:05",
+        "sub": "последняя проверка 01:15",
         "value": "всё ок"
       }
     ],
@@ -61,7 +61,7 @@ window.__DATA__ = {
       {
         "name": "Сторож",
         "ok": true,
-        "value": "23:05"
+        "value": "01:15"
       },
       {
         "name": "Диск C:",
@@ -70,54 +70,6 @@ window.__DATA__ = {
       }
     ],
     "log": [
-      {
-        "t": "01:13:32",
-        "level": "info",
-        "src": "run",
-        "text": "MCP tool discovery starting for profile 'sekretar'"
-      },
-      {
-        "t": "01:13:33",
-        "level": "info",
-        "src": "run",
-        "text": "MCP tool discovery finished for profile 'sekretar' in 0.92s"
-      },
-      {
-        "t": "01:13:33",
-        "level": "info",
-        "src": "run",
-        "text": "MCP tool discovery starting for profile 'study'"
-      },
-      {
-        "t": "01:13:35",
-        "level": "info",
-        "src": "run",
-        "text": "MCP tool discovery finished for profile 'study' in 1.42s"
-      },
-      {
-        "t": "01:13:35",
-        "level": "info",
-        "src": "run",
-        "text": "Starting Hermes Gateway..."
-      },
-      {
-        "t": "01:13:36",
-        "level": "info",
-        "src": "run",
-        "text": "Connecting to telegram..."
-      },
-      {
-        "t": "01:13:36",
-        "level": "info",
-        "src": "adapter",
-        "text": "Discovering Telegram API fallback IPs via DNS-over-HTTPS…"
-      },
-      {
-        "t": "01:13:37",
-        "level": "info",
-        "src": "adapter",
-        "text": "Auto-discovered Telegram fallback IPs: 149.154.166.110, 149.154.167.220"
-      },
       {
         "t": "01:13:37",
         "level": "info",
@@ -189,6 +141,54 @@ window.__DATA__ = {
         "level": "warn",
         "src": "adapter",
         "text": "Telegram menu: 60 commands registered, 51 hidden (over 60 limit). Use /help <page> for the full list."
+      },
+      {
+        "t": "01:14:25",
+        "level": "info",
+        "src": "run",
+        "text": "Gateway running with 1 platform(s)"
+      },
+      {
+        "t": "01:14:26",
+        "level": "info",
+        "src": "run",
+        "text": "Cron scheduler will tick 5 profile(s): ['default', 'domovoy', 'girl', 'sekretar', 'study']"
+      },
+      {
+        "t": "01:14:26",
+        "level": "ok",
+        "src": "run",
+        "text": "Gateway housekeeping started (interval=60s)"
+      },
+      {
+        "t": "01:14:31",
+        "level": "info",
+        "src": "run",
+        "text": "kanban dispatcher: embedded in gateway (interval=60.0s)"
+      },
+      {
+        "t": "01:15:00",
+        "level": "ok",
+        "src": "run_housekeeping_disk",
+        "text": "Scratch prune: started the idle pass for C:\\Users\\Catequ\\AppData\\Local\\hermes\\profiles\\domovoy"
+      },
+      {
+        "t": "01:15:00",
+        "level": "ok",
+        "src": "run_housekeeping_disk",
+        "text": "Scratch prune: started the idle pass for C:\\Users\\Catequ\\AppData\\Local\\hermes\\profiles\\girl"
+      },
+      {
+        "t": "01:15:00",
+        "level": "ok",
+        "src": "run_housekeeping_disk",
+        "text": "Scratch prune: started the idle pass for C:\\Users\\Catequ\\AppData\\Local\\hermes\\profiles\\sekretar"
+      },
+      {
+        "t": "01:15:00",
+        "level": "ok",
+        "src": "run_housekeeping_disk",
+        "text": "Scratch prune: started the idle pass for C:\\Users\\Catequ\\AppData\\Local\\hermes\\profiles\\study"
       }
     ],
     "ok": true
