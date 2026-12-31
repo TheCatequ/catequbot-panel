@@ -1,5 +1,5 @@
 window.__DATA__ = {
-  "generated_at": "31.12 14:34",
+  "generated_at": "31.12 14:44",
   "owner": "Я",
   "widgets": [
     {
@@ -29,7 +29,7 @@ window.__DATA__ = {
       {
         "text": "Очередь обновлений",
         "sub": "непрочитанных сообщений",
-        "value": "0"
+        "value": "—"
       },
       {
         "text": "Диск C:",
@@ -38,7 +38,7 @@ window.__DATA__ = {
       },
       {
         "text": "Сторож",
-        "sub": "последняя проверка 14:25",
+        "sub": "последняя проверка 14:35",
         "value": "всё ок"
       }
     ],
@@ -61,7 +61,7 @@ window.__DATA__ = {
       {
         "name": "Сторож",
         "ok": true,
-        "value": "14:25"
+        "value": "14:35"
       },
       {
         "name": "Диск C:",
@@ -74,12 +74,6 @@ window.__DATA__ = {
         "t": "14:00:35",
         "level": "info",
         "src": "telegram_network",
-        "text": "Sticky Telegram path 149.154.166.110 failed; re-walking IPv4 literals before the hostname"
-      },
-      {
-        "t": "14:00:35",
-        "level": "info",
-        "src": "telegram_network",
         "text": "IPv4 Telegram API IP 149.154.166.110 failed: ConnectError('')"
       },
       {
@@ -189,6 +183,12 @@ window.__DATA__ = {
         "level": "info",
         "src": "telegram_network",
         "text": "Using sticky IPv4 Telegram API path 149.154.166.110 (dual-stack hostname tried last — #87015)"
+      },
+      {
+        "t": "14:44:34",
+        "level": "info",
+        "src": "telegram_network",
+        "text": "Retired the 149.154.166.110 pool after a failure past the request write"
       }
     ],
     "ok": false
