@@ -1,5 +1,5 @@
 window.__DATA__ = {
-  "generated_at": "31.12 14:54",
+  "generated_at": "31.12 15:04",
   "owner": "Я",
   "widgets": [
     {
@@ -38,7 +38,7 @@ window.__DATA__ = {
       },
       {
         "text": "Сторож",
-        "sub": "последняя проверка 14:45",
+        "sub": "последняя проверка 14:55",
         "value": "всё ок"
       }
     ],
@@ -61,7 +61,7 @@ window.__DATA__ = {
       {
         "name": "Сторож",
         "ok": true,
-        "value": "14:45"
+        "value": "14:55"
       },
       {
         "name": "Диск C:",
@@ -71,124 +71,124 @@ window.__DATA__ = {
     ],
     "log": [
       {
-        "t": "14:53:28",
+        "t": "15:03:02",
         "level": "info",
         "src": "adapter",
         "text": "Connecting to Telegram (attempt 3/8)…"
       },
       {
-        "t": "14:53:28",
+        "t": "15:03:02",
         "level": "info",
         "src": "telegram_network",
         "text": "IPv4 Telegram API IP 149.154.166.110 failed: ConnectError('All connection attempts failed')"
       },
       {
-        "t": "14:53:28",
+        "t": "15:03:02",
         "level": "info",
         "src": "telegram_network",
         "text": "IPv4 Telegram API IP 149.154.167.220 failed: ConnectError('All connection attempts failed')"
       },
       {
-        "t": "14:53:28",
+        "t": "15:03:02",
         "level": "info",
         "src": "telegram_network",
         "text": "Dual-stack api.telegram.org path failed (ConnectError('[Errno 11001] getaddrinfo failed'))"
       },
       {
-        "t": "14:53:28",
+        "t": "15:03:02",
         "level": "info",
         "src": "telegram_network",
         "text": "Telegram API unreachable via all paths: 149.154.166.110 (ConnectError('All connection attempts failed')); 149.154.167.22"
       },
       {
-        "t": "14:53:28",
+        "t": "15:03:02",
         "level": "info",
         "src": "adapter",
         "text": "Connect attempt 3/8 failed: httpx.ConnectError: [Errno 11001] getaddrinfo failed — retrying in 4s"
       },
       {
-        "t": "14:53:32",
+        "t": "15:03:06",
         "level": "info",
         "src": "adapter",
         "text": "Connecting to Telegram (attempt 4/8)…"
       },
       {
-        "t": "14:53:32",
+        "t": "15:03:06",
         "level": "info",
         "src": "telegram_network",
         "text": "IPv4 Telegram API IP 149.154.166.110 failed: ConnectError('All connection attempts failed')"
       },
       {
-        "t": "14:53:32",
+        "t": "15:03:06",
         "level": "info",
         "src": "telegram_network",
         "text": "IPv4 Telegram API IP 149.154.167.220 failed: ConnectError('All connection attempts failed')"
       },
       {
-        "t": "14:53:32",
+        "t": "15:03:06",
         "level": "info",
         "src": "telegram_network",
         "text": "Dual-stack api.telegram.org path failed (ConnectError('[Errno 11001] getaddrinfo failed'))"
       },
       {
-        "t": "14:53:32",
+        "t": "15:03:06",
         "level": "info",
         "src": "telegram_network",
         "text": "Telegram API unreachable via all paths: 149.154.166.110 (ConnectError('All connection attempts failed')); 149.154.167.22"
       },
       {
-        "t": "14:53:32",
+        "t": "15:03:06",
         "level": "info",
         "src": "adapter",
         "text": "Connect attempt 4/8 failed: httpx.ConnectError: [Errno 11001] getaddrinfo failed — retrying in 8s"
       },
       {
-        "t": "14:53:40",
+        "t": "15:03:14",
         "level": "info",
         "src": "adapter",
         "text": "Connecting to Telegram (attempt 5/8)…"
       },
       {
-        "t": "14:53:40",
+        "t": "15:03:14",
         "level": "info",
         "src": "telegram_network",
         "text": "IPv4 Telegram API IP 149.154.166.110 failed: ConnectError('All connection attempts failed')"
       },
       {
-        "t": "14:53:40",
+        "t": "15:03:15",
         "level": "info",
         "src": "telegram_network",
         "text": "IPv4 Telegram API IP 149.154.167.220 failed: ConnectError('All connection attempts failed')"
       },
       {
-        "t": "14:53:40",
+        "t": "15:03:15",
         "level": "info",
         "src": "telegram_network",
         "text": "Dual-stack api.telegram.org path failed (ConnectError('[Errno 11001] getaddrinfo failed'))"
       },
       {
-        "t": "14:53:40",
+        "t": "15:03:15",
         "level": "info",
         "src": "telegram_network",
         "text": "Telegram API unreachable via all paths: 149.154.166.110 (ConnectError('All connection attempts failed')); 149.154.167.22"
       },
       {
-        "t": "14:53:40",
+        "t": "15:03:15",
         "level": "info",
         "src": "adapter",
         "text": "Connect attempt 5/8 failed: httpx.ConnectError: [Errno 11001] getaddrinfo failed — retrying in 15s"
       },
       {
-        "t": "14:53:55",
+        "t": "15:03:29",
         "level": "ok",
         "src": "adapter",
         "text": "Disconnected from Telegram"
       },
       {
-        "t": "14:53:55",
+        "t": "15:03:29",
         "level": "bad",
         "src": "run",
-        "text": "Reconnect telegram error: telegram connect timed out after 30s, next retry in 30s"
+        "text": "Reconnect telegram error: telegram connect timed out after 30s, next retry in 300s"
       }
     ],
     "ok": false
