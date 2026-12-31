@@ -1,5 +1,5 @@
 window.__DATA__ = {
-  "generated_at": "31.12 04:04",
+  "generated_at": "31.12 04:14",
   "owner": "Я",
   "widgets": [
     {
@@ -38,7 +38,7 @@ window.__DATA__ = {
       },
       {
         "text": "Сторож",
-        "sub": "последняя проверка 03:55",
+        "sub": "последняя проверка 04:05",
         "value": "всё ок"
       }
     ],
@@ -61,7 +61,7 @@ window.__DATA__ = {
       {
         "name": "Сторож",
         "ok": true,
-        "value": "03:55"
+        "value": "04:05"
       },
       {
         "name": "Диск C:",
@@ -70,18 +70,6 @@ window.__DATA__ = {
       }
     ],
     "log": [
-      {
-        "t": "02:53:24",
-        "level": "info",
-        "src": "telegram_network",
-        "text": "Sticky Telegram path 149.154.167.220 failed; re-walking IPv4 literals before the hostname"
-      },
-      {
-        "t": "02:53:24",
-        "level": "info",
-        "src": "telegram_network",
-        "text": "IPv4 Telegram API IP 149.154.167.220 failed: ConnectTimeout('')"
-      },
       {
         "t": "02:53:34",
         "level": "info",
@@ -189,6 +177,18 @@ window.__DATA__ = {
         "level": "ok",
         "src": "run_housekeeping_disk",
         "text": "Scratch prune: started the idle pass for C:\\Users\\Catequ\\AppData\\Local\\hermes\\profiles\\study"
+      },
+      {
+        "t": "04:13:59",
+        "level": "info",
+        "src": "telegram_network",
+        "text": "Sticky Telegram path 149.154.166.110 failed; re-walking IPv4 literals before the hostname"
+      },
+      {
+        "t": "04:13:59",
+        "level": "info",
+        "src": "telegram_network",
+        "text": "IPv4 Telegram API IP 149.154.166.110 failed: ConnectError('')"
       }
     ],
     "ok": false
